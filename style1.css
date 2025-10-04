@@ -1,0 +1,1508 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,sans-serif;
+  background-color: #fff;
+}
+
+.navbar {
+  height: 60px;
+  background-color: #23a844;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 170px;
+  width: 100%;
+  position: relative;
+}
+
+header{
+  position: relative;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.home-icon {
+  display: flex;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.home-icon svg {
+  width: 25px;
+  height: 25px;
+  color: #fff;
+}
+
+.nav-items {
+  display: flex;
+  align-items: center;
+}
+
+.nav-item {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: normal;
+  padding: 0 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  margin-top: 10px;
+  margin-right: 10px;
+  right: 0;
+  position: absolute;
+  width: 169px;
+}
+
+.dropdown-content ul {
+  border: 1px solid #ededed;
+  box-shadow: 3px 3px 6px 0 rgba(0, 0, 0, .1);
+  padding-bottom: 12px;
+  padding-top: 12px;
+  background-color: #fff;
+  border-radius: 5px;
+  font-size: 14px;
+  position: relative;
+  list-style-type: none;
+}
+
+
+.dropdown-content a {
+  color: #222;
+  cursor: pointer;
+  display: flex;
+  line-height: inherit;
+  padding: 5px 10px;
+  text-decoration: none;
+  width: 100%;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-toggle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dropdown-arrow {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid white;
+}
+
+.dropdown-arrow1{
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid white;
+}
+
+.dropdown-contentmore{
+  display: none;
+  margin-top: 10px;
+  margin-right: 10px;
+  right: 0;
+  position: absolute;
+  width: 169px;
+}
+
+.dropdown-contentmore ul {
+  border: 1px solid #ededed;
+  box-shadow: 3px 3px 6px 0 rgba(0, 0, 0, .1);
+  padding-bottom: 12px;
+  padding-top: 12px;
+  background-color: #fff;
+  border-radius: 5px;
+  font-size: 14px;
+  position: relative;
+  list-style-type: none;
+}
+
+.dropdown-contentmore a {
+  color: #222;
+  cursor: pointer;
+  display: flex;
+  line-height: inherit;
+  padding: 5px 10px;
+  text-decoration: none;
+  width: 100%;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-box {
+  width: 130px;
+  height: 30px;
+  padding: 0 10px 0 10px;
+  border: 1px solid white;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 13px;
+  outline: none;
+}
+
+.search-box::placeholder {
+  color: white;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  width: 16px;
+  height: 16px;
+  color: #222222;
+  pointer-events: none;
+}
+
+.add-property-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  color: #23a844;
+  padding: 0 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 400;
+  border: 2px solid white;
+  height: 30px;
+  text-transform: capitalize;
+}
+
+.add-property-btn span {
+  color: #222222;
+}
+
+.add-property-btn svg {
+  width: 20px;
+  height: 20px;
+  color: #222222;
+}
+
+.urdu {
+  gap: 10px;
+  align-items: center;
+  display: flex;
+}
+
+._urdu {
+  height: 25px;
+  width: 30px;
+}
+
+.Pakistan {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.pakistan {
+  display: inline-block;
+  align-items: center;
+  height: 20px;
+  width: 30px;
+  gap: 10px;
+  object-fit: cover;
+}
+
+.sitesettings {
+  align-items: center;
+  gap: 10px;
+  display: flex;
+  cursor: pointer;
+}
+
+.site {
+  display: flex;
+}
+
+.d5dc16b4 {
+  height: 23px;
+  width: 23px;
+}
+
+.dropdown1 {
+  display: none;
+}
+
+.c216ac58 {
+  gap: 10px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-right: 30px;
+}
+
+._7759399c {
+  height: 23px;
+  width: 23px;
+  fill: #fff;
+}
+
+._8c58c8d1 {
+  height: 42px;
+  width: 100%;
+  padding: 4px 4px 4px 160px;
+  background-color: #f7f7f7;
+}
+
+._6c61d {
+  align-items: center;
+  display: flex;
+  height: 100%;
+  margin: 0 28px;
+}
+
+._59828126 {
+  display: inline-flex;
+}
+
+._89fb456e {
+  display: inline-block;
+  height: 27px;
+  width: 135px;
+}
+
+._buybutton {
+  display: flex;
+  align-items: center;
+  margin-left: 25px;
+  text-decoration: none;
+}
+
+._buybutton a {
+  text-decoration: none;
+}
+
+._buy-button{
+  display: inline-flex;
+}
+
+._buttonbuy {
+  display: inline-block;
+}
+
+._button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+}
+
+._span-buy {
+  align-items: center;
+  display: flex;
+  padding: 0 2.5rem;
+  position: relative;
+  text-transform: uppercase;
+  color: #848484;
+  font-weight: 400;
+}
+
+._9ea01491 {
+  display: inline-block;
+  height: 10px;
+  position: absolute;
+  left: 80px;
+  width: 8px;
+  fill: #848484;
+  bottom: 4px;
+}
+
+._homeinbuybutton {
+  display: flex;
+  align-items: center;
+}
+
+.homeinbuy {
+  display: inline-flex;
+}
+
+._span-homes {
+  color: #33a137;
+  font-weight: 700;
+  padding: 0 25px;
+}
+
+.span-plots {
+  font-size: 13.5px;
+  padding: 0 18px;
+  text-transform: uppercase;
+  color: #848484;
+}
+
+#_span {
+  border-left: 1px solid #ccc;
+}
+
+#span {
+  border-left: 1px solid #ccc;
+}
+
+#spa {
+  border-left: 1px solid #ccc;
+}
+
+
+#properties-section{
+  width: 100%;
+  margin: 0;
+  background-color: #121212;
+  padding: 10px;
+  position: sticky;
+}
+
+#properties-section-div{
+  margin-left: 180px;
+  margin-right:180px;
+  display:block;
+}
+
+.property-section-firstdiv{
+  width:100%;
+  display:flex;
+  justify-content: space-between;
+}
+
+.purpose-of-property{
+  border: 1px solid #ededed;
+  border-radius:2px;
+  background-color: #f8f9fb;
+  width: 9%;
+  margin-right:10px;
+}
+
+.purpose-label{
+  color: #767676;
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding-top:10px;
+  padding-left:10px;
+  padding-right:10px
+}
+
+.purpose-tobuy-orforrent{
+  margin-left:10px;
+  margin-top:10px;
+  display:flex;
+  height:auto;
+  margin-bottom: 10px;
+}
+
+.purposespan{
+  align-items: center;
+  border: none;
+  color: #222;
+  display: flex;
+  float: left;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0;
+  overflow: hidden;
+  padding-bottom: 0;
+  padding-right: 5px;
+  padding-top: 0;
+  /* text-overflow: ellipsis;
+  vertical-align: text-top; */
+  width: 100%;
+}
+
+.purposebuy{
+  align-items: center;
+  display: flex;
+  height: auto;
+  justify-content: space-between;
+  padding: 4px 0 2px;
+  /* position: relative; */
+}
+
+.purposebuy-svg{
+  fill: #4c4a4a;
+  height: 7px;
+  transform: rotate(180deg);
+  margin-top: 10px;
+  margin-right:10px;
+}
+
+.property-section-seconddiv{
+  width:100%;
+  display:flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.purpose-of-property1{
+  border: 1px solid #ededed;
+  border-radius:2px;
+  background-color: #f8f9fb;
+  width: 19%;
+  margin-right:10px;
+}
+
+.purpose-of-property2{
+  border: 1px solid #ededed;
+  border-radius:2px;
+  background-color: #f8f9fb;
+  width: 29%;
+  margin-right:10px;
+}
+
+.purpose-of-property3{
+  border: 1px solid #ededed;
+  border-radius:2px;
+  background-color: #f8f9fb;
+  width: 19%;
+  margin-right:10px;
+}
+
+.purpose-of-property4{
+  border: 1px solid #ededed;
+  border-radius:2px;
+  background-color: #f8f9fb;
+  width: 19%;
+  margin-right:10px;
+}
+
+.purpose-of-property5{
+  border: 1px solid #ededed;
+  border-radius:2px;
+  background-color: #f8f9fb;
+  width: 14%;
+  margin-right:10px;
+}
+
+
+.zerospan{
+  color:#222;
+  font-size:14px;
+  font-weight:400;
+  margin-right: 10px;
+}
+
+.tospan{
+  color:#222;
+  font-size:14px;
+  font-weight:400;
+  margin-left: 50px;
+  margin-right:10px;
+}
+
+.anyspan{
+  color:#222;
+  font-size:14px;
+  font-weight:400;
+  margin-right: 70px;
+}
+
+.purpose-tobuy-orforrent input{
+  line-height: 27px;
+  outline: none;
+  background-color: transparent;
+  border: none;
+  color: #222;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0;
+  max-width: 100%;
+  width: 100%;
+}
+
+
+.zerospan1{
+  color:#222;
+  font-size:14px;
+  font-weight:400;
+  margin-right: 15px;
+}
+
+.tospan1{
+  color:#222;
+  font-size:14px;
+  font-weight:400;
+  margin-left: 100px;
+  margin-right:10px;
+}
+
+.anyspan1{
+  color:#222;
+  font-size:14px;
+  font-weight:400;
+  margin-right: 130px;
+}
+
+
+#islamabadproperty{
+  padding-top: 10px;
+  padding-left: 190px;
+  padding-right: 190px;
+}
+
+#islamabad{
+  position: relative;
+  padding: 1px 10px 2px 0;
+}
+
+#islamabad-zameen{
+  /* display: inline-block; */
+  margin-top: 10px;
+}
+
+#islamabadzameens{
+  font-size:14px;
+  color: #0793ea;
+  margin-right: 4px;
+}
+
+#arrow{
+  height:5px;
+  display: inline-block;
+  color:#848484;
+}
+
+#islamabadname{
+  color: #444;
+  font-size: 14px;
+}
+
+#totalproperties{
+  width:100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+#totalproperties h1{
+  align-items: center;
+  color: #444;
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+#save-search{
+  align-items: center;
+  background-color: #fff;
+  border: 1px solid #222;
+  border-radius: 4px;
+  color: #222;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 12.04px;
+  height: 25px;
+  justify-content: space-between;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+.savesearch-svg{
+  height: 16px;
+  margin-right: 10px;
+  width: 16px;
+  stroke: #444;
+  stroke-width: 1px;
+  fill: none;
+}
+
+#propertiesborder{
+  width:100%;
+  border: 1px solid #ededed;
+  border-radius: 5px 5px 0 0;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+#close{
+  background-color: #f2f2f2;
+  border-bottom: 1px solid #ededed;
+  border-left: 1px solid #ededed;
+  color: #6e6e6e;
+  cursor: pointer;
+  display: block;
+  font-size: 9.94px;
+  font-style: normal;
+  font-weight: 700;
+  height: 17px;
+  line-height: 1.695;
+  position: absolute;
+  right: 0;
+  text-align: center;
+  text-transform: capitalize;
+  top: 0;
+  width: 45px;
+}
+
+#islamabadallpropertytypes{
+  width: 100%;
+  margin-top: 10px;
+  margin-left: 0;
+  margin-bottom: 10px;
+  margin-right: 10px;
+}
+
+.allhomes{
+  margin-left: 20px;
+  display: inline-flex;
+  margin-right: 10px;
+  border-bottom: 5px solid #33a137;
+  padding-bottom: 5px;
+
+}
+
+.all-homes{
+  display: block;
+}
+
+.allhomesname{
+  font-size: 15.96px;
+  font-weight: 700;
+}
+
+.totalnumberofhomes{
+  color: #565a5c;
+  display: block;
+  font-size: 9px;
+  padding-top: 2px;
+  padding-left: 40px;
+}
+
+.allhomes-svg{
+  fill: #444;
+  height: 7px;
+  margin-bottom: 10px;
+  margin-left: 5px;
+  transform: rotate(180deg);
+  margin-top: 10px;
+}
+
+#islamabadpropertyid{
+  margin-top: 2px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ededed;
+  display: flex;
+  /* justify-content: space-between; */
+}
+
+.allhomes1{
+  margin-left: 20px;
+  display: inline-flex;
+  margin-right: 10px;
+  padding-bottom: 5px;
+}
+
+
+.allhomesname1{
+  font-size: 15.96px;
+  font-weight: 600;
+  padding-left: 20px;
+}
+
+.totalnumberofhomes1{
+  color: #565a5c;
+  display: block;
+  font-size: 9px;
+  padding-top: 2px;
+  padding-left: 28px;
+}
+
+#islamabadhomesforrent{
+  margin-left: 620px;
+  padding-top: 5px;
+}
+
+#islamabadhomes{
+  color: #0792ea;
+}
+
+#homelocations{
+  /* width: 100%; */
+  margin-right: 50px;
+  margin-left: 20px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#homelocationtag{
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+}
+
+#sort{
+  display: inline-flex;
+}
+
+#alphabetically{
+  font-size: 12.88px;
+  line-height: 1.8;
+}
+
+.checkbox{
+  background: #f5f5f5;
+  border-radius: 15px;
+  box-shadow: inset 0 5px 5px rgba(0, 0, 0, .05);
+  cursor: pointer;
+  height: 20px;
+  line-height: 35px;
+  margin-left: 10px;
+  margin-right: 15px;
+  width: 40px;
+}
+
+.checkboxinput{
+  display: none;
+}
+
+.checkboxbutton{
+  background: #fff;
+  border-radius: 100%;
+  border-style: none;
+  box-shadow: 0 5px 5px rgba(0, 0, 0, .1);
+  height: 13px;
+  margin: 3px;
+  transition: .2s;
+  width: 13px;
+}
+
+#unorderedlistsofhomes{
+  margin-left: 20px;
+  margin-right: 200px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  justify-content: space-between;
+  display: flex;
+}
+
+.unorderedlist1{
+  list-style-type: none;
+}
+
+#viewall{
+  color: #33a137;
+  cursor: pointer;
+}
+
+#viewalllocations{
+  padding-bottom: 18.9px;
+  padding-top: 18px;
+  text-align: center;
+  width: 100%;
+}
+
+#propertieswithpictures{
+  width: 80%;
+  margin-top: 20px;
+
+}
+
+#upperdiv{
+  border: 1px solid #ededed;
+  background-color: #fff;
+  text-align: center;
+  padding: 10px 10px 10px 10px;
+  display: inline-flex;
+  width:100%;
+}
+
+#popular{
+  align-items: center;
+  border: 1px solid #ededed;
+  border-radius: 4px;
+  display: flex;
+  height: auto;
+  margin-left: 10px;
+  padding: 0 10px;
+  position: relative;
+  width: 180px;
+}
+
+.popular-svg{
+  display: inline-block;
+  height: 16px;
+  margin-right: 5px;
+  width: 16px;
+  fill: #222;
+}
+
+#popularspan{
+  font-size: 14px;
+  color: #222;
+  font-weight: 400;
+  padding-bottom: 5px;
+}
+
+.populardropdown{
+  fill: #4c4a4a;
+  height: 7px;
+  transform: rotate(180deg);
+  margin-left: 80px;
+}
+
+#listandgridicon{
+  margin-left: 450px;
+}
+
+.listspan{
+  display: flex;
+}
+
+.listspanbutton{
+  cursor: pointer;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.list-svg{
+  fill: #ccc;
+  display: block;
+  height: 22px;
+  padding: 0;
+  width: 22px;
+}
+
+#Housespics{
+  border-bottom: 1px solid #ededed;
+  border-left: 1px solid #ededed;
+  border-right: 1px solid #ededed;
+  width: 100%;
+  padding: 10px 10px 10px 10px;
+  background-color: #f8f9fb;
+  border-top: none;
+}
+
+#Housespics1{
+  border-bottom: 1px solid #ededed;
+  border-left: 1px solid #ededed;
+  border-right: 1px solid #ededed;
+  width: 100%;
+  padding: 10px 10px 10px 10px;
+  background-color: #f8f9fb;
+  border-top: none;
+}
+
+#Housepicsfirstrow{
+  padding: 5px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width:100%;
+  margin-bottom: 10px;
+}
+
+.Housepicsfirstrow{
+  padding: 5px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width:100%;
+  margin-bottom: 10px;
+}
+
+.firsthousepic{
+  border: 1px solid #ededed;
+  background-color: #fff;
+  width: 30%;
+  height: 430px;
+  margin-bottom: 20px;
+  margin-right: 10px;
+  box-shadow: 3px 3px 10px 0 rgba(0, 0, 0, .1);
+  cursor: pointer;
+  text-decoration: none;
+  color: #222;
+}
+
+#first_house_pic{
+  border: 1px solid #ededed;
+  background-color: #fff;
+  width: 30%;
+  height: 430px;
+  margin-bottom: 20px;
+  margin-right: 10px;
+  box-shadow: 3px 3px 10px 0 rgba(0, 0, 0, .1);
+  cursor: pointer;
+  text-decoration: none;
+  color: #222;
+}
+
+.firstimage{
+  background-image: url(images1/First1.jpg);
+  height: 215.9px;
+  background-size: 100% 100%;
+  border: 1px solid #ededed;
+}
+
+.image-content{
+  display: flex;
+  margin:0;
+  padding:0;
+  justify-content: space-between;
+}
+
+.superhot{
+  width: 80px;
+  align-items: center;
+  height: 25px;
+  background-color: red;
+}
+
+.super{
+  color: #FFF;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 13px;
+  padding-left: 5px;
+}
+
+.titanium{
+  width: 90px;
+  height: 25px;
+  align-items: center;
+  background-color: #313131;
+  border: 1px solid #313131;
+  border-radius: 5px;
+}
+
+._titanium{
+  color: #FFF;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 13px;
+  padding-left: 5px;
+  align-items: center;
+}
+
+.plus{
+  color: rgb(217, 217, 36);
+  font-weight: 600;
+  font-size: 16px;
+  align-items: center;
+}
+
+.imagebottomcontent{
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+  margin-top: 150px;
+}
+
+._picture{
+  width: 35px;
+  height: 21px;
+  background-color: rgba(0, 0, 0, .4);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+}
+
+._picture-svg{
+  height: 13px;
+  width: 13px;
+  fill: #fff;
+  margin-right: 3px;
+  margin-left: 3px;
+ 
+}
+
+.twenty{
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.tags{
+  width: 70px;
+  height: 21px;
+  background-color: rgba(0, 0, 0, .4);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.tag1{
+  height: 12px;
+  width: 10px;
+  cursor: pointer;
+  margin-left: 3px;
+  margin-right: 3px;
+}
+
+.tag2{
+  height: 13px;
+  width: 11px;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-right: 3px;
+}
+
+.tag3{
+  fill: #fff;
+  height: 13px;
+  width: 11px;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-right: 3px;
+}
+
+
+.added{
+  width: 100%;
+  justify-content: space-between;
+  padding: 5px;
+  margin: 5px;
+  display: flex;
+}
+
+._added{
+  color: #a5a5a5;
+  font-size: 12.04px;
+}
+
+.added-images{
+  display: flex;
+  width: 40px;
+  height: 15px;
+  align-items: center;
+  margin-right: 5px;
+}
+
+._price{
+  display: flex;
+  width: 100%;
+  margin: 10px 10px 1px 10px;
+}
+
+.firsaddedsvg{
+  margin-right: 2px;
+}
+.addedsvg2{
+  margin-left: 2px;
+}
+.pkr{
+  font-size: 12px;
+  font-weight: 600;
+  margin-right: 5px;
+  padding-top: 5px;
+}
+
+.crore{
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.b17{
+  margin-left: 10px;
+  width:100%;
+}
+
+.b-17{
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.housespecialities{
+  width:100%;
+  margin-top: 20px;
+  padding:10px;
+}
+
+._housespecialities{
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+}
+
+.beds_{
+  display: flex;
+}
+
+.beds-svg{
+  height: 20px;
+  min-width: 20px;
+  width: 20px;
+  fill: #000;
+  margin-top: 0.5px;
+}
+
+.bedspan{
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.baths-svg{
+  height: 20px;
+  min-width: 20px;
+  width: 20px;
+  fill: #000;
+}
+
+.bathspan{
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.showers-svg{
+  height: 20px;
+  min-width: 20px;
+  width: 20px;
+  fill: #000;
+}
+
+.areaspan{
+  font-weight: 600;
+  font-size: 14px;
+}
+
+
+.whatsapp{
+  width:100%;
+  margin-top: 10px;
+  padding:10px;
+  display: flex;
+  flex-direction: row;
+}
+
+.sms{
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin-right: 5px;
+}
+
+.smsbutton{
+  fill: #33a137;
+  background-color: #fff;
+  border: 1px solid #33a137;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  height: 30px;
+  width: 30px;
+}
+
+.smssvg{
+  height: 15px;
+  width: 15px;
+  margin-top: 2px;
+}
+
+.whatsappbutton{
+  fill: #33a137;
+  background-color: #fff;
+  border: 1px solid #33a137;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  height: 30px;
+  width: 30px;
+}
+
+.whatsappsvg{
+  height: 20px;
+  width: 20px;
+  margin-top: 2px;
+}
+
+.callbutton{
+  margin-top: 2px;
+  fill: #33a137;
+  background-color: #33a137;
+  border: 1px solid #33a137;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  height: 25px;
+  width: 70px;
+  display: flex;
+}
+
+.callsvg{
+  height: 15px;
+  margin-right: 3px;
+  width: 15px;
+  position:absolute;
+  margin-left: 8px;
+  margin-top: 2px;
+}
+
+.call{
+  font-weight: 400;
+  color: #fff;
+  margin-bottom: 3px;
+  position: absolute;
+  margin-left: 25px;
+  margin-top: 2px;
+}
+
+.storiesheading{
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+  padding: 10px 10px 10px 12px;
+}
+
+.stories{
+  border-left: 1px solid #ededed;
+  border-bottom: 1px solid #ededed;
+  border-right: 1px solid #ededed;
+}
+
+._stories{
+  width: 99.5%;
+  margin-left: 5px;
+  margin-right: 0;
+  margin-top: 5px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.firststory{
+  height: 250px;
+  width: 15%;
+
+}
+
+.firststorypic{
+  height: 180px;
+  width: 100%;
+  border: 1px solid #ededed;
+  border-radius: 5px;
+  background-color: #121212;
+  background-size: 100% 100%;
+  background-image: url("images1/firststory1.jpg");
+}
+
+.circle{
+  position: absolute;
+  margin-top: 115px;
+  height: 10px;
+  width: 8.95%;
+  align-items: center;
+}
+
+.circular{
+  border: 2.5px solid #33a137;
+  background-color: transparent;
+  border-radius: 50%;
+  height: 62px;
+  width: 62px;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1.5px;
+}
+
+.companylogo{
+  background-image: url("images1/third.webp");
+  background-color: #fff;
+  background-position-x: 50%;
+  background-position-y: center;
+  background-repeat: no-repeat;
+  background-size: 60%;
+  border-radius: 100%;
+  height: 100%;
+  width: 100%;
+}
+
+.pricegiven{
+  width:100%;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 1px;
+}
+
+.price-pkg{
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pricenumbers{
+  margin-left: 2px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.nothing{
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.marla-type{
+  width: 100%;
+  padding:1px;
+  display: flex;
+  padding: 1px;
+
+}
+
+._marla-type1{
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.marla-type{
+  font-size: 13px;
+}
+
+.firstimage1{
+  background-image: url("images1/Fourth1.jpeg");
+  height: 215.9px;
+  background-size: 100% 100%;
+  border: 1px solid #ededed;
+}
+
+.firstimage2{
+  background-image: url("images1/Fifth.webp");
+  height: 215.9px;
+  background-size: 100% 100%;
+  border: 1px solid #ededed;
+}
+
+.firstimage3{
+  background-image: url("images1/Sixth.webp");
+  height: 215.9px;
+  background-size: 100% 100%;
+  border: 1px solid #ededed;
+}
+
+.firstimage4{
+  background-image: url("images1/Seventh.webp");
+  height: 215.9px;
+  background-size: 100% 100%;
+  border: 1px solid #ededed;
+}
+
+.firstimage5{
+  background-image: url("images1/ninth1.jpg");
+  height: 215.9px;
+  background-size: 100% 100%;
+  border: 1px solid #ededed;
+}
+
+.firstimage6{
+  background-image: url("images1/Tenth1.jpg");
+  height: 215.9px;
+  background-size: 100% 100%;
+  border: 1px solid #ededed;
+}
+
+.firstimage7{
+  background-image: url("images1/eigth.webp");
+  height: 215.9px;
+  background-size: 100% 100%;
+  border: 1px solid #ededed;
+}
+
+.firstimage8{
+  background-image: url("images1/eleventh.webp");
+  height: 215.9px;
+  background-size: 100% 100%;
+  border: 1px solid #ededed;
+}
+
+.firststorypic1{
+  height: 180px;
+  width: 100%;
+  border: 1px solid #ededed;
+  border-radius: 5px;
+  background-color: #121212;
+  background-size: 100% 100%;
+  background-image: url("images1/twelveteth1.jpg");
+}
+
+.firststorypic2{
+  height: 180px;
+  width: 100%;
+  border: 1px solid #ededed;
+  border-radius: 5px;
+  background-color: #121212;
+  background-size: 100% 100%;
+  background-image: url("images1/thirteenth1.jpg");
+}
+
+.firststorypic3{
+  height: 180px;
+  width: 100%;
+  border: 1px solid #ededed;
+  border-radius: 5px;
+  background-color: #121212;
+  background-size: 100% 100%;
+  background-image: url("images1/fourteenth1.jpg");
+}
+
+.firststorypic4{
+  height: 180px;
+  width: 100%;
+  border: 1px solid #ededed;
+  border-radius: 5px;
+  background-color: #121212;
+  background-size: 100% 100%;
+  background-image: url("images1/fifteenth.webp");
+}
+
+.firststorypic5{
+  height: 180px;
+  width: 100%;
+  border: 1px solid #ededed;
+  border-radius: 5px;
+  background-color: #121212;
+  background-size: 100% 100%;
+  background-image: url("images1/seventeenth1.jpg");
+}
+
+
+
+
+
+
+
+
+
+
+

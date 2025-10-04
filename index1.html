@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+      <title>Find Properties</title>
+      <link rel ="stylesheet" href="style1.css"/>
+  </head>
+  <body>
+      <header>
+        
+          <navbar>
+              <nav class="navbar">
+                  <!-- Left Section -->
+                  <div class="navbar-left">
+                    <a href="index.html" class="home-icon" title="Home">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                        <path
+                          fill="currentColor"
+                          d="M29.3 10.4V5h-7.5L16 .8.1 12.3v8.2l2.2-2.2v12.9H12v-7.8h8v7.8h9.7V18.3l2.2 2.2v-8.3l-2.6-1.8z"
+                        ></path>
+                      </svg>
+                    </a>
+          
+                    <div class="nav-items">
+                      <a href="#" class="nav-item">Properties</a>
+                      <a href="#" class="nav-item">Plot Finder</a>
+                      <a href="#" class="nav-item">Area Guides</a>
+                      <a href="#" class="nav-item">Blogs</a>
+                      <a href="#" class="nav-item">Maps</a>
+          
+                      <div class="dropdown">
+                        <a href="#" class="nav-item dropdown-toggle">
+                          <span>Tools</span>
+                          <span class="dropdown-arrow"></span>
+                        </a>
+                        <div class="dropdown-content">
+                          <ul>
+                            <li><a href="#">Home Loan Calculator</a></li>
+                            <li><a href="#">Area Unit Converter</a></li>
+                            <li><a href="#">Land Record Pages</a></li>
+                            <li><a href="#">Construction Cost Calculator</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                      <div class="dropdown">
+                        <a href="#" class="nav-item dropdown-toggle">
+                          <span>More</span>
+                          <span class="dropdown-arrow1"></span>
+                        </a>
+                        <div class="dropdown-contentmore">
+                          <ul>
+                            <li><a href="#">Area Guides</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Maps</a></li>
+                            <li><a href="#">Forum</a></li>
+                            <li><a href="#">Index</a></li>
+                            <li><a href="#">Trends</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+          
+                  <!-- Right Section -->
+                  <div class="navbar-right">
+                    <div class="search-container">
+                      <input type="text" class="search-box" placeholder="Property ID" />
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="search-icon"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0a4.5 4.5 0 1 1-.01-8.99A4.5 4.5 0 0 1 9.5 14z"
+                        ></path>
+                      </svg>
+                    </div>
+          
+                    <a href="#" class="add-property-btn">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                      </svg>
+                      <span>Add Property</span>
+                    </a>
+                    <a href="#" title="اردو" class="urdu">
+                      <img src="images/urdu.png" class="_urdu" />
+                    </a>
+                    <div>
+                      <a title="Pakistan" class="Pakistan">
+                        <span class="_3eece418 a2c3f69a" aria-label="Select country">
+                          <img src="images/pakistan.jpeg" class="pakistan" />
+                        </span>
+                      </a>
+                    </div>
+                    <div class="sitesettings">
+                      <a title="Site settings" class="site">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 32 32"
+                          class="d5dc16b4"
+                          aria-label="Settings button"
+                        >
+                          <path
+                            fill="#fff"
+                            d="M12.3 0l-.4 3.9c-.5.2-1.1.4-1.6.7l-3-2.4-5.2 5.1 2.4 3c-.3.5-.5 1.1-.7 1.6l-3.8.4v7.3l3.9.4c.2.5.4 1.1.7 1.6l-2.4 3 5.2 5.2 3-2.4c.5.3 1.1.5 1.6.7l.4 3.9h7.3l.4-3.9c.5-.2 1.1-.4 1.6-.7l3 2.4 5.2-5.2-2.4-3c.3-.5.5-1.1.7-1.6l3.9-.4v-7.3l-3.9-.4c-.2-.5-.4-1.1-.7-1.6l2.4-3-5.2-5.2-3 2.4c-.5-.3-1.1-.5-1.6-.7L19.7 0h-7.4zM16 8.7c4 0 7.3 3.3 7.3 7.3S20 23.3 16 23.3 8.7 20 8.7 16 12 8.7 16 8.7z"
+                          ></path>
+                        </svg>
+                      </a>
+                      <div aria-haspopup="true" class="dropdown1">
+                        <ul>
+                          <li>
+                            <button
+                              class="c128e6ee _39d45b61"
+                              aria-label="Change area unit"
+                            >
+                              Change Area Unit
+                            </button>
+                          </li>
+                          <li>
+                            <button
+                              class="c128e6ee _39d45b61"
+                              aria-label="Change currency"
+                            >
+                              Change Currency
+                            </button>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="c216ac58" title="Login">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="_7759399c"
+                        viewBox="0 0 32.1 32"
+                        aria-label="Login"
+                      >
+                        <g data-name="Layer 2">
+                          <path
+                            d="M15.6 32a101.4 101.4 0 0 1-12.3-.7A3.8 3.8 0 0 1 0 27.2a17.3 17.3 0 0 1 8.7-12.5l.6-.3.5.5a10 10 0 0 0 6.2 2.4h.1a8.7 8.7 0 0 0 6.1-2.4l.5-.5.6.3A17.3 17.3 0 0 1 32 27.1a3.6 3.6 0 0 1-3 4.2h-.3a111 111 0 0 1-12.8.7zM3.4 29.5a103.6 103.6 0 0 0 12.5.7 104.8 104.8 0 0 0 12.5-.7 1.8 1.8 0 0 0 1.6-2 15 15 0 0 0-7.2-10.7 10.7 10.7 0 0 1-6.9 2.4A11.6 11.6 0 0 1 9 16.8a15.2 15.2 0 0 0-7.2 10.6 2 2 0 0 0 1.6 2.1zM16 16.2a8.1 8.1 0 1 1 8-8.1 8 8 0 0 1-8 8.1zm0-14.3a6.2 6.2 0 1 0 6.2 6.2A6.2 6.2 0 0 0 16 1.9z"
+                            data-name="Layer 1"
+                          ></path>
+                        </g>
+                      </svg>
+                    </div>
+                  </div>
+              </nav>
+          </navbar>
+          <div aria-label="Quick search bar" class="_8c58c8d1">
+              
+              <div class="_6c61d">
+                <a href="/" class="_59828126">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="_89fb456e"
+                    viewBox="0 0 135 27"
+                  >
+                    <path
+                      fill="#231F20"
+                      d="M161.8-154.1v-6.6c0-1.7-.6-2.8-1.8-2.8-.9 0-1.5.6-1.7 1.3-.1.3-.1.7-.1 1v7h-3.6v-6.7c0-1.5-.5-2.6-1.7-2.6-1 0-1.5.7-1.7 1.4-.1.3-.1.6-.1.9v7h-3.6v-8.2c0-1.5 0-2.8-.1-3.8h3.2l.2 1.6h.1c.5-.8 1.6-1.9 3.6-1.9 1.6 0 2.8.8 3.3 2 .4-.6 1-1.1 1.6-1.5.7-.4 1.4-.6 2.3-.6 2.3 0 4.1 1.6 4.1 5.2v7.1h-4zm-23.1-9.6c-1.8 0-2.5 1.8-2.5 3.6 0 2.1.9 3.6 2.5 3.6 1.5 0 2.4-1.5 2.4-3.6 0-1.8-.7-3.6-2.4-3.6zm-.1 9.9c-3.5 0-6.2-2.3-6.2-6.2 0-3.9 2.6-6.4 6.4-6.4 3.7 0 6.2 2.5 6.2 6.2 0 4.4-3.2 6.4-6.4 6.4zm-8.2-9.4c-.4-.2-1.1-.4-2.1-.4-2 0-3.3 1.4-3.2 3.4 0 2.2 1.5 3.4 3.3 3.4.9 0 1.6-.1 2.1-.4l.4 2.8c-.7.3-1.9.5-3.4.5-3.9 0-6.4-2.4-6.4-6.2 0-3.5 2.4-6.4 6.9-6.4 1 0 2.1.2 2.9.5l-.5 2.8zm-12.9 9.4c-1.3 0-2.2-1-2.2-2.3 0-1.3.9-2.3 2.2-2.3 1.3 0 2.2.9 2.2 2.3 0 1.3-.9 2.3-2.2 2.3zm-8.7-.3v-6.7c0-1.6-.5-2.6-1.9-2.6-1 0-1.7.7-1.9 1.4-.1.2-.1.6-.1.9v6.9h-3.7v-8.2c0-1.5 0-2.8-.1-3.8h3.3l.2 1.7h.1c.5-.8 1.7-1.9 3.7-1.9 2.5 0 4.3 1.6 4.3 5.2v7.1h-3.9zm-15.5-9.8c-1.6 0-2.2 1.4-2.3 2.4h4.4c0-.9-.4-2.4-2.1-2.4zm5.5 5H91c.1 1.6 1.7 2.3 3.4 2.3 1.3 0 2.3-.2 3.3-.5l.5 2.5c-1.2.5-2.7.7-4.4.7-4.1 0-6.4-2.4-6.4-6.1 0-3.1 1.9-6.4 6.1-6.4 3.9 0 5.4 3 5.4 6 0 .6-.1 1.2-.1 1.5zm-18.5-5c-1.6 0-2.2 1.4-2.3 2.4h4.4c0-.9-.4-2.4-2.1-2.4zm5.5 5H78c.1 1.6 1.7 2.3 3.4 2.3 1.3 0 2.3-.2 3.3-.5l.5 2.5c-1.2.5-2.7.7-4.4.7-4.1 0-6.4-2.4-6.4-6.1 0-3.1 1.9-6.4 6.1-6.4 3.9 0 5.4 3 5.4 6 0 .6-.1 1.2-.1 1.5zm-17.3 4.8v-6.6c0-1.7-.6-2.8-1.8-2.8-.9 0-1.5.6-1.7 1.3-.1.3-.1.7-.1 1v7h-3.6v-6.7c0-1.5-.5-2.6-1.7-2.6-1 0-1.5.7-1.7 1.4-.1.3-.1.6-.1.9v7h-3.6v-8.2c0-1.5 0-2.8-.1-3.8H57l.2 1.6h.1c.5-.8 1.6-1.9 3.6-1.9 1.6 0 2.8.8 3.3 2 .4-.6 1-1.1 1.6-1.5.7-.4 1.4-.6 2.3-.6 2.3 0 4.1 1.6 4.1 5.2v7.1h-3.7zm-21.2-5.7c-2 0-3.5.4-3.5 1.9 0 1 .6 1.4 1.5 1.4s1.7-.6 1.9-1.4c0-.2.1-.4.1-.6v-1.3zm.5 5.7l-.2-1.2h-.1c-.8 1-2 1.5-3.4 1.5-2.4 0-3.9-1.8-3.9-3.7 0-3.1 2.8-4.6 7.1-4.6v-.2c0-.6-.3-1.6-2.2-1.6-1.2 0-2.5.4-3.3.9l-.7-2.4c.8-.5 2.5-1.1 4.7-1.1 4 0 5.3 2.4 5.3 5.2v4.2c0 1.2 0 2.3.2 2.9h-3.5zm-8.9-3v3H28.4v-2.1l3.8-4.8c.7-.8 1.2-1.4 1.9-2.1h-5.3v-3h9.9v2.2l-3.6 4.6c-.7.8-1.3 1.6-2 2.2h5.8z"
+                    ></path>
+                    <path
+                      fill="#F37A20"
+                      d="M165.5-143.3h-1.3v-5.6h1.3v5.6zm-1.4-6.4v-1.2h1.4v1.2h-1.4zm-2.7 4.1c-.3-.1-.8-.2-1.3-.2-.8 0-1.3.3-1.3.9 0 .5.5.8 1.1.8.8 0 1.5-.5 1.5-1.2v-.3zm-.1 2.3v-.7c-.4.5-1 .8-1.8.8-1.1 0-2-.6-2-1.7 0-1.2 1-1.8 2.3-1.8.7 0 1.1.1 1.5.2v-.1c0-.8-.5-1.2-1.4-1.2-.6 0-1.1.1-1.6.3l-.3-1c.6-.3 1.2-.5 2.1-.5 1.6 0 2.5.9 2.5 2.4v3.3h-1.3zm-6.4 0v-3.1h-3.5v3.1H150v-7.4h1.3v3.1h3.5v-3.1h1.3v7.4h-1.2zm-10.9-2.3c-.3-.1-.8-.2-1.3-.2-.8 0-1.3.3-1.3.9 0 .5.5.8 1.1.8.8 0 1.5-.5 1.5-1.2v-.3zm-.1 2.3v-.7c-.4.5-1 .8-1.8.8-1.1 0-2-.6-2-1.7 0-1.2 1-1.8 2.3-1.8.7 0 1.1.1 1.5.2v-.1c0-.8-.5-1.2-1.4-1.2-.6 0-1.1.1-1.6.3l-.3-1c.6-.3 1.2-.5 2.1-.5 1.6 0 2.5.9 2.5 2.4v3.3h-1.3zm-6.1-4.5v2.7c0 .5.3.7.7.7.3 0 .5-.1.8-.2v1c-.3.2-.7.3-1.2.3-.9 0-1.6-.4-1.6-1.6v-2.9h-.7v-1.1h.7v-1.5h1.3v1.5h1.5v1.1h-1.5zm-4.3 2.2c-.3-.1-.8-.2-1.3-.2-.8 0-1.3.3-1.3.9 0 .5.5.8 1.1.8.8 0 1.5-.5 1.5-1.2v-.3zm0 2.3v-.7c-.4.5-1 .8-1.8.8-1.1 0-2-.6-2-1.7 0-1.2 1-1.8 2.3-1.8.7 0 1.1.1 1.5.2v-.1c0-.8-.5-1.2-1.4-1.2-.6 0-1.1.1-1.6.3l-.3-1c.6-.3 1.2-.5 2.1-.5 1.6 0 2.5.9 2.5 2.4v3.3h-1.3zm-7.4-6.2h-1.5v2.7h1.5c1 0 1.6-.5 1.6-1.3 0-.9-.6-1.4-1.6-1.4zm-.1 3.8h-1.5v2.4h-1.3v-7.4h2.9c1.7 0 2.8 1 2.8 2.5.1 1.7-1.2 2.5-2.9 2.5zm-8.9 2.4v-3.2c0-.9-.4-1.4-1.2-1.4-.7 0-1.3.5-1.3 1.4v3.1h-1.3v-5.6h1.3v.9c.4-.5.9-1 1.7-1 1.3 0 2 .8 2 2.1v3.6h-1.2zm-5.3 0h-1.3v-5.6h1.3v5.6zm-1.4-6.4v-1.2h1.4v1.2h-1.4zm-2.7 4.1c-.3-.1-.8-.2-1.3-.2-.8 0-1.3.3-1.3.9 0 .5.5.8 1.1.8.8 0 1.5-.5 1.5-1.2v-.3zm-.1 2.3v-.7c-.4.5-1 .8-1.8.8-1.1 0-2-.6-2-1.7 0-1.2 1-1.8 2.3-1.8.7 0 1.1.1 1.5.2v-.1c0-.8-.5-1.2-1.4-1.2-.6 0-1.1.1-1.6.3l-.3-1c.6-.3 1.2-.5 2.1-.5 1.6 0 2.5.9 2.5 2.4v3.3h-1.3zm-6.2 0v-3.2c0-.9-.4-1.4-1.1-1.4-.7 0-1.2.5-1.2 1.4v3.1h-1.3v-3.2c0-.9-.4-1.4-1.1-1.4-.7 0-1.2.5-1.2 1.4v3.1h-1.3v-5.6h1.3v.8c.4-.5.8-1 1.7-1 .8 0 1.4.4 1.7 1 .5-.6 1-1 1.9-1 1.2 0 2 .8 2 2.1v3.6h-1.4zm-10.1 0v-.9c-.4.5-.9 1-1.7 1-1.3 0-2-.8-2-2.1v-3.6h1.3v3.2c0 .9.4 1.4 1.2 1.4.7 0 1.3-.5 1.3-1.4v-3.1h1.3v5.6h-1.4zm-6.7 0v-3.1h-3.5v3.1h-1.3v-7.4h1.3v3.1h3.5v-3.1h1.3v7.4h-1.3zm-11.3 1.6l-.1-.5c.6-.1 1-.5.9-1h-.5v-1.4H75v1.2c-.1 1.1-.6 1.6-1.7 1.7zm-2.4-3.9c-.3-.1-.8-.2-1.3-.2-.8 0-1.3.3-1.3.9 0 .5.5.8 1.1.8.8 0 1.5-.5 1.5-1.2v-.3zm-.1 2.3v-.7c-.4.5-1 .8-1.8.8-1.1 0-2-.6-2-1.7 0-1.2 1-1.8 2.3-1.8.7 0 1.1.1 1.5.2v-.1c0-.8-.5-1.2-1.4-1.2-.6 0-1.1.1-1.6.3l-.3-1c.6-.3 1.2-.5 2.1-.5 1.6 0 2.5.9 2.5 2.4v3.3h-1.3zm-6.2-4.5v2.7c0 .5.3.7.7.7.3 0 .5-.1.8-.2v1c-.3.2-.7.3-1.2.3-.9 0-1.6-.4-1.6-1.6v-2.9h-.7v-1.1h.7v-1.5h1.3v1.5h1.5v1.1h-1.5zm-4.2 2.2c-.3-.1-.8-.2-1.3-.2-.8 0-1.3.3-1.3.9 0 .5.5.8 1.1.8.8 0 1.5-.5 1.5-1.2v-.3zm0 2.3v-.7c-.4.5-1 .8-1.8.8-1.1 0-2-.6-2-1.7 0-1.2 1-1.8 2.3-1.8.7 0 1.1.1 1.5.2v-.1c0-.8-.5-1.2-1.4-1.2-.6 0-1.1.1-1.6.3l-.3-1c.6-.3 1.2-.5 2.1-.5 1.6 0 2.5.9 2.5 2.4v3.3h-1.3zm-7.4-6.2h-1.5v2.7H53c1 0 1.6-.5 1.6-1.3 0-.9-.7-1.4-1.6-1.4zm-.1 3.8h-1.5v2.4h-1.3v-7.4H53c1.7 0 2.8 1 2.8 2.5.1 1.7-1.2 2.5-2.9 2.5zm-7.2-1.9c-1.1 0-1.9.7-1.9 2.2v2.1h-1.3v-5.6h1.3v1.3c.3-.8 1-1.4 2-1.4l-.1 1.4zm-6 2c-.3-.1-.8-.2-1.3-.2-.8 0-1.3.3-1.3.9 0 .5.5.8 1.1.8.8 0 1.5-.5 1.5-1.2v-.3zm0 2.3v-.7c-.4.5-1 .8-1.8.8-1.1 0-2-.6-2-1.7 0-1.2 1-1.8 2.3-1.8.7 0 1.1.1 1.5.2v-.1c0-.8-.5-1.2-1.4-1.2-.6 0-1.1.1-1.6.3l-.3-1c.6-.3 1.2-.5 2.1-.5 1.6 0 2.5.9 2.5 2.4v3.3h-1.3zm-6.4 0v-3.1h-3.5v3.1h-1.3v-7.4h1.3v3.1h3.5v-3.1h1.3v7.4h-1.3z"
+                    ></path>
+                    <path
+                      fill="#FFF"
+                      fill-rule="evenodd"
+                      d="M-3.8-165.7H20v22.5H-3.8z"
+                      clip-rule="evenodd"
+                    ></path>
+                    <path
+                      fill="#00A551"
+                      fill-rule="evenodd"
+                      d="M22-164.7v-5.6h-7.8L8-174.7l-16.6 11.9v7.9l2.6-1.9v13.5h5.6c-.3-.9-.3-1.8.2-2.7l6.5-11.4-6 1.5a3 3 0 0 1-3.6-2.1 3 3 0 0 1 2.1-3.6l12.7-3.2h1.3c.1 0 .3.1.4.1.3.1.5.2.8.3 1.5.9 2 2.8 1.2 4.4L9-149.2l6.7-1.7a3 3 0 0 1 3.6 2.1 3 3 0 0 1-2.1 3.6l-7.5 1.9h12.5v-13.5l2.6 1.9v-7.9l-2.8-1.9z"
+                      clip-rule="evenodd"
+                    ></path>
+                    <path
+                      fill="#231F20"
+                      d="M132.2 16.7v-5.1c0-1.4-.4-2.1-1.4-2.1-.7 0-1.1.5-1.3 1-.1.2-.1.5-.1.7v5.5h-2.8v-5.2c0-1.2-.4-2-1.3-2-.7 0-1.2.6-1.4 1.1-.1.2-.1.5-.1.7v5.4H121v-6.4c0-1.2 0-2.2-.1-3h2.4l.1 1.3h.1c.4-.6 1.2-1.5 2.8-1.5 1.2 0 2.2.6 2.6 1.6.3-.5.8-.9 1.2-1.1.5-.3 1.1-.5 1.8-.5 1.8 0 3.2 1.3 3.2 4v5.5h-2.9zm-18-7.5c-1.4 0-1.9 1.4-1.9 2.8 0 1.6.7 2.8 1.9 2.8 1.1 0 1.9-1.1 1.9-2.8 0-1.4-.6-2.8-1.9-2.8zm0 7.7c-2.7 0-4.8-1.8-4.8-4.8s2-4.9 5-4.9c2.9 0 4.8 2 4.8 4.8-.1 3.4-2.5 4.9-5 4.9zm-6.4-7.2c-.3-.2-.9-.3-1.6-.3-1.5 0-2.5 1.1-2.5 2.6 0 1.7 1.1 2.6 2.6 2.6.7 0 1.2-.1 1.7-.3l.3 2.1c-.5.2-1.5.4-2.6.4-3 0-4.9-1.8-4.9-4.8 0-2.7 1.9-5 5.3-5 .8 0 1.6.1 2.2.4l-.5 2.3zm-10 7.2c-1 0-1.7-.7-1.7-1.8 0-1 .7-1.8 1.7-1.8s1.7.7 1.7 1.8-.7 1.8-1.7 1.8zm-6.7-.2v-5.2c0-1.2-.4-2-1.5-2-.8 0-1.3.6-1.5 1.1-.1.2-.1.5-.1.7v5.4h-2.9v-6.4c0-1.2 0-2.2-.1-3h2.5l.1 1.3h.1c.4-.6 1.3-1.5 2.9-1.5 1.9 0 3.3 1.3 3.3 4v5.5h-2.8zM79 9.1c-1.2 0-1.7 1.1-1.8 1.9h3.4c.1-.7-.2-1.9-1.6-1.9zm4.3 3.9h-6c.1 1.2 1.3 1.8 2.6 1.8 1 0 1.8-.1 2.6-.4l.4 2c-1 .4-2.1.6-3.4.6-3.2 0-5-1.8-5-4.8 0-2.4 1.5-5 4.7-5 3 0 4.2 2.3 4.2 4.7 0 .4-.1.9-.1 1.1zM68.9 9.1c-1.2 0-1.7 1.1-1.8 1.9h3.4c.1-.7-.2-1.9-1.6-1.9zm4.3 3.9h-6c.1 1.2 1.3 1.8 2.6 1.8 1 0 1.8-.1 2.6-.4l.4 2c-1 .4-2.1.6-3.4.6-3.2 0-5-1.8-5-4.8 0-2.4 1.5-5 4.7-5 3 0 4.2 2.3 4.2 4.7 0 .4-.1.9-.1 1.1zm-13.4 3.7v-5.1c0-1.4-.4-2.1-1.4-2.1-.7 0-1.1.5-1.3 1-.1.2-.1.5-.1.8v5.5h-2.8v-5.2c0-1.2-.4-2-1.3-2-.7 0-1.2.6-1.4 1.1-.1.2-.1.5-.1.7v5.4h-2.8v-6.4c0-1.2 0-2.2-.1-3h2.4l.1 1.2h.1c.4-.6 1.2-1.5 2.8-1.5 1.2 0 2.2.6 2.6 1.6.3-.5.8-.9 1.2-1.1.5-.3 1.1-.5 1.8-.5 1.8 0 3.2 1.3 3.2 4v5.5h-2.9zm-16.4-4.4c-1.5 0-2.7.3-2.7 1.5 0 .7.5 1.1 1.1 1.1.7 0 1.3-.5 1.5-1.1 0-.2.1-.3.1-.5v-1zm.3 4.4l-.2-.9h-.1c-.6.7-1.6 1.1-2.7 1.1-1.9 0-3-1.4-3-2.9 0-2.4 2.2-3.6 5.5-3.6v-.1c0-.5-.3-1.2-1.7-1.2-1 0-2 .3-2.6.7L38.5 8c.6-.4 1.9-.8 3.6-.8 3.1 0 4.1 1.8 4.1 4v3.2c0 .9 0 1.8.1 2.3h-2.6zm-6.9-2.3v2.3h-8.1V15l2.9-3.7c.5-.6 1-1.1 1.5-1.7H29V7.4h7.6v1.7l-2.8 3.5c-.5.6-1 1.2-1.5 1.7h4.5z"
+                    ></path>
+                    <path
+                      fill="#F37A20"
+                      d="M135 25.1h-1v-4.3h1v4.3zm-1.1-5v-.9h1.1v.9h-1.1zm-2.1 3.2c-.3-.1-.6-.2-1-.2-.6 0-1 .3-1 .7 0 .4.4.6.8.6.7 0 1.1-.4 1.1-.9v-.2zm0 1.8v-.5c-.3.4-.7.6-1.4.6-.8 0-1.5-.5-1.5-1.3 0-.9.7-1.4 1.8-1.4.5 0 .9.1 1.2.2v-.1c0-.6-.4-.9-1.1-.9-.5 0-.8.1-1.2.3l-.3-.8c.5-.2.9-.4 1.6-.4 1.3 0 1.9.7 1.9 1.8v2.6h-1zm-5 0v-2.4H124v2.4h-1v-5.7h1v2.4h2.7v-2.4h1v5.7h-.9zm-8.5-1.8c-.3-.1-.6-.2-1-.2-.6 0-1 .3-1 .7 0 .4.4.6.8.6.7 0 1.1-.4 1.1-.9v-.2zm0 1.8v-.5c-.3.4-.7.6-1.4.6-.8 0-1.5-.5-1.5-1.3 0-.9.7-1.4 1.8-1.4.5 0 .9.1 1.2.2v-.1c0-.6-.4-.9-1.1-.9-.5 0-.8.1-1.2.3l-.3-.8c.5-.2.9-.4 1.6-.4 1.3 0 1.9.7 1.9 1.8v2.6h-1zm-4.8-3.5v2.1c0 .4.2.5.5.5.2 0 .4 0 .6-.1v.9a2 2 0 0 1-.9.2c-.7 0-1.2-.3-1.2-1.3v-2.3h-.5v-.9h.5v-1.2h1v1.2h1.2v.9h-1.2zm-3.3 1.7c-.3-.1-.6-.2-1-.2-.6 0-1 .3-1 .7 0 .4.4.6.8.6.7 0 1.1-.4 1.1-.9v-.2zm0 1.8v-.5c-.3.4-.7.6-1.4.6-.8 0-1.5-.5-1.5-1.3 0-.9.7-1.4 1.8-1.4.5 0 .9.1 1.2.2v-.1c0-.6-.4-.9-1.1-.9-.5 0-.8.1-1.2.3l-.3-.8c.5-.2.9-.4 1.6-.4 1.3 0 1.9.7 1.9 1.8v2.6h-1zm-5.8-4.8h-1.2v2.1h1.2c.8 0 1.2-.4 1.2-1 .1-.8-.4-1.1-1.2-1.1zm0 3h-1.1v1.8h-1v-5.7h2.3c1.3 0 2.2.8 2.2 1.9-.1 1.3-1.1 2-2.4 2zm-6.9 1.8v-2.5c0-.7-.3-1.1-.9-1.1-.6 0-1 .4-1 1.1V25h-1v-4.3h1v.7c.3-.4.7-.8 1.4-.8 1 0 1.5.7 1.5 1.7v2.8h-1zm-4.2 0h-1v-4.3h1v4.3zm-1-5v-.9h1.1v.9h-1.1zm-2.2 3.2c-.3-.1-.6-.2-1-.2-.6 0-1 .3-1 .7 0 .4.4.6.8.6.7 0 1.1-.4 1.1-.9v-.2zm0 1.8v-.5c-.3.4-.7.6-1.4.6-.8 0-1.5-.5-1.5-1.3 0-.9.7-1.4 1.8-1.4.5 0 .9.1 1.2.2v-.1c0-.6-.4-.9-1.1-.9-.5 0-.8.1-1.2.3l-.3-.8c.5-.2.9-.4 1.6-.4 1.3 0 1.9.7 1.9 1.8v2.6h-1zm-4.8 0v-2.5c0-.7-.3-1.1-.9-1.1-.5 0-.9.4-.9 1.1V25h-1v-2.5c0-.7-.3-1-.9-1s-.9.4-.9 1.1V25h-1v-4.3h1v.7c.3-.4.7-.7 1.3-.7.6 0 1.1.3 1.3.8.4-.5.8-.8 1.5-.8.9 0 1.5.6 1.5 1.7v2.8h-1zm-7.8 0v-.7c-.3.4-.7.8-1.4.8-1 0-1.5-.7-1.5-1.7v-2.8h1v2.5c0 .7.3 1.1.9 1.1.6 0 1-.4 1-1.1v-2.4h1v4.3h-1zm-5.2 0v-2.4h-2.7v2.4h-1v-5.7h1v2.4h2.7v-2.4h1v5.7h-1zm-8.8 1.2l-.1-.4c.5-.1.7-.4.7-.8h-.4V24h1.1v1c0 .8-.4 1.2-1.3 1.3zm-1.9-3c-.3-.1-.6-.2-1-.2-.6 0-1 .3-1 .7 0 .4.4.6.8.6.7 0 1.1-.4 1.1-.9v-.2zm0 1.8v-.5c-.3.4-.7.6-1.4.6-.8 0-1.5-.5-1.5-1.3 0-.9.7-1.4 1.8-1.4.5 0 .9.1 1.2.2v-.1c0-.6-.4-.9-1.1-.9-.5 0-.8.1-1.2.3l-.4-.9c.5-.2.9-.4 1.6-.4 1.3 0 1.9.7 1.9 1.8v2.6h-.9zm-4.8-3.5v2.1c0 .4.2.5.5.5.2 0 .4 0 .6-.1v.9a2 2 0 0 1-.9.2c-.7 0-1.2-.3-1.2-1.3v-2.3h-.5v-.9h.5v-1.2h1v1.2H58v.9h-1.2zm-3.3 1.7c-.3-.1-.6-.2-1-.2-.6 0-1 .3-1 .7 0 .4.4.6.8.6.7 0 1.1-.4 1.1-.9v-.2zm0 1.8v-.5c-.3.4-.7.6-1.4.6-.8 0-1.5-.5-1.5-1.3 0-.9.7-1.4 1.8-1.4.5 0 .9.1 1.2.2v-.1c0-.6-.4-.9-1.1-.9-.5 0-.8.1-1.2.3l-.3-.8c.5-.2.9-.4 1.6-.4 1.3 0 1.9.7 1.9 1.8v2.6h-1zm-5.7-4.8h-1.2v2.1h1.2c.8 0 1.2-.4 1.2-1 0-.8-.5-1.1-1.2-1.1zm-.1 3h-1.1v1.8h-1v-5.7h2.3c1.3 0 2.2.8 2.2 1.9-.1 1.3-1.1 2-2.4 2zm-5.6-1.6c-.9 0-1.5.6-1.5 1.7V25h-1v-4.3h1v1c.3-.6.8-1.1 1.5-1.1v1.1zm-4.6 1.6c-.3-.1-.6-.2-1-.2-.6 0-1 .3-1 .7 0 .4.4.6.8.6.7 0 1.1-.4 1.1-.9v-.2zm0 1.8v-.5c-.3.4-.7.6-1.4.6-.8 0-1.5-.5-1.5-1.3 0-.9.7-1.4 1.8-1.4.5 0 .9.1 1.2.2v-.1c0-.6-.4-.9-1.1-.9-.5 0-.8.1-1.2.3l-.3-.8c.5-.2.9-.4 1.6-.4 1.3 0 1.9.7 1.9 1.8v2.6h-1zm-5 0v-2.4h-2.7v2.4h-1v-5.7h1v2.4h2.7v-2.4h1v5.7h-1z"
+                    ></path>
+                    <path
+                      fill="#FFF"
+                      fill-rule="evenodd"
+                      d="M3.7 7.7h18.5v17.4H3.7z"
+                      clip-rule="evenodd"
+                    ></path>
+                    <path
+                      fill="#00A551"
+                      fill-rule="evenodd"
+                      d="M23.8 8.5V4.2h-6.1L12.9.8 0 10v6.1l2-1.5v10.5h4.4c-.2-.7-.2-1.4.2-2.1l5-8.8-4.7 1.2c-1.2.3-2.5-.4-2.8-1.7-.3-1.2.4-2.5 1.7-2.8l9.9-2.4h.9c.1 0 .2 0 .3.1.2.1.4.1.6.2 1.2.7 1.6 2.2.9 3.4l-4.8 8.4 5.2-1.3c1.2-.3 2.5.4 2.8 1.7.3 1.2-.4 2.5-1.7 2.8l-5.8 1.5h9.7V14.8l2 1.5V10l-2-1.5z"
+                      clip-rule="evenodd"
+                    ></path>
+                    <path
+                      fill="#231F20"
+                      d="M417.6-114.1v-7.9c0-2.1-.7-3.3-2.1-3.3-1 0-1.8.7-2.1 1.6-.1.3-.2.8-.2 1.2v8.5h-4.4v-8.2c0-1.9-.7-3.1-2.1-3.1-1.2 0-1.9.9-2.1 1.6-.1.4-.2.8-.2 1.1v8.5H400v-9.9c0-1.8-.1-3.4-.1-4.7h3.8l.2 2h.1c.6-.9 1.9-2.3 4.4-2.3 1.9 0 3.4 1 4 2.5h.1c.5-.7 1.2-1.3 1.9-1.8.8-.5 1.7-.7 2.8-.7 2.8 0 4.9 2 4.9 6.3v8.6h-4.5zm-28.1-11.7c-2.2 0-3 2.2-3 4.4 0 2.5 1 4.4 3 4.4 1.8 0 2.9-1.8 2.9-4.4 0-2.2-.8-4.4-2.9-4.4zm-.1 12c-4.3 0-7.6-2.8-7.6-7.5s3.1-7.7 7.8-7.7c4.5 0 7.5 3.1 7.5 7.5 0 5.3-3.8 7.7-7.7 7.7zm-9.9-11.3c-.5-.2-1.3-.4-2.5-.4-2.4 0-3.9 1.7-3.9 4.1 0 2.7 1.8 4.1 4 4.1 1.1 0 1.9-.2 2.6-.4l.5 3.3c-.8.4-2.3.7-4.1.7-4.7 0-7.7-2.9-7.7-7.5 0-4.3 2.9-7.8 8.4-7.8 1.2 0 2.5.2 3.5.6l-.8 3.3zm-15.7 11.3c-1.6 0-2.7-1.2-2.7-2.7 0-1.6 1.1-2.8 2.7-2.8s2.7 1.1 2.7 2.8c0 1.6-1.1 2.7-2.7 2.7zm-10.5-.3v-8.1c0-1.9-.7-3.2-2.3-3.2-1.3 0-2 .9-2.3 1.7-.1.3-.2.7-.2 1.1v8.4H344v-9.9c0-1.8-.1-3.4-.1-4.7h3.9l.2 2h.1c.6-.9 2.1-2.3 4.5-2.3 3 0 5.2 2 5.2 6.3v8.7h-4.5zM334.5-126c-1.9 0-2.7 1.7-2.8 3h5.4c0-1.2-.5-3-2.6-3zm6.6 6.1h-9.4c.1 1.9 2 2.8 4.1 2.8 1.6 0 2.8-.2 4-.6l.6 3.1c-1.5.6-3.3.9-5.3.9-5 0-7.8-2.9-7.8-7.4 0-3.7 2.3-7.8 7.4-7.8 4.7 0 6.5 3.7 6.5 7.3.1.6 0 1.3-.1 1.7zm-22.4-6.1c-1.9 0-2.7 1.7-2.8 3h5.4c0-1.2-.5-3-2.6-3zm6.7 6.1H316c.1 1.9 2 2.8 4.1 2.8 1.6 0 2.8-.2 4-.6l.6 3.1c-1.5.6-3.3.9-5.3.9-5 0-7.8-2.9-7.8-7.4 0-3.7 2.3-7.8 7.4-7.8 4.7 0 6.5 3.7 6.5 7.3 0 .6-.1 1.3-.1 1.7zm-21 5.8v-7.9c0-2.1-.7-3.3-2.1-3.3-1 0-1.8.7-2.1 1.6-.1.3-.2.8-.2 1.2v8.5h-4.4v-8.2c0-1.9-.7-3.1-2.1-3.1-1.2 0-1.9.9-2.1 1.6-.1.4-.2.8-.2 1.1v8.5h-4.4v-9.9c0-1.8-.1-3.4-.1-4.7h3.8l.2 2h.1c.6-.9 1.9-2.3 4.4-2.3 1.9 0 3.4 1 4 2.5h.1c.5-.7 1.2-1.3 1.9-1.8.8-.5 1.7-.7 2.8-.7 2.8 0 4.9 2 4.9 6.3v8.6h-4.5zm-25.6-6.9c-2.4 0-4.2.5-4.2 2.3 0 1.2.8 1.7 1.8 1.7 1.1 0 2.1-.7 2.4-1.7.1-.2.1-.5.1-.8v-1.5zm.5 6.9l-.3-1.5c-1 1.2-2.4 1.8-4.2 1.8-3 0-4.7-2.1-4.7-4.5 0-3.8 3.4-5.6 8.6-5.6v-.2c0-.8-.4-1.9-2.7-1.9-1.5 0-3.1.5-4 1.1l-.8-2.9c1-.6 3-1.3 5.7-1.3 4.9 0 6.4 2.9 6.4 6.3v5.1c0 1.4.1 2.7.2 3.6h-4.2zm-10.7-3.6v3.6h-12.7v-2.6l4.6-5.8c.8-1 1.5-1.7 2.3-2.6v-.1h-6.4v-3.6h11.9v2.7l-4.4 5.5c-.8 1-1.6 1.9-2.4 2.7v.1h7.1z"
+                    ></path>
+                    <path
+                      fill="#F37A20"
+                      d="M421.9-101h-1.5v-6.8h1.5v6.8zm-1.6-7.8v-1.5h1.7v1.5h-1.7zm-3.3 4.9c-.4-.2-.9-.3-1.5-.3-1 0-1.5.4-1.5 1.1 0 .6.6 1 1.3 1 1 0 1.8-.6 1.8-1.4v-.4zm-.1 2.9v-.8c-.5.6-1.2 1-2.2 1-1.3 0-2.4-.7-2.4-2.1 0-1.5 1.2-2.2 2.7-2.2.8 0 1.3.1 1.9.3v-.2c0-.9-.6-1.4-1.7-1.4-.8 0-1.3.2-1.9.4l-.4-1.2c.7-.3 1.5-.6 2.6-.6 2 0 3 1.1 3 2.9v4h-1.6zm-7.8 0v-3.8h-4.3v3.8h-1.6v-9h1.6v3.7h4.3v-3.7h1.6v9h-1.6zm-13.2-2.9c-.4-.2-.9-.3-1.5-.3-1 0-1.5.4-1.5 1.1 0 .6.6 1 1.3 1 1 0 1.8-.6 1.8-1.4v-.4zm0 2.9v-.8c-.5.6-1.2 1-2.2 1-1.3 0-2.4-.7-2.4-2.1 0-1.5 1.2-2.2 2.7-2.2.8 0 1.3.1 1.9.3v-.2c0-.9-.6-1.4-1.7-1.4-.8 0-1.3.2-1.9.4l-.4-1.2c.7-.3 1.5-.6 2.6-.6 2 0 3 1.1 3 2.9v4h-1.6zm-7.5-5.4v3.3c0 .6.3.8.8.8.3 0 .7-.1 1-.2v1.3c-.4.2-.8.3-1.4.3-1.1 0-1.9-.5-1.9-2v-3.6h-.9v-1.3h.9v-1.9h1.5v1.9h1.8v1.3h-1.8zm-5.2 2.5c-.4-.2-.9-.3-1.5-.3-1 0-1.5.4-1.5 1.1 0 .6.6 1 1.3 1 1 0 1.8-.6 1.8-1.4v-.4zm0 2.9v-.8c-.5.6-1.2 1-2.2 1-1.3 0-2.4-.7-2.4-2.1 0-1.5 1.2-2.2 2.7-2.2.8 0 1.3.1 1.9.3v-.2c0-.9-.6-1.4-1.7-1.4-.8 0-1.3.2-1.9.4l-.4-1.2c.7-.3 1.5-.6 2.6-.6 2 0 3 1.1 3 2.9v4h-1.6zm-9-7.5h-1.8v3.2h1.8c1.2 0 1.9-.7 1.9-1.6.1-1.1-.7-1.6-1.9-1.6zm0 4.6h-1.8v2.9h-1.6v-9h3.5c2.1 0 3.4 1.2 3.4 3 .1 2.1-1.6 3.1-3.5 3.1zm-10.8 2.9v-3.8c0-1.1-.5-1.7-1.4-1.7-.9 0-1.5.6-1.5 1.7v3.8H359v-6.8h1.5v1.1c.4-.6 1.1-1.2 2.1-1.2 1.5 0 2.4 1 2.4 2.6v4.3h-1.6zm-6.5 0h-1.5v-6.8h1.5v6.8zm-1.7-7.8v-1.5h1.7v1.5h-1.7zm-3.3 4.9c-.4-.2-.9-.3-1.5-.3-1 0-1.5.4-1.5 1.1 0 .6.6 1 1.3 1 1 0 1.8-.6 1.8-1.4v-.4zm0 2.9v-.8c-.5.6-1.2 1-2.2 1-1.3 0-2.4-.7-2.4-2.1 0-1.5 1.2-2.2 2.7-2.2.8 0 1.3.1 1.9.3v-.2c0-.9-.6-1.4-1.7-1.4-.8 0-1.3.2-1.9.4l-.4-1.2c.7-.3 1.5-.6 2.6-.6 2 0 3 1.1 3 2.9v4h-1.6zm-7.6 0v-3.8c0-1.1-.5-1.7-1.4-1.7-.8 0-1.4.6-1.4 1.7v3.8H340v-3.9c0-1.1-.5-1.6-1.4-1.6-.9 0-1.4.6-1.4 1.7v3.8h-1.5v-6.8h1.5v1c.4-.6 1-1.2 2.1-1.2 1 0 1.7.5 2 1.2.6-.7 1.3-1.2 2.3-1.2 1.5 0 2.4.9 2.4 2.6v4.3h-1.7zm-12.2 0v-1.1c-.4.6-1.1 1.2-2.1 1.2-1.5 0-2.4-1-2.4-2.6v-4.3h1.5v3.8c0 1.1.5 1.7 1.4 1.7.9 0 1.5-.6 1.5-1.7v-3.8h1.5v6.8h-1.4zm-8.1 0v-3.8h-4.3v3.8h-1.6v-9h1.6v3.7h4.3v-3.7h1.6v9H324zm-13.7 1.9l-.2-.7c.8-.2 1.2-.6 1.1-1.2h-.7v-1.8h1.7v1.5c0 1.5-.6 2.1-1.9 2.2zm-3-4.8c-.4-.2-.9-.3-1.5-.3-1 0-1.5.4-1.5 1.1 0 .6.6 1 1.3 1 1 0 1.8-.6 1.8-1.4v-.4zm0 2.9v-.8c-.5.6-1.2 1-2.2 1-1.3 0-2.4-.7-2.4-2.1 0-1.5 1.2-2.2 2.7-2.2.8 0 1.3.1 1.9.3v-.2c0-.9-.6-1.4-1.7-1.4-.8 0-1.3.2-1.9.4l-.4-1.2c.7-.3 1.5-.6 2.6-.6 2 0 3 1.1 3 2.9v4h-1.6zm-7.5-5.4v3.3c0 .6.3.8.8.8.3 0 .7-.1 1-.2v1.3c-.4.2-.8.3-1.4.3-1.1 0-1.9-.5-1.9-2v-3.6h-.9v-1.3h.9v-1.9h1.5v1.9h1.8v1.3h-1.8zm-5.2 2.5c-.4-.2-.9-.3-1.5-.3-1 0-1.5.4-1.5 1.1 0 .6.6 1 1.3 1 1 0 1.8-.6 1.8-1.4v-.4zm0 2.9v-.8c-.5.6-1.2 1-2.2 1-1.3 0-2.4-.7-2.4-2.1 0-1.5 1.2-2.2 2.7-2.2.8 0 1.3.1 1.9.3v-.2c0-.9-.6-1.4-1.7-1.4-.8 0-1.3.2-1.9.4l-.4-1.2c.7-.3 1.5-.6 2.6-.6 2 0 3 1.1 3 2.9v4h-1.6zm-9-7.5h-1.8v3.2h1.8c1.2 0 1.9-.7 1.9-1.6.1-1.1-.7-1.6-1.9-1.6zm0 4.6h-1.8v2.9h-1.6v-9h3.5c2.1 0 3.4 1.2 3.4 3 .1 2.1-1.6 3.1-3.5 3.1zm-8.8-2.3c-1.4 0-2.3.9-2.3 2.7v2.6H273v-6.8h1.5v1.5c.4-1 1.2-1.7 2.4-1.7l-.1 1.7zm-7.2 2.3c-.4-.2-.9-.3-1.5-.3-1 0-1.5.4-1.5 1.1 0 .6.6 1 1.3 1 1 0 1.8-.6 1.8-1.4v-.4zm0 2.9v-.8c-.5.6-1.2 1-2.2 1-1.3 0-2.4-.7-2.4-2.1 0-1.5 1.2-2.2 2.7-2.2.8 0 1.3.1 1.9.3v-.2c0-.9-.6-1.4-1.7-1.4-.8 0-1.3.2-1.9.4l-.4-1.2c.7-.3 1.5-.6 2.6-.6 2 0 3 1.1 3 2.9v4h-1.6zm-7.9 0v-3.8h-4.3v3.8h-1.6v-9h1.6v3.7h4.3v-3.7h1.6v9h-1.6z"
+                    ></path>
+                    <g fill-rule="evenodd" clip-rule="evenodd">
+                      <path fill="#FFF" d="M308.2-193.9h61.9v58.4h-61.9z"></path>
+                      <path
+                        fill="#00A551"
+                        d="M375.4-191.3v-14.5H355l-16.1-11.5-43.2 31v20.6l6.7-5v35.2H317c-.8-2.2-.7-4.8.6-7l16.9-29.5-15.6 3.9c-4.1 1-8.3-1.5-9.3-5.6s1.5-8.2 5.6-9.3l33-8.2c.1 0 .2 0 .3-.1h.1c.2-.1.4-.1.6-.1.2 0 .5-.1.7-.1h1.6c.3 0 .7.1 1 .2.7.2 1.4.4 2.1.8 4 2.3 5.3 7.4 3 11.3l-16 28.2 17.3-4.4c4.1-1 8.3 1.5 9.3 5.6s-1.5 8.2-5.6 9.3l-19.6 5h32.4v-35.2l6.7 5v-20.6l-6.7-5z"
+                      ></path>
+                    </g>
+                  </svg>
+                </a>
+                <div class="_buybutton">
+                  <div class="_buy-button">
+                    <div class="_buttonbuy">
+                      <button title="Property for sale in Pakistan" class="_button">
+                        <span class="_span-buy">
+                          Buy
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="12"
+                            height="12"
+                            class="_9ea01491"
+                            viewBox="0 0 32 32"
+                          >
+                            <path
+                              d="M7.55 3.36c-.8-.8-.7-2.1.1-2.8.8-.7 2-.7 2.7 0l14 14c.8.8.8 2 0 2.8l-14 14c-.8.8-2 .8-2.8.1-.8-.8-.8-2-.1-2.8l.1-.1 12.6-12.5-12.6-12.7z"
+                            ></path>
+                          </svg>
+                        </span>
+                      </button>
+                    </div>
+                    <div class="_homeinbuybutton">
+                      <div >
+                        <a href="/" class="homeinbuy">
+                          <span class="_span-homes">Homes</span>
+                        </a>
+                        <a href="/plots.html" class="homeinbuy">
+                          <span class="span-plots">Plots</span>
+                        </a>
+                        <a href="/commercial.html" class="homeinbuy">
+                          <span class="span-plots">Commercial</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <a href="/rentals.html" title="Property to rent in Pakistan">
+                    <span id="_span" class="span-plots">Rent</span>
+                  </a>
+                  <a href="/agents.html" title="Real Estate Agents in Pakistan">
+                    <span id="span" class="span-plots">Agents</span>
+                  </a>
+                  <a href="/new-projects/" title="New projects in Pakistan">
+                    <span id="spa" class="span-plots">New Projects</span>
+                  </a>
+                </div>
+              </div>
+          </div>
+      </header>
+      
+      <main>
+        <div id="properties-section">
+          <div id="properties-section-div">
+            <div class="property-section-firstdiv">
+              <div class="purpose-of-property">
+                <label class="purpose-label">Purpose</label>
+                <div class="purpose-tobuy-orforrent">
+                  <span class="purposespan">
+                    <span class="purposebuy">Buy</span>
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="purposebuy-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg>
+                </div>
+              </div>
+              <div class="purpose-of-property1">
+                <label class="purpose-label">City</label>
+                <div class="purpose-tobuy-orforrent">
+                  <span class="purposespan">
+                    <span class="purposebuy">Islamabad</span>
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="purposebuy-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg>
+                </div>
+              </div>
+              <div class="purpose-of-property2">
+                <label class="purpose-label">Location</label>
+                <div class="purpose-tobuy-orforrent">
+                  <!-- <span class="purposespan">
+                    <span class="purposebuy">Buy</span>
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="purposebuy-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg> -->
+                  <input type="text" autocomplete="off">
+                </div>
+              </div>
+              <div class="purpose-of-property3">
+                <label class="purpose-label">Propertytype</label>
+                <div class="purpose-tobuy-orforrent">
+                  <span class="purposespan">
+                    <span class="purposebuy">Buy</span>
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="purposebuy-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg>
+                </div>
+              </div>
+              <div class="purpose-of-property4">
+                <label class="purpose-label">Area (Marla)</label>
+                <div class="purpose-tobuy-orforrent">
+                    <span class="zerospan">
+                      0
+                    </span>
+                    <span class="tospan">to</span>
+                    <span class="anyspan">Any</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="purposebuy-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg>
+                </div>
+              </div>
+            </div>
+            <div class="property-section-seconddiv">
+              <div class="purpose-of-property2">
+                <label class="purpose-label">Price (Pkr)</label>
+                <div class="purpose-tobuy-orforrent">
+                    <span class="zerospan1">
+                      0
+                    </span>
+                    <span class="tospan1">to</span>
+                    <span class="anyspan1">Any</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="purposebuy-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg>
+                </div>
+              </div>
+              <div class="purpose-of-property5">
+                <label class="purpose-label">Beds</label>
+                <div class="purpose-tobuy-orforrent">
+                  <span class="purposespan">
+                    <span class="purposebuy">All</span>
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="purposebuy-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg>
+                </div>
+              </div>
+              <div class="purpose-of-property5">
+                <label class="purpose-label">Baths</label>
+                <div class="purpose-tobuy-orforrent">
+                  <span class="purposespan">
+                    <span class="purposebuy">All</span>
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="purposebuy-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg>
+                </div>
+              </div>
+              <div class="purpose-of-property1">
+                <label class="purpose-label">Keyword</label>
+                <div class="purpose-tobuy-orforrent">
+                  <!-- <span class="purposespan">
+                    <span class="purposebuy">Buy</span>
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="purposebuy-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg> -->
+                  <input type="text" autocomplete="off">
+                </div>
+              </div>
+              <div class="purpose-of-property1">
+                <label class="purpose-label">More Options</label>
+                <div class="purpose-tobuy-orforrent">
+                  <span class="purposespan">
+                    <span class="purposebuy">0 Selected</span>
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="purposebuy-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="islamabadproperty">
+          <div id="islamabad">
+            <div id="islamabad-zameen">
+              <a id="islamabadzameens">Zameen</a>
+              <div id="arrow">></div>
+              <span id="islamabadname">Islamabad Property</span>
+            </div>
+          </div>
+          <div id="totalproperties">
+            <h1>14,629 Properties For Sale in Islamabad</h1>
+            <button id="save-search">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14.68 14" aria-label="Save search icon" class="savesearch-svg "><defs></defs><path class="cls-1" d="M11.57 13.5l-4.23-2.55-4.23 2.55 1.12-4.81L.5 5.46l4.92-.42L7.34.5l1.92 4.53 4.92.42-3.73 3.23 1.12 4.82z"></path></svg>
+              Save Search
+            </button>
+          </div>
+          <div id="propertiesborder">
+            <div>
+              <span id="close">
+                Close
+              </span>
+            </div>
+            <div id="islamabadallpropertytypes">
+              <div id = "islamabadpropertyid">
+                <div class="allhomes">
+                  <div class="all-homes">
+                    <span class="allhomesname">All Homes</span>
+                    <span class="totalnumberofhomes">(14,269)</span>
+                  </div>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="allhomes-svg"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg>
+                </div>
+                <div class="allhomes1">
+                  <div class="all-homes">
+                    <span class="allhomesname1">Houses</span>
+                    <span class="totalnumberofhomes">(10,069)</span>
+                  </div>
+                </div>
+                <div class="allhomes1">
+                  <div class="all-homes">
+                    <span class="allhomesname1">Flats</span>
+                    <span class="totalnumberofhomes1">(3,914)</span>
+                  </div>
+                </div>
+                <div id="islamabadhomesforrent">
+                  <span id="islamabadhomes">Islamabad Homes For Rent</span>
+                </div>
+              </div>
+              <div id ="homelocations">
+                <span id="homelocationtag">
+                  Locations of Homes For Sale in Islamabad 
+                </span>
+                <div id="sort">
+                  <span id="alphabetically">Sort Alphabetically</span>
+                  <div class="checkbox">
+                    <input type="checkbox" readonly="" class="checkboxinput" value="false">
+                    <div class="checkboxbutton"></div>
+                  </div>
+                </div>
+              </div>
+              <div id="unorderedlistsofhomes">
+                <ul class="unorderedlist1">
+                  <li class="list">DHA Defence (1,962)</li>
+                  <li class="list">Bahria Town (1,053)</li>
+                  <li class="list">B-17 (979)</li>
+                  <li class="list">Bani Gala (584)</li>
+                  <li class="list">G-13 (539)</li>
+                  <li class="list">E-11 (496)</li>
+                  <li class="list">Gulberg (479)</li>
+                  <li class="list">Top City 1 (448)</li>
+                  <li class="list">F-8 (421)</li>
+                  <li class="list">G-11 (405)</li>
+                  <li class="list">F-7 (389)</li>
+                </ul>
+                <ul class="unorderedlist1">
+                  <li class="list">Soan Garden(214)</li>
+                  <li class="list">D-17 (206)</li>
+                  <li class="list">H-13 (199)</li>
+                  <li class="list">I-10 (169)</li>
+                  <li class="list">Kashmir Highway (155)</li>
+                  <li class="list">G-10 (143)</li>
+                  <li class="list">F-17 (109)</li>
+                  <li class="list">I-14 (107)</li>
+                  <li class="list">Mumtaz City (106)</li>
+                  <li class="list">E-7 (100)</li>
+                  <li class="list">Faisal Hills (89)</li>
+                  
+                </ul>
+                <ul class="unorderedlist1">
+                  <li class="list">GT Road (62)</li>
+                  <li class="list">G-6 (61)</li>
+                  <li class="list">I-11 (57)</li>
+                  <li class="list">G-14 (54)</li>
+                  <li class="list">E-16 (51)</li>
+                  <li class="list">Bhara Kahu (46)</li>
+                  <li class="list">I-9 (31)</li>
+                  <li class="list">Blue Area (34)</li>
+                  <li class="list">G-8 (27)</li>
+                  <li class="list">CBR Town (59)</li>
+                  <li class="list">Chak Shahzad (58)</li>
+                </ul>
+                <ul class="unorderedlist1">
+                  <li class="list">G-16 (23)</li>
+                  <li class="list">F-15 (23)</li>
+                  <li class="list">Airport Enclave(22)</li>
+                  <li class="list">Tarlai (20)</li>
+                  <li class="list">Tarnol (18)</li>
+                  <li class="list">Pir Sohawa (16)</li>
+                  <li class="list">Taramrri (15)</li>
+                  <li class="list">PECHS (13)</li>
+                  <li class="list">E-17 (10)</li>
+                  <li class="list">Shaheen Town (9)</li>
+                  <li class="list">Marwa Town (10)</li>
+                </ul>
+              </div>
+              <div id="viewalllocations">
+                <a id="viewall">View All Locations in Islamabad</a>
+              </div>
+            </div>
+          </div>
+          <div id="propertieswithpictures">
+            <div id ="upperdiv">
+              <span id="numbers">
+                1 to 25 of 14,269 Homes
+              </span>
+              <div id="popular">
+                <svg xmlns="http://www.w3.org/2000/svg" class="popular-svg" viewBox="0 0 32 32"><path d="M26.9 5.9c.6 0 1.1.5 1.1 1.1v15.2l2.2-1.8c.5-.4 1.2-.3 1.6.1.4.5.3 1.2-.1 1.6L30 23.5l-1.2 1-.9.8-.9.7-1-.6-.4-.4-1.7-1.4-1.7-1.4c-.5-.4-.5-1.1-.1-1.6s1.1-.5 1.6-.1l2.2 1.8V7c-.1-.6.3-1.1 1-1.1zm-8.3.2c.7 0 1.3.6 1.3 1.3 0 .7-.6 1.3-1.3 1.3H1.3C.6 8.6 0 8.1 0 7.4c0-.7.6-1.3 1.3-1.3h17.3zm0 5.8c.7 0 1.3.6 1.3 1.3 0 .7-.6 1.3-1.3 1.3H5.1c-.7 0-1.3-.6-1.3-1.3 0-.7.6-1.3 1.3-1.3h13.5zm0 5.7c.7 0 1.3.6 1.3 1.3 0 .7-.6 1.3-1.3 1.3H8.9c-.7 0-1.3-.6-1.3-1.3 0-.7.6-1.3 1.3-1.3h9.7zm0 5.7c.7 0 1.3.6 1.3 1.3 0 .7-.6 1.3-1.3 1.3h-5.9c-.7 0-1.3-.6-1.3-1.3 0-.7.6-1.3 1.3-1.3h5.9z"></path></svg>
+                <span id="popularspan">Popular</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" class="populardropdown"><path class="cls-1" d="M12 6L6 0 0 6h12z"></path></svg>
+              </div>
+              <div id="listandgridicon">
+                <span class="listspan">
+                  <span role="button" class="listspanbutton" aria-label="List view">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="list-svg " viewBox="0 0 32 32">
+                      <path d="M4.6 4.3c0 1.3-1 2.3-2.3 2.3S0 5.6 0 4.3C0 3 1 2 2.3 2s2.3 1 2.3 2.3M11.5 2h18.3C31 2 32 3 32 4.3c0 1.3-1 2.3-2.3 2.3H11.5a2.6 2.6 0 0 1-2.3-2.3c0-1.3 1-2.3 2.3-2.3zM4.6 16c0 1.3-1 2.3-2.3 2.3S0 17.3 0 16s1-2.3 2.3-2.3 2.3 1 2.3 2.3m6.9-2.3h18.3c1.2.1 2.2 1.1 2.3 2.3 0 1.3-1 2.3-2.3 2.3H11.5A2.6 2.6 0 0 1 9.2 16c0-1.3 1-2.3 2.3-2.3zm-6.9 14c0 1.3-1 2.3-2.3 2.3S0 29 0 27.7s1-2.3 2.3-2.3 2.3 1 2.3 2.3m6.9-2.3h18.3c1.2.1 2.2 1.1 2.3 2.3 0 1.3-1 2.3-2.3 2.3H11.5a2.6 2.6 0 0 1-2.3-2.3c0-1.3 1-2.3 2.3-2.3z"></path>
+                    </svg>
+                  </span>
+                  <span role="button" class="listspanbutton" aria-label="Grid view">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="list-svg" viewBox="0 0 32 32">
+                      <path d="M0 7V1.8C0 .8.8 0 1.8 0H7c1 0 1.8.8 1.8 1.8V7C8.8 8 8 8.8 7 8.8H1.8C.8 8.8 0 8 0 7zm25 1.8h5.2c1 0 1.8-.8 1.8-1.8V1.8c0-1-.8-1.8-1.8-1.8H25c-1 0-1.8.8-1.8 1.8V7c0 1 .8 1.8 1.8 1.8zm-11.6 0h5.2c1 0 1.8-.8 1.8-1.8V1.8c0-1-.8-1.8-1.8-1.8h-5.2c-1 0-1.8.8-1.8 1.8V7c0 1 .8 1.8 1.8 1.8zm-1.8 9.7c0 1 .8 1.8 1.8 1.8h5.2c1 0 1.8-.8 1.8-1.8v-5.2c0-1-.8-1.8-1.8-1.8h-5.2c-1 0-1.8.8-1.8 1.8v5.2zm0 11.7c0 1 .8 1.8 1.8 1.8h5.2c1 0 1.8-.8 1.8-1.8V25c0-1-.8-1.8-1.8-1.8h-5.2c-1 0-1.8.8-1.8 1.8v5.2zm18.6-7H25c-1 0-1.8.8-1.8 1.8v5.2c0 1 .8 1.8 1.8 1.8h5.2c1 0 1.8-.8 1.8-1.8V25c0-1-.8-1.8-1.8-1.8zm0-11.6H25c-1 0-1.8.8-1.8 1.8v5.2c0 1 .8 1.8 1.8 1.8h5.2c1 0 1.8-.8 1.8-1.8v-5.2c0-1-.8-1.8-1.8-1.8zM0 30.2c0 1 .8 1.8 1.8 1.8H7c1 0 1.8-.8 1.8-1.8V25c0-1-.8-1.8-1.8-1.8H1.8C.8 23.2 0 24 0 25v5.2zm0-11.6c0 1 .8 1.8 1.8 1.8H7c1 0 1.8-.8 1.8-1.8v-5.2c0-1-.8-1.8-1.8-1.8H1.8c-1 0-1.8.8-1.8 1.8v5.2z"></path>
+                    </svg>
+                  </span>
+                </span>
+              </div>
+            </div>
+            <div id="Housespics">
+              <div id="Housepicsfirstrow">
+                <a href="index2.html" class="firsthousepic">
+                  <div class="firstimage">
+                    <div class="image-content">
+                      <div class="superhot">
+                        <span class="super">
+                          Super Hot
+                        </span>
+                      </div>
+                      <div class="titanium">
+                        <span class="_titanium">Titanium</span>
+                        <span class="plus">+</span>
+                      </div>
+                    </div>
+                    <div class="imagebottomcontent">
+                      <div class="_picture">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="_picture-svg"><path fill="none" d="M0 0h16v16H0z"></path><g fill="#fff" data-name="Icon ionic-ios-camera"><path d="M9.8 8.24a2.08 2.08 0 1 1-2.08-2.09 2.08 2.08 0 0 1 2.08 2.1z"></path><path d="M13.57 4.06H11.6a.59.59 0 0 1-.44-.2c-1.03-1.15-1.4-1.54-1.83-1.54h-3.1c-.43 0-.84.4-1.88 1.55a.58.58 0 0 1-.43.2h-.14v-.3a.3.3 0 0 0-.29-.29h-.94c-.16 0-.3.13-.3.58H2A1.18 1.18 0 0 0 .77 5.18v6.37a1.25 1.25 0 0 0 1.21 1.2h11.6a1.16 1.16 0 0 0 1.1-1.2V5.17a1.08 1.08 0 0 0-1.1-1.1zm-5.7 7.26a3.1 3.1 0 1 1 2.95-2.95 3.1 3.1 0 0 1-2.95 2.95zm3.33-5.16a.47.47 0 1 1 .47-.47.47.47 0 0 1-.47.47z"></path></g></svg>
+                        <span class="twenty">33</span>
+                      </div>
+                      <div class="tags">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag1" viewBox="0 0 9 13"><path fill="#FFF" d="M4.5 0C2 0 0 2 0 4.4 0 7.8 4.5 13 4.5 13S9 7.8 9 4.4C9 2 7 0 4.5 0zm0 6.3c-1.1 0-1.9-.9-1.9-1.9a2 2 0 0 1 1.9-1.9c1.1 0 1.9.8 1.9 1.9 0 1-.8 1.9-1.9 1.9z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag2" viewBox="0 0 13 12"><path fill="#FFF" d="M9.7 2V0L13 3.3 9.7 6.6V4.3c-3.9.5-5.8 4.8-5.8 4.8 0-3.6 2.5-6.7 5.8-7.1zm1.2 9.2H.8V2.5H7a12 12 0 0 1 2-.8H.4c-.2 0-.4.2-.4.4v9.5c0 .3.2.4.4.4h10.9c.2 0 .4-.2.4-.4V5.2l-.8.8v5.2z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 20 18.4" width="12" height="11" class="tag3"><path d="M10 18.4L8.6 17C3.4 12.4 0 9.3 0 5.5A5.5 5.5 0 0 1 5.5 0 6 6 0 0 1 10 2a6 6 0 0 1 4.5-2A5.5 5.5 0 0 1 20 5.5c0 3.8-3.4 6.9-8.6 11.5z"></path></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="added">
+                    <span class="_added">Added: 18 hours ago</span>
+                    <div class="added-images">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="firstaddedsvg" viewBox="0 0 32 32"><g fill="#C32C2B"><path d="M6.4 27.4h-.2l-.1-.3c-3-3.8-3.5-8.4-1.6-13.6-.6-1-1-2-1.1-3.2l-.2-.3-.3.1c-2.6 4.3-4.8 10.6-.5 16 1.8 1.8 4.3 3 6.9 3.3a8 8 0 0 1-2.9-2z"></path><path d="M15.6 29.6c-3.1.1-6.1-1-8.3-3.3-4.3-5.4-2.1-11.7.5-16h.4c.1 0 .2 0 .2.2.1 1.7.8 3.2 2 4.4.4-1.4 1.1-2.8 2-4 1.8-2.3 2.5-5.2 2-8l.2-.4h.1l.2.1.5.6c1.2 1.4 2.3 3 3.2 4.5.9 2 1.5 3.8 1.8 6 .7-.6 1.3-1.3 1.7-2 .3-1 .3-2-.1-3l.1-.4h.4a16 16 0 0 1 4.9 11.8 10 10 0 0 1-6.8 9c-1.7.3-3.3.5-5 .5zm-.9-13.8c-.8.8-1.5 1.8-2.1 2.8a9.1 9.1 0 0 0-1.4 4.2c0 3.6 2 6.2 4.6 6.2 1.4 0 2.8-.6 3.7-1.7 1-1 1.4-2.7 1.2-4.2-.4-1.6-1.1-3.2-2.2-4.5-.2.6-.5 1.1-.9 1.5l-.6.5h-.1c-.5 0-.9-.3-1.3-.7a5.8 5.8 0 0 1-.9-4z"></path><path d="M31.9 18a15 15 0 0 0-4.8-9.8h-.4c-.1.1-.2.2-.1.3.3 1 .4 2 .1 3l-.1.1c1 2 1.7 4.1 1.9 6.3.6 4.7-1.8 9.4-6 11.6.9 0 1.8-.3 2.7-.6C29 27.5 31.7 24 32 20l-.1-2z"></path></g></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-label="Trusted badge" class="addedsvg2"><g fill="#34A048"><path d="M25.3 16.8V6.5l-5-1.3-4.1-1h-.3l-4 1c-1.8.3-3.5.8-5.3 1.2V17c-.1 2.1.7 4.2 2 5.8 2 2.3 4.5 4.1 7.2 5.2 2.5-1 4.7-2.5 6.6-4.4 2-1.7 3-4.2 2.9-6.7zm-3.2-4.4l-2.5 3.2-4 5.2c-.8 1-1.3 1-2.1 0L9.9 16a1 1 0 0 1 0-1.5c.4-.4 1.1-.3 1.5.1l2.6 2.3.6.5.3-.5 5.6-5.5.7-.5c.4 0 .9.1 1.1.5.1.2.1.7-.2 1.1z"></path><path d="M29.1 16.8V5a2 2 0 0 0-1.7-2.2l-6-1.5L16.8.1h-1.7l-4.5 1.1-6.1 1.5C3.5 3 2.7 4 2.8 5v11.9c-.1 3 1 6 2.9 8.2a25 25 0 0 0 9.3 6.7l.9.2c.3 0 .7 0 1-.2a24 24 0 0 0 8.4-5.7c2.6-2.3 4-5.7 3.8-9.2zm-4.8 8.5c-2.3 2.3-5 4.1-7.9 5.3-.2.1-.5.1-.8 0a22 22 0 0 1-8.8-6.3c-1.8-2-2.7-4.7-2.6-7.4V5c0-.5.1-.8.6-.9l10.6-2.6h1C20 2.4 23.5 3.2 27 4c.5.1.6.4.6.8v11.8c.3 3.4-1 6.5-3.3 8.7z"></path></g></svg>
+                    </div>
+                  </div>
+                  <div class="_price">
+                    <span class="pkr">PKR</span>
+                    <span class="crore">4.4 Crore</span>
+                  </div>
+                  <div class="b17">
+                    <span class="b-17">Top City 1 - Block A, Top City 1</span>
+                  </div>
+                  <div class="housespecialities">
+                    <div class="_housespecialities">
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="beds-svg"><g fill="none"><path d="M0 0h24v24H0z"></path><g data-name="Icon awesome-bed"><path d="M8.4 11.8a2 2 0 1 0-2-2 2 2 0 0 0 2 2zm8.8-3.2h-5.6a.4.4 0 0 0-.4.4v3.6H5.6V7.4a.4.4 0 0 0-.4-.4h-.8a.4.4 0 0 0-.4.4v8.8a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4V15h12.8v1.2a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4v-4.8a2.8 2.8 0 0 0-2.8-2.8z"></path><path fill="#000" d="M13.2 10.6V13H18v-1.6a.8.8 0 0 0-.8-.8h-4M4.4 7h.8c.22 0 .4.18.4.4v5.2h5.6V9c0-.22.18-.4.4-.4h5.6a2.8 2.8 0 0 1 2.8 2.8v4.8a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V15H5.6v1.2a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V7.4c0-.22.18-.4.4-.4zm4 .8a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"></path></g></g></svg>
+                        <span class="bedspan" aria-label="Beds">5</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="baths-svg"><g fill="none"><g data-name="Icon awesome-bath"><path d="M19.25 12H6.5V7.5a1 1 0 0 1 1.84-.54 2.12 2.12 0 0 0 .22 2.6.38.38 0 0 0 0 .5l.37.37a.38.38 0 0 0 .53 0l2.97-2.98a.38.38 0 0 0 0-.52l-.36-.36a.38.38 0 0 0-.5-.01 2.12 2.12 0 0 0-2.02-.48A2.5 2.5 0 0 0 5 7.5V12h-.25a.75.75 0 0 0-.75.75v.5a.75.75 0 0 0 .75.75H5v1a3 3 0 0 0 1 2.24v1a.75.75 0 0 0 .75.76h.5a.75.75 0 0 0 .75-.75V18h8v.25a.75.75 0 0 0 .75.75h.5a.75.75 0 0 0 .75-.75v-1.01A3 3 0 0 0 19 15v-1h.25a.75.75 0 0 0 .75-.75v-.5a.75.75 0 0 0-.75-.75z"></path><path fill="#000" d="M7 14v1c0 .4.2.63.33.75l.29.25h8.76l.3-.25A1 1 0 0 0 17 15v-1H7m.5-9c.85 0 1.6.43 2.05 1.08a2.12 2.12 0 0 1 2 .48.37.37 0 0 1 .52 0l.36.37c.14.14.14.38 0 .53l-2.97 2.97a.38.38 0 0 1-.53 0l-.36-.36a.37.37 0 0 1 0-.5 2.12 2.12 0 0 1-.23-2.6 1 1 0 0 0-1.84.54v4.5h12.75c.4 0 .75.34.75.75v.5c0 .41-.34.75-.75.75H19v1a3 3 0 0 1-1 2.24v1c0 .42-.34.76-.75.76h-.5a.75.75 0 0 1-.75-.75v-.25H8v.25c0 .41-.34.75-.75.75h-.5a.75.75 0 0 1-.75-.76v-1.01A3 3 0 0 1 5 15v-1h-.25a.75.75 0 0 1-.75-.75v-.5c0-.4.34-.75.75-.75H5V7.5A2.5 2.5 0 0 1 7.5 5z"></path></g><path d="M0 0h24v24H0z"></path></g></svg>
+                        <span class="bathspan" aria-label="Baths">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="showers-svg"><path d="M10.4 16.83L9.53 16 8.1 17.4 8 6.57l1.5 1.56.9-.95L7.23 4l-3.2 3.17.9.95 1.5-1.56.12 10.85-1.6-1.51-.92.93L7.22 20zm8.8 2.37a.8.8 0 0 0 .8-.8V5.6a.8.8 0 0 0-.8-.8h-4.8a.8.8 0 0 0-.8.8v12.8a.8.8 0 0 0 .8.8zm-.8-1.6h-3.2V16h1.6v-1.6h-1.6v-1.6h1.6v-1.6h-1.6V9.6h1.6V8h-1.6V6.4h3.2z"></path></svg>
+                        <span class="areaspan">10 Marla</span>
+                      </span>                    
+                    </div>
+                  </div>
+                  <div class="whatsapp">
+                    <div class="sms">
+                      <button class="smsbutton" aria-label="Send email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="smssvg"><path fill="#28B16E" d="M28.7 5.3H3.3A3.3 3.3 0 0 0 0 8.6v14.8c0 1.8 1.4 3.3 3.3 3.3h25.4c1.8 0 3.3-1.4 3.3-3.3V8.7c0-1.9-1.4-3.3-3.3-3.4zm-17 12l-8 6.6c-.3.1-.6.1-1-.2-.2-.3 0-.7.2-1l8-6.6c.3-.3.7-.1 1 .1.2.4.1.8-.2 1zm17.5 6.4c-.3.2-.6.3-1 0l-8-6.6c-.2-.1-.2-.5 0-.8 0-.3.6-.3.8 0l8 6.6c.4.1.4.5.2.8zm0-14.5l-11 7.5c-.6.4-1.4.6-2 .7-.9 0-1.6-.3-2.2-.7L3 9.2c-.4-.2-.4-.6-.2-.9.2-.3.6-.4 1-.2l10.8 7.5c.8.5 1.9.5 2.7 0l11-7.5c.2-.3.6-.1.8 0 .3.4.3.8 0 1z"></path></svg>
+                      </button>
+                      <button class="whatsappbutton" aria-label="Whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" data-name="Group 5" viewBox="0 0 20 20" class="whatsappsvg"><path fill="none" d="M0 0h20v20H0z"></path><path fill="#4caf50" d="M10 3.6a6.4 6.4 0 0 0-5.18 10.15l-.8 2.38 2.46-.79A6.4 6.4 0 1 0 10 3.6z"></path><path fill="#fafafa" d="M13.83 12.72a1.86 1.86 0 0 1-1.3.93c-.34.08-.79.13-2.3-.5a8.26 8.26 0 0 1-3.27-2.9 3.79 3.79 0 0 1-.78-2 2.12 2.12 0 0 1 .67-1.61.95.95 0 0 1 .67-.24h.22c.2.02.3.03.42.34l.6 1.43a.4.4 0 0 1 .02.35 1.14 1.14 0 0 1-.21.3c-.1.12-.2.2-.29.32-.09.1-.19.22-.08.42a5.87 5.87 0 0 0 1.07 1.33 4.83 4.83 0 0 0 1.54.96.41.41 0 0 0 .47-.08 8 8 0 0 0 .51-.68.37.37 0 0 1 .47-.15c.18.07 1.12.53 1.32.63s.32.14.36.23a1.66 1.66 0 0 1-.11.92z"></path></svg>
+                      </button>
+                      <button class="callbutton" type="button" aria-label="Call">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="#fff" class="callsvg"><path d="M13.3 10.3A7.6 7.6 0 0 1 11 10a.7.7 0 0 0-.7.1l-1 1.4a10.1 10.1 0 0 1-4.6-4.6L6 5.7A.7.7 0 0 0 6 5a7.4 7.4 0 0 1-.3-2.3A.7.7 0 0 0 5 2H2.8c-.4 0-.8.2-.8.7A11.4 11.4 0 0 0 13.3 14a.7.7 0 0 0 .7-.8V11a.7.7 0 0 0-.7-.6z"></path></svg>
+                        <div class="calldiv"></div>
+                        <span class="call">CALL</span>
+                      </button>
+                    </div>
+                  </div>
+                </a>
+                <div class="firsthousepic">
+                  <div class="firstimage1">
+                    <div class="image-content">
+                      <div class="superhot">
+                        <span class="super">
+                          Super Hot
+                        </span>
+                      </div>
+                      <div class="titanium">
+                        <span class="_titanium">Titanium</span>
+                        <span class="plus">+</span>
+                      </div>
+                    </div>
+                    <div class="imagebottomcontent">
+                      <div class="_picture">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="_picture-svg"><path fill="none" d="M0 0h16v16H0z"></path><g fill="#fff" data-name="Icon ionic-ios-camera"><path d="M9.8 8.24a2.08 2.08 0 1 1-2.08-2.09 2.08 2.08 0 0 1 2.08 2.1z"></path><path d="M13.57 4.06H11.6a.59.59 0 0 1-.44-.2c-1.03-1.15-1.4-1.54-1.83-1.54h-3.1c-.43 0-.84.4-1.88 1.55a.58.58 0 0 1-.43.2h-.14v-.3a.3.3 0 0 0-.29-.29h-.94c-.16 0-.3.13-.3.58H2A1.18 1.18 0 0 0 .77 5.18v6.37a1.25 1.25 0 0 0 1.21 1.2h11.6a1.16 1.16 0 0 0 1.1-1.2V5.17a1.08 1.08 0 0 0-1.1-1.1zm-5.7 7.26a3.1 3.1 0 1 1 2.95-2.95 3.1 3.1 0 0 1-2.95 2.95zm3.33-5.16a.47.47 0 1 1 .47-.47.47.47 0 0 1-.47.47z"></path></g></svg>
+                        <span class="twenty">33</span>
+                      </div>
+                      <div class="tags">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag1" viewBox="0 0 9 13"><path fill="#FFF" d="M4.5 0C2 0 0 2 0 4.4 0 7.8 4.5 13 4.5 13S9 7.8 9 4.4C9 2 7 0 4.5 0zm0 6.3c-1.1 0-1.9-.9-1.9-1.9a2 2 0 0 1 1.9-1.9c1.1 0 1.9.8 1.9 1.9 0 1-.8 1.9-1.9 1.9z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag2" viewBox="0 0 13 12"><path fill="#FFF" d="M9.7 2V0L13 3.3 9.7 6.6V4.3c-3.9.5-5.8 4.8-5.8 4.8 0-3.6 2.5-6.7 5.8-7.1zm1.2 9.2H.8V2.5H7a12 12 0 0 1 2-.8H.4c-.2 0-.4.2-.4.4v9.5c0 .3.2.4.4.4h10.9c.2 0 .4-.2.4-.4V5.2l-.8.8v5.2z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 20 18.4" width="12" height="11" class="tag3"><path d="M10 18.4L8.6 17C3.4 12.4 0 9.3 0 5.5A5.5 5.5 0 0 1 5.5 0 6 6 0 0 1 10 2a6 6 0 0 1 4.5-2A5.5 5.5 0 0 1 20 5.5c0 3.8-3.4 6.9-8.6 11.5z"></path></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="added">
+                    <span class="_added">Added: 18 hours ago</span>
+                    <div class="added-images">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="firstaddedsvg" viewBox="0 0 32 32"><g fill="#C32C2B"><path d="M6.4 27.4h-.2l-.1-.3c-3-3.8-3.5-8.4-1.6-13.6-.6-1-1-2-1.1-3.2l-.2-.3-.3.1c-2.6 4.3-4.8 10.6-.5 16 1.8 1.8 4.3 3 6.9 3.3a8 8 0 0 1-2.9-2z"></path><path d="M15.6 29.6c-3.1.1-6.1-1-8.3-3.3-4.3-5.4-2.1-11.7.5-16h.4c.1 0 .2 0 .2.2.1 1.7.8 3.2 2 4.4.4-1.4 1.1-2.8 2-4 1.8-2.3 2.5-5.2 2-8l.2-.4h.1l.2.1.5.6c1.2 1.4 2.3 3 3.2 4.5.9 2 1.5 3.8 1.8 6 .7-.6 1.3-1.3 1.7-2 .3-1 .3-2-.1-3l.1-.4h.4a16 16 0 0 1 4.9 11.8 10 10 0 0 1-6.8 9c-1.7.3-3.3.5-5 .5zm-.9-13.8c-.8.8-1.5 1.8-2.1 2.8a9.1 9.1 0 0 0-1.4 4.2c0 3.6 2 6.2 4.6 6.2 1.4 0 2.8-.6 3.7-1.7 1-1 1.4-2.7 1.2-4.2-.4-1.6-1.1-3.2-2.2-4.5-.2.6-.5 1.1-.9 1.5l-.6.5h-.1c-.5 0-.9-.3-1.3-.7a5.8 5.8 0 0 1-.9-4z"></path><path d="M31.9 18a15 15 0 0 0-4.8-9.8h-.4c-.1.1-.2.2-.1.3.3 1 .4 2 .1 3l-.1.1c1 2 1.7 4.1 1.9 6.3.6 4.7-1.8 9.4-6 11.6.9 0 1.8-.3 2.7-.6C29 27.5 31.7 24 32 20l-.1-2z"></path></g></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-label="Trusted badge" class="addedsvg2"><g fill="#34A048"><path d="M25.3 16.8V6.5l-5-1.3-4.1-1h-.3l-4 1c-1.8.3-3.5.8-5.3 1.2V17c-.1 2.1.7 4.2 2 5.8 2 2.3 4.5 4.1 7.2 5.2 2.5-1 4.7-2.5 6.6-4.4 2-1.7 3-4.2 2.9-6.7zm-3.2-4.4l-2.5 3.2-4 5.2c-.8 1-1.3 1-2.1 0L9.9 16a1 1 0 0 1 0-1.5c.4-.4 1.1-.3 1.5.1l2.6 2.3.6.5.3-.5 5.6-5.5.7-.5c.4 0 .9.1 1.1.5.1.2.1.7-.2 1.1z"></path><path d="M29.1 16.8V5a2 2 0 0 0-1.7-2.2l-6-1.5L16.8.1h-1.7l-4.5 1.1-6.1 1.5C3.5 3 2.7 4 2.8 5v11.9c-.1 3 1 6 2.9 8.2a25 25 0 0 0 9.3 6.7l.9.2c.3 0 .7 0 1-.2a24 24 0 0 0 8.4-5.7c2.6-2.3 4-5.7 3.8-9.2zm-4.8 8.5c-2.3 2.3-5 4.1-7.9 5.3-.2.1-.5.1-.8 0a22 22 0 0 1-8.8-6.3c-1.8-2-2.7-4.7-2.6-7.4V5c0-.5.1-.8.6-.9l10.6-2.6h1C20 2.4 23.5 3.2 27 4c.5.1.6.4.6.8v11.8c.3 3.4-1 6.5-3.3 8.7z"></path></g></svg>
+                    </div>
+                  </div>
+                  <div class="_price">
+                    <span class="pkr">PKR</span>
+                    <span class="crore">8.8 Crore</span>
+                  </div>
+                  <div class="b17">
+                    <span class="b-17">B-17, Islamabad</span>
+                  </div>
+                  <div class="housespecialities">
+                    <div class="_housespecialities">
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="beds-svg"><g fill="none"><path d="M0 0h24v24H0z"></path><g data-name="Icon awesome-bed"><path d="M8.4 11.8a2 2 0 1 0-2-2 2 2 0 0 0 2 2zm8.8-3.2h-5.6a.4.4 0 0 0-.4.4v3.6H5.6V7.4a.4.4 0 0 0-.4-.4h-.8a.4.4 0 0 0-.4.4v8.8a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4V15h12.8v1.2a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4v-4.8a2.8 2.8 0 0 0-2.8-2.8z"></path><path fill="#000" d="M13.2 10.6V13H18v-1.6a.8.8 0 0 0-.8-.8h-4M4.4 7h.8c.22 0 .4.18.4.4v5.2h5.6V9c0-.22.18-.4.4-.4h5.6a2.8 2.8 0 0 1 2.8 2.8v4.8a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V15H5.6v1.2a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V7.4c0-.22.18-.4.4-.4zm4 .8a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"></path></g></g></svg>
+                        <span class="bedspan" aria-label="Beds">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="baths-svg"><g fill="none"><g data-name="Icon awesome-bath"><path d="M19.25 12H6.5V7.5a1 1 0 0 1 1.84-.54 2.12 2.12 0 0 0 .22 2.6.38.38 0 0 0 0 .5l.37.37a.38.38 0 0 0 .53 0l2.97-2.98a.38.38 0 0 0 0-.52l-.36-.36a.38.38 0 0 0-.5-.01 2.12 2.12 0 0 0-2.02-.48A2.5 2.5 0 0 0 5 7.5V12h-.25a.75.75 0 0 0-.75.75v.5a.75.75 0 0 0 .75.75H5v1a3 3 0 0 0 1 2.24v1a.75.75 0 0 0 .75.76h.5a.75.75 0 0 0 .75-.75V18h8v.25a.75.75 0 0 0 .75.75h.5a.75.75 0 0 0 .75-.75v-1.01A3 3 0 0 0 19 15v-1h.25a.75.75 0 0 0 .75-.75v-.5a.75.75 0 0 0-.75-.75z"></path><path fill="#000" d="M7 14v1c0 .4.2.63.33.75l.29.25h8.76l.3-.25A1 1 0 0 0 17 15v-1H7m.5-9c.85 0 1.6.43 2.05 1.08a2.12 2.12 0 0 1 2 .48.37.37 0 0 1 .52 0l.36.37c.14.14.14.38 0 .53l-2.97 2.97a.38.38 0 0 1-.53 0l-.36-.36a.37.37 0 0 1 0-.5 2.12 2.12 0 0 1-.23-2.6 1 1 0 0 0-1.84.54v4.5h12.75c.4 0 .75.34.75.75v.5c0 .41-.34.75-.75.75H19v1a3 3 0 0 1-1 2.24v1c0 .42-.34.76-.75.76h-.5a.75.75 0 0 1-.75-.75v-.25H8v.25c0 .41-.34.75-.75.75h-.5a.75.75 0 0 1-.75-.76v-1.01A3 3 0 0 1 5 15v-1h-.25a.75.75 0 0 1-.75-.75v-.5c0-.4.34-.75.75-.75H5V7.5A2.5 2.5 0 0 1 7.5 5z"></path></g><path d="M0 0h24v24H0z"></path></g></svg>
+                        <span class="bathspan" aria-label="Baths">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="showers-svg"><path d="M10.4 16.83L9.53 16 8.1 17.4 8 6.57l1.5 1.56.9-.95L7.23 4l-3.2 3.17.9.95 1.5-1.56.12 10.85-1.6-1.51-.92.93L7.22 20zm8.8 2.37a.8.8 0 0 0 .8-.8V5.6a.8.8 0 0 0-.8-.8h-4.8a.8.8 0 0 0-.8.8v12.8a.8.8 0 0 0 .8.8zm-.8-1.6h-3.2V16h1.6v-1.6h-1.6v-1.6h1.6v-1.6h-1.6V9.6h1.6V8h-1.6V6.4h3.2z"></path></svg>
+                        <span class="areaspan">14 Marla</span>
+                      </span>                    
+                    </div>
+                  </div>
+                  <div class="whatsapp">
+                    <div class="sms">
+                      <button class="smsbutton" aria-label="Send email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="smssvg"><path fill="#28B16E" d="M28.7 5.3H3.3A3.3 3.3 0 0 0 0 8.6v14.8c0 1.8 1.4 3.3 3.3 3.3h25.4c1.8 0 3.3-1.4 3.3-3.3V8.7c0-1.9-1.4-3.3-3.3-3.4zm-17 12l-8 6.6c-.3.1-.6.1-1-.2-.2-.3 0-.7.2-1l8-6.6c.3-.3.7-.1 1 .1.2.4.1.8-.2 1zm17.5 6.4c-.3.2-.6.3-1 0l-8-6.6c-.2-.1-.2-.5 0-.8 0-.3.6-.3.8 0l8 6.6c.4.1.4.5.2.8zm0-14.5l-11 7.5c-.6.4-1.4.6-2 .7-.9 0-1.6-.3-2.2-.7L3 9.2c-.4-.2-.4-.6-.2-.9.2-.3.6-.4 1-.2l10.8 7.5c.8.5 1.9.5 2.7 0l11-7.5c.2-.3.6-.1.8 0 .3.4.3.8 0 1z"></path></svg>
+                      </button>
+                      <button class="whatsappbutton" aria-label="Whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" data-name="Group 5" viewBox="0 0 20 20" class="whatsappsvg"><path fill="none" d="M0 0h20v20H0z"></path><path fill="#4caf50" d="M10 3.6a6.4 6.4 0 0 0-5.18 10.15l-.8 2.38 2.46-.79A6.4 6.4 0 1 0 10 3.6z"></path><path fill="#fafafa" d="M13.83 12.72a1.86 1.86 0 0 1-1.3.93c-.34.08-.79.13-2.3-.5a8.26 8.26 0 0 1-3.27-2.9 3.79 3.79 0 0 1-.78-2 2.12 2.12 0 0 1 .67-1.61.95.95 0 0 1 .67-.24h.22c.2.02.3.03.42.34l.6 1.43a.4.4 0 0 1 .02.35 1.14 1.14 0 0 1-.21.3c-.1.12-.2.2-.29.32-.09.1-.19.22-.08.42a5.87 5.87 0 0 0 1.07 1.33 4.83 4.83 0 0 0 1.54.96.41.41 0 0 0 .47-.08 8 8 0 0 0 .51-.68.37.37 0 0 1 .47-.15c.18.07 1.12.53 1.32.63s.32.14.36.23a1.66 1.66 0 0 1-.11.92z"></path></svg>
+                      </button>
+                      <button class="callbutton" type="button" aria-label="Call">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="#fff" class="callsvg"><path d="M13.3 10.3A7.6 7.6 0 0 1 11 10a.7.7 0 0 0-.7.1l-1 1.4a10.1 10.1 0 0 1-4.6-4.6L6 5.7A.7.7 0 0 0 6 5a7.4 7.4 0 0 1-.3-2.3A.7.7 0 0 0 5 2H2.8c-.4 0-.8.2-.8.7A11.4 11.4 0 0 0 13.3 14a.7.7 0 0 0 .7-.8V11a.7.7 0 0 0-.7-.6z"></path></svg>
+                        <div class="calldiv"></div><span class="call">CALL</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="firsthousepic">
+                  <div class="firstimage2">
+                    <div class="image-content">
+                      <div class="superhot">
+                        <span class="super">
+                          Super Hot
+                        </span>
+                      </div>
+                      <div class="titanium">
+                        <span class="_titanium">Titanium</span>
+                        <span class="plus">+</span>
+                      </div>
+                    </div>
+                    <div class="imagebottomcontent">
+                      <div class="_picture">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="_picture-svg"><path fill="none" d="M0 0h16v16H0z"></path><g fill="#fff" data-name="Icon ionic-ios-camera"><path d="M9.8 8.24a2.08 2.08 0 1 1-2.08-2.09 2.08 2.08 0 0 1 2.08 2.1z"></path><path d="M13.57 4.06H11.6a.59.59 0 0 1-.44-.2c-1.03-1.15-1.4-1.54-1.83-1.54h-3.1c-.43 0-.84.4-1.88 1.55a.58.58 0 0 1-.43.2h-.14v-.3a.3.3 0 0 0-.29-.29h-.94c-.16 0-.3.13-.3.58H2A1.18 1.18 0 0 0 .77 5.18v6.37a1.25 1.25 0 0 0 1.21 1.2h11.6a1.16 1.16 0 0 0 1.1-1.2V5.17a1.08 1.08 0 0 0-1.1-1.1zm-5.7 7.26a3.1 3.1 0 1 1 2.95-2.95 3.1 3.1 0 0 1-2.95 2.95zm3.33-5.16a.47.47 0 1 1 .47-.47.47.47 0 0 1-.47.47z"></path></g></svg>
+                        <span class="twenty">33</span>
+                      </div>
+                      <div class="tags">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag1" viewBox="0 0 9 13"><path fill="#FFF" d="M4.5 0C2 0 0 2 0 4.4 0 7.8 4.5 13 4.5 13S9 7.8 9 4.4C9 2 7 0 4.5 0zm0 6.3c-1.1 0-1.9-.9-1.9-1.9a2 2 0 0 1 1.9-1.9c1.1 0 1.9.8 1.9 1.9 0 1-.8 1.9-1.9 1.9z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag2" viewBox="0 0 13 12"><path fill="#FFF" d="M9.7 2V0L13 3.3 9.7 6.6V4.3c-3.9.5-5.8 4.8-5.8 4.8 0-3.6 2.5-6.7 5.8-7.1zm1.2 9.2H.8V2.5H7a12 12 0 0 1 2-.8H.4c-.2 0-.4.2-.4.4v9.5c0 .3.2.4.4.4h10.9c.2 0 .4-.2.4-.4V5.2l-.8.8v5.2z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 20 18.4" width="12" height="11" class="tag3"><path d="M10 18.4L8.6 17C3.4 12.4 0 9.3 0 5.5A5.5 5.5 0 0 1 5.5 0 6 6 0 0 1 10 2a6 6 0 0 1 4.5-2A5.5 5.5 0 0 1 20 5.5c0 3.8-3.4 6.9-8.6 11.5z"></path></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="added">
+                    <span class="_added">Added: 18 hours ago</span>
+                    <div class="added-images">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="firstaddedsvg" viewBox="0 0 32 32"><g fill="#C32C2B"><path d="M6.4 27.4h-.2l-.1-.3c-3-3.8-3.5-8.4-1.6-13.6-.6-1-1-2-1.1-3.2l-.2-.3-.3.1c-2.6 4.3-4.8 10.6-.5 16 1.8 1.8 4.3 3 6.9 3.3a8 8 0 0 1-2.9-2z"></path><path d="M15.6 29.6c-3.1.1-6.1-1-8.3-3.3-4.3-5.4-2.1-11.7.5-16h.4c.1 0 .2 0 .2.2.1 1.7.8 3.2 2 4.4.4-1.4 1.1-2.8 2-4 1.8-2.3 2.5-5.2 2-8l.2-.4h.1l.2.1.5.6c1.2 1.4 2.3 3 3.2 4.5.9 2 1.5 3.8 1.8 6 .7-.6 1.3-1.3 1.7-2 .3-1 .3-2-.1-3l.1-.4h.4a16 16 0 0 1 4.9 11.8 10 10 0 0 1-6.8 9c-1.7.3-3.3.5-5 .5zm-.9-13.8c-.8.8-1.5 1.8-2.1 2.8a9.1 9.1 0 0 0-1.4 4.2c0 3.6 2 6.2 4.6 6.2 1.4 0 2.8-.6 3.7-1.7 1-1 1.4-2.7 1.2-4.2-.4-1.6-1.1-3.2-2.2-4.5-.2.6-.5 1.1-.9 1.5l-.6.5h-.1c-.5 0-.9-.3-1.3-.7a5.8 5.8 0 0 1-.9-4z"></path><path d="M31.9 18a15 15 0 0 0-4.8-9.8h-.4c-.1.1-.2.2-.1.3.3 1 .4 2 .1 3l-.1.1c1 2 1.7 4.1 1.9 6.3.6 4.7-1.8 9.4-6 11.6.9 0 1.8-.3 2.7-.6C29 27.5 31.7 24 32 20l-.1-2z"></path></g></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-label="Trusted badge" class="addedsvg2"><g fill="#34A048"><path d="M25.3 16.8V6.5l-5-1.3-4.1-1h-.3l-4 1c-1.8.3-3.5.8-5.3 1.2V17c-.1 2.1.7 4.2 2 5.8 2 2.3 4.5 4.1 7.2 5.2 2.5-1 4.7-2.5 6.6-4.4 2-1.7 3-4.2 2.9-6.7zm-3.2-4.4l-2.5 3.2-4 5.2c-.8 1-1.3 1-2.1 0L9.9 16a1 1 0 0 1 0-1.5c.4-.4 1.1-.3 1.5.1l2.6 2.3.6.5.3-.5 5.6-5.5.7-.5c.4 0 .9.1 1.1.5.1.2.1.7-.2 1.1z"></path><path d="M29.1 16.8V5a2 2 0 0 0-1.7-2.2l-6-1.5L16.8.1h-1.7l-4.5 1.1-6.1 1.5C3.5 3 2.7 4 2.8 5v11.9c-.1 3 1 6 2.9 8.2a25 25 0 0 0 9.3 6.7l.9.2c.3 0 .7 0 1-.2a24 24 0 0 0 8.4-5.7c2.6-2.3 4-5.7 3.8-9.2zm-4.8 8.5c-2.3 2.3-5 4.1-7.9 5.3-.2.1-.5.1-.8 0a22 22 0 0 1-8.8-6.3c-1.8-2-2.7-4.7-2.6-7.4V5c0-.5.1-.8.6-.9l10.6-2.6h1C20 2.4 23.5 3.2 27 4c.5.1.6.4.6.8v11.8c.3 3.4-1 6.5-3.3 8.7z"></path></g></svg>
+                    </div>
+                  </div>
+                  <div class="_price">
+                    <span class="pkr">PKR</span>
+                    <span class="crore">8.8 Crore</span>
+                  </div>
+                  <div class="b17">
+                    <span class="b-17">B-17, Islamabad</span>
+                  </div>
+                  <div class="housespecialities">
+                    <div class="_housespecialities">
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="beds-svg"><g fill="none"><path d="M0 0h24v24H0z"></path><g data-name="Icon awesome-bed"><path d="M8.4 11.8a2 2 0 1 0-2-2 2 2 0 0 0 2 2zm8.8-3.2h-5.6a.4.4 0 0 0-.4.4v3.6H5.6V7.4a.4.4 0 0 0-.4-.4h-.8a.4.4 0 0 0-.4.4v8.8a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4V15h12.8v1.2a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4v-4.8a2.8 2.8 0 0 0-2.8-2.8z"></path><path fill="#000" d="M13.2 10.6V13H18v-1.6a.8.8 0 0 0-.8-.8h-4M4.4 7h.8c.22 0 .4.18.4.4v5.2h5.6V9c0-.22.18-.4.4-.4h5.6a2.8 2.8 0 0 1 2.8 2.8v4.8a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V15H5.6v1.2a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V7.4c0-.22.18-.4.4-.4zm4 .8a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"></path></g></g></svg>
+                        <span class="bedspan" aria-label="Beds">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="baths-svg"><g fill="none"><g data-name="Icon awesome-bath"><path d="M19.25 12H6.5V7.5a1 1 0 0 1 1.84-.54 2.12 2.12 0 0 0 .22 2.6.38.38 0 0 0 0 .5l.37.37a.38.38 0 0 0 .53 0l2.97-2.98a.38.38 0 0 0 0-.52l-.36-.36a.38.38 0 0 0-.5-.01 2.12 2.12 0 0 0-2.02-.48A2.5 2.5 0 0 0 5 7.5V12h-.25a.75.75 0 0 0-.75.75v.5a.75.75 0 0 0 .75.75H5v1a3 3 0 0 0 1 2.24v1a.75.75 0 0 0 .75.76h.5a.75.75 0 0 0 .75-.75V18h8v.25a.75.75 0 0 0 .75.75h.5a.75.75 0 0 0 .75-.75v-1.01A3 3 0 0 0 19 15v-1h.25a.75.75 0 0 0 .75-.75v-.5a.75.75 0 0 0-.75-.75z"></path><path fill="#000" d="M7 14v1c0 .4.2.63.33.75l.29.25h8.76l.3-.25A1 1 0 0 0 17 15v-1H7m.5-9c.85 0 1.6.43 2.05 1.08a2.12 2.12 0 0 1 2 .48.37.37 0 0 1 .52 0l.36.37c.14.14.14.38 0 .53l-2.97 2.97a.38.38 0 0 1-.53 0l-.36-.36a.37.37 0 0 1 0-.5 2.12 2.12 0 0 1-.23-2.6 1 1 0 0 0-1.84.54v4.5h12.75c.4 0 .75.34.75.75v.5c0 .41-.34.75-.75.75H19v1a3 3 0 0 1-1 2.24v1c0 .42-.34.76-.75.76h-.5a.75.75 0 0 1-.75-.75v-.25H8v.25c0 .41-.34.75-.75.75h-.5a.75.75 0 0 1-.75-.76v-1.01A3 3 0 0 1 5 15v-1h-.25a.75.75 0 0 1-.75-.75v-.5c0-.4.34-.75.75-.75H5V7.5A2.5 2.5 0 0 1 7.5 5z"></path></g><path d="M0 0h24v24H0z"></path></g></svg>
+                        <span class="bathspan" aria-label="Baths">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="showers-svg"><path d="M10.4 16.83L9.53 16 8.1 17.4 8 6.57l1.5 1.56.9-.95L7.23 4l-3.2 3.17.9.95 1.5-1.56.12 10.85-1.6-1.51-.92.93L7.22 20zm8.8 2.37a.8.8 0 0 0 .8-.8V5.6a.8.8 0 0 0-.8-.8h-4.8a.8.8 0 0 0-.8.8v12.8a.8.8 0 0 0 .8.8zm-.8-1.6h-3.2V16h1.6v-1.6h-1.6v-1.6h1.6v-1.6h-1.6V9.6h1.6V8h-1.6V6.4h3.2z"></path></svg>
+                        <span class="areaspan">14 Marla</span>
+                      </span>                    
+                    </div>
+                  </div>
+                  <div class="whatsapp">
+                    <div class="sms">
+                      <button class="smsbutton" aria-label="Send email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="smssvg"><path fill="#28B16E" d="M28.7 5.3H3.3A3.3 3.3 0 0 0 0 8.6v14.8c0 1.8 1.4 3.3 3.3 3.3h25.4c1.8 0 3.3-1.4 3.3-3.3V8.7c0-1.9-1.4-3.3-3.3-3.4zm-17 12l-8 6.6c-.3.1-.6.1-1-.2-.2-.3 0-.7.2-1l8-6.6c.3-.3.7-.1 1 .1.2.4.1.8-.2 1zm17.5 6.4c-.3.2-.6.3-1 0l-8-6.6c-.2-.1-.2-.5 0-.8 0-.3.6-.3.8 0l8 6.6c.4.1.4.5.2.8zm0-14.5l-11 7.5c-.6.4-1.4.6-2 .7-.9 0-1.6-.3-2.2-.7L3 9.2c-.4-.2-.4-.6-.2-.9.2-.3.6-.4 1-.2l10.8 7.5c.8.5 1.9.5 2.7 0l11-7.5c.2-.3.6-.1.8 0 .3.4.3.8 0 1z"></path></svg>
+                      </button>
+                      <button class="whatsappbutton" aria-label="Whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" data-name="Group 5" viewBox="0 0 20 20" class="whatsappsvg"><path fill="none" d="M0 0h20v20H0z"></path><path fill="#4caf50" d="M10 3.6a6.4 6.4 0 0 0-5.18 10.15l-.8 2.38 2.46-.79A6.4 6.4 0 1 0 10 3.6z"></path><path fill="#fafafa" d="M13.83 12.72a1.86 1.86 0 0 1-1.3.93c-.34.08-.79.13-2.3-.5a8.26 8.26 0 0 1-3.27-2.9 3.79 3.79 0 0 1-.78-2 2.12 2.12 0 0 1 .67-1.61.95.95 0 0 1 .67-.24h.22c.2.02.3.03.42.34l.6 1.43a.4.4 0 0 1 .02.35 1.14 1.14 0 0 1-.21.3c-.1.12-.2.2-.29.32-.09.1-.19.22-.08.42a5.87 5.87 0 0 0 1.07 1.33 4.83 4.83 0 0 0 1.54.96.41.41 0 0 0 .47-.08 8 8 0 0 0 .51-.68.37.37 0 0 1 .47-.15c.18.07 1.12.53 1.32.63s.32.14.36.23a1.66 1.66 0 0 1-.11.92z"></path></svg>
+                      </button>
+                      <button class="callbutton" type="button" aria-label="Call">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="#fff" class="callsvg"><path d="M13.3 10.3A7.6 7.6 0 0 1 11 10a.7.7 0 0 0-.7.1l-1 1.4a10.1 10.1 0 0 1-4.6-4.6L6 5.7A.7.7 0 0 0 6 5a7.4 7.4 0 0 1-.3-2.3A.7.7 0 0 0 5 2H2.8c-.4 0-.8.2-.8.7A11.4 11.4 0 0 0 13.3 14a.7.7 0 0 0 .7-.8V11a.7.7 0 0 0-.7-.6z"></path></svg>
+                        <div class="calldiv"></div><span class="call">CALL</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="stories">
+              <h2 class="storiesheading">Stories</h2>
+              <div class="_stories">
+                <div class="firststory">
+                  <div class="firststorypic">
+                    <div class="circle">
+                      <div class="circular">
+                        <div class="companylogo"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pricegiven">
+                    <div class="nothing">
+                      <span class="price-pkg">PKR </span>
+                      <span class="pricenumbers">54.37 LAKH</span>
+                    </div>
+                  </div>
+                  <div class="marla-type">
+                    <div class="_marla-type1">
+                      <span class="_marla-type">3.2 MARLA FLAT</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="firststory">
+                  <div class="firststorypic1">
+                    <div class="circle">
+                      <div class="circular">
+                        <div class="companylogo"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pricegiven">
+                    <div class="nothing">
+                      <span class="price-pkg">PKR </span>
+                      <span class="pricenumbers">54.37 LAKH</span>
+                    </div>
+                  </div>
+                  <div class="marla-type">
+                    <div class="_marla-type1">
+                      <span class="_marla-type">3.2 MARLA FLAT</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="firststory">
+                  <div class="firststorypic2">
+                    <div class="circle">
+                      <div class="circular">
+                        <div class="companylogo"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pricegiven">
+                    <div class="nothing">
+                      <span class="price-pkg">PKR </span>
+                      <span class="pricenumbers">54.37 LAKH</span>
+                    </div>
+                  </div>
+                  <div class="marla-type">
+                    <div class="_marla-type1">
+                      <span class="_marla-type">3.2 MARLA FLAT</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="firststory">
+                  <div class="firststorypic3">
+                    <div class="circle">
+                      <div class="circular">
+                        <div class="companylogo"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pricegiven">
+                    <div class="nothing">
+                      <span class="price-pkg">PKR </span>
+                      <span class="pricenumbers">54.37 LAKH</span>
+                    </div>
+                  </div>
+                  <div class="marla-type">
+                    <div class="_marla-type1">
+                      <span class="_marla-type">3.2 MARLA FLAT</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="firststory">
+                  <div class="firststorypic4">
+                    <div class="circle">
+                      <div class="circular">
+                        <div class="companylogo"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pricegiven">
+                    <div class="nothing">
+                      <span class="price-pkg">PKR </span>
+                      <span class="pricenumbers">54.37 LAKH</span>
+                    </div>
+                  </div>
+                  <div class="marla-type">
+                    <div class="_marla-type1">
+                      <span class="_marla-type">3.2 MARLA FLAT</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="firststory">
+                  <div class="firststorypic5">
+                    <div class="circle">
+                      <div class="circular">
+                        <div class="companylogo"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pricegiven">
+                    <div class="nothing">
+                      <span class="price-pkg">PKR </span>
+                      <span class="pricenumbers">54.37 LAKH</span>
+                    </div>
+                  </div>
+                  <div class="marla-type">
+                    <div class="_marla-type1">
+                      <span class="_marla-type">3.2 MARLA FLAT</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="Housespics1">
+              <div class="Housepicsfirstrow">
+                <div class="firsthousepic">
+                  <div class="firstimage3">
+                    <div class="image-content">
+                      <div class="superhot">
+                        <span class="super">
+                          Super Hot
+                        </span>
+                      </div>
+                      <div class="titanium">
+                        <span class="_titanium">Titanium</span>
+                        <span class="plus">+</span>
+                      </div>
+                    </div>
+                    <div class="imagebottomcontent">
+                      <div class="_picture">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="_picture-svg"><path fill="none" d="M0 0h16v16H0z"></path><g fill="#fff" data-name="Icon ionic-ios-camera"><path d="M9.8 8.24a2.08 2.08 0 1 1-2.08-2.09 2.08 2.08 0 0 1 2.08 2.1z"></path><path d="M13.57 4.06H11.6a.59.59 0 0 1-.44-.2c-1.03-1.15-1.4-1.54-1.83-1.54h-3.1c-.43 0-.84.4-1.88 1.55a.58.58 0 0 1-.43.2h-.14v-.3a.3.3 0 0 0-.29-.29h-.94c-.16 0-.3.13-.3.58H2A1.18 1.18 0 0 0 .77 5.18v6.37a1.25 1.25 0 0 0 1.21 1.2h11.6a1.16 1.16 0 0 0 1.1-1.2V5.17a1.08 1.08 0 0 0-1.1-1.1zm-5.7 7.26a3.1 3.1 0 1 1 2.95-2.95 3.1 3.1 0 0 1-2.95 2.95zm3.33-5.16a.47.47 0 1 1 .47-.47.47.47 0 0 1-.47.47z"></path></g></svg>
+                        <span class="twenty">33</span>
+                      </div>
+                      <div class="tags">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag1" viewBox="0 0 9 13"><path fill="#FFF" d="M4.5 0C2 0 0 2 0 4.4 0 7.8 4.5 13 4.5 13S9 7.8 9 4.4C9 2 7 0 4.5 0zm0 6.3c-1.1 0-1.9-.9-1.9-1.9a2 2 0 0 1 1.9-1.9c1.1 0 1.9.8 1.9 1.9 0 1-.8 1.9-1.9 1.9z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag2" viewBox="0 0 13 12"><path fill="#FFF" d="M9.7 2V0L13 3.3 9.7 6.6V4.3c-3.9.5-5.8 4.8-5.8 4.8 0-3.6 2.5-6.7 5.8-7.1zm1.2 9.2H.8V2.5H7a12 12 0 0 1 2-.8H.4c-.2 0-.4.2-.4.4v9.5c0 .3.2.4.4.4h10.9c.2 0 .4-.2.4-.4V5.2l-.8.8v5.2z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 20 18.4" width="12" height="11" class="tag3"><path d="M10 18.4L8.6 17C3.4 12.4 0 9.3 0 5.5A5.5 5.5 0 0 1 5.5 0 6 6 0 0 1 10 2a6 6 0 0 1 4.5-2A5.5 5.5 0 0 1 20 5.5c0 3.8-3.4 6.9-8.6 11.5z"></path></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="added">
+                    <span class="_added">Added: 18 hours ago</span>
+                    <div class="added-images">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="firstaddedsvg" viewBox="0 0 32 32"><g fill="#C32C2B"><path d="M6.4 27.4h-.2l-.1-.3c-3-3.8-3.5-8.4-1.6-13.6-.6-1-1-2-1.1-3.2l-.2-.3-.3.1c-2.6 4.3-4.8 10.6-.5 16 1.8 1.8 4.3 3 6.9 3.3a8 8 0 0 1-2.9-2z"></path><path d="M15.6 29.6c-3.1.1-6.1-1-8.3-3.3-4.3-5.4-2.1-11.7.5-16h.4c.1 0 .2 0 .2.2.1 1.7.8 3.2 2 4.4.4-1.4 1.1-2.8 2-4 1.8-2.3 2.5-5.2 2-8l.2-.4h.1l.2.1.5.6c1.2 1.4 2.3 3 3.2 4.5.9 2 1.5 3.8 1.8 6 .7-.6 1.3-1.3 1.7-2 .3-1 .3-2-.1-3l.1-.4h.4a16 16 0 0 1 4.9 11.8 10 10 0 0 1-6.8 9c-1.7.3-3.3.5-5 .5zm-.9-13.8c-.8.8-1.5 1.8-2.1 2.8a9.1 9.1 0 0 0-1.4 4.2c0 3.6 2 6.2 4.6 6.2 1.4 0 2.8-.6 3.7-1.7 1-1 1.4-2.7 1.2-4.2-.4-1.6-1.1-3.2-2.2-4.5-.2.6-.5 1.1-.9 1.5l-.6.5h-.1c-.5 0-.9-.3-1.3-.7a5.8 5.8 0 0 1-.9-4z"></path><path d="M31.9 18a15 15 0 0 0-4.8-9.8h-.4c-.1.1-.2.2-.1.3.3 1 .4 2 .1 3l-.1.1c1 2 1.7 4.1 1.9 6.3.6 4.7-1.8 9.4-6 11.6.9 0 1.8-.3 2.7-.6C29 27.5 31.7 24 32 20l-.1-2z"></path></g></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-label="Trusted badge" class="addedsvg2"><g fill="#34A048"><path d="M25.3 16.8V6.5l-5-1.3-4.1-1h-.3l-4 1c-1.8.3-3.5.8-5.3 1.2V17c-.1 2.1.7 4.2 2 5.8 2 2.3 4.5 4.1 7.2 5.2 2.5-1 4.7-2.5 6.6-4.4 2-1.7 3-4.2 2.9-6.7zm-3.2-4.4l-2.5 3.2-4 5.2c-.8 1-1.3 1-2.1 0L9.9 16a1 1 0 0 1 0-1.5c.4-.4 1.1-.3 1.5.1l2.6 2.3.6.5.3-.5 5.6-5.5.7-.5c.4 0 .9.1 1.1.5.1.2.1.7-.2 1.1z"></path><path d="M29.1 16.8V5a2 2 0 0 0-1.7-2.2l-6-1.5L16.8.1h-1.7l-4.5 1.1-6.1 1.5C3.5 3 2.7 4 2.8 5v11.9c-.1 3 1 6 2.9 8.2a25 25 0 0 0 9.3 6.7l.9.2c.3 0 .7 0 1-.2a24 24 0 0 0 8.4-5.7c2.6-2.3 4-5.7 3.8-9.2zm-4.8 8.5c-2.3 2.3-5 4.1-7.9 5.3-.2.1-.5.1-.8 0a22 22 0 0 1-8.8-6.3c-1.8-2-2.7-4.7-2.6-7.4V5c0-.5.1-.8.6-.9l10.6-2.6h1C20 2.4 23.5 3.2 27 4c.5.1.6.4.6.8v11.8c.3 3.4-1 6.5-3.3 8.7z"></path></g></svg>
+                    </div>
+                  </div>
+                  <div class="_price">
+                    <span class="pkr">PKR</span>
+                    <span class="crore">8.8 Crore</span>
+                  </div>
+                  <div class="b17">
+                    <span class="b-17">B-17, Islamabad</span>
+                  </div>
+                  <div class="housespecialities">
+                    <div class="_housespecialities">
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="beds-svg"><g fill="none"><path d="M0 0h24v24H0z"></path><g data-name="Icon awesome-bed"><path d="M8.4 11.8a2 2 0 1 0-2-2 2 2 0 0 0 2 2zm8.8-3.2h-5.6a.4.4 0 0 0-.4.4v3.6H5.6V7.4a.4.4 0 0 0-.4-.4h-.8a.4.4 0 0 0-.4.4v8.8a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4V15h12.8v1.2a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4v-4.8a2.8 2.8 0 0 0-2.8-2.8z"></path><path fill="#000" d="M13.2 10.6V13H18v-1.6a.8.8 0 0 0-.8-.8h-4M4.4 7h.8c.22 0 .4.18.4.4v5.2h5.6V9c0-.22.18-.4.4-.4h5.6a2.8 2.8 0 0 1 2.8 2.8v4.8a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V15H5.6v1.2a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V7.4c0-.22.18-.4.4-.4zm4 .8a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"></path></g></g></svg>
+                        <span class="bedspan" aria-label="Beds">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="baths-svg"><g fill="none"><g data-name="Icon awesome-bath"><path d="M19.25 12H6.5V7.5a1 1 0 0 1 1.84-.54 2.12 2.12 0 0 0 .22 2.6.38.38 0 0 0 0 .5l.37.37a.38.38 0 0 0 .53 0l2.97-2.98a.38.38 0 0 0 0-.52l-.36-.36a.38.38 0 0 0-.5-.01 2.12 2.12 0 0 0-2.02-.48A2.5 2.5 0 0 0 5 7.5V12h-.25a.75.75 0 0 0-.75.75v.5a.75.75 0 0 0 .75.75H5v1a3 3 0 0 0 1 2.24v1a.75.75 0 0 0 .75.76h.5a.75.75 0 0 0 .75-.75V18h8v.25a.75.75 0 0 0 .75.75h.5a.75.75 0 0 0 .75-.75v-1.01A3 3 0 0 0 19 15v-1h.25a.75.75 0 0 0 .75-.75v-.5a.75.75 0 0 0-.75-.75z"></path><path fill="#000" d="M7 14v1c0 .4.2.63.33.75l.29.25h8.76l.3-.25A1 1 0 0 0 17 15v-1H7m.5-9c.85 0 1.6.43 2.05 1.08a2.12 2.12 0 0 1 2 .48.37.37 0 0 1 .52 0l.36.37c.14.14.14.38 0 .53l-2.97 2.97a.38.38 0 0 1-.53 0l-.36-.36a.37.37 0 0 1 0-.5 2.12 2.12 0 0 1-.23-2.6 1 1 0 0 0-1.84.54v4.5h12.75c.4 0 .75.34.75.75v.5c0 .41-.34.75-.75.75H19v1a3 3 0 0 1-1 2.24v1c0 .42-.34.76-.75.76h-.5a.75.75 0 0 1-.75-.75v-.25H8v.25c0 .41-.34.75-.75.75h-.5a.75.75 0 0 1-.75-.76v-1.01A3 3 0 0 1 5 15v-1h-.25a.75.75 0 0 1-.75-.75v-.5c0-.4.34-.75.75-.75H5V7.5A2.5 2.5 0 0 1 7.5 5z"></path></g><path d="M0 0h24v24H0z"></path></g></svg>
+                        <span class="bathspan" aria-label="Baths">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="showers-svg"><path d="M10.4 16.83L9.53 16 8.1 17.4 8 6.57l1.5 1.56.9-.95L7.23 4l-3.2 3.17.9.95 1.5-1.56.12 10.85-1.6-1.51-.92.93L7.22 20zm8.8 2.37a.8.8 0 0 0 .8-.8V5.6a.8.8 0 0 0-.8-.8h-4.8a.8.8 0 0 0-.8.8v12.8a.8.8 0 0 0 .8.8zm-.8-1.6h-3.2V16h1.6v-1.6h-1.6v-1.6h1.6v-1.6h-1.6V9.6h1.6V8h-1.6V6.4h3.2z"></path></svg>
+                        <span class="areaspan">14 Marla</span>
+                      </span>                    
+                    </div>
+                  </div>
+                  <div class="whatsapp">
+                    <div class="sms">
+                      <button class="smsbutton" aria-label="Send email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="smssvg"><path fill="#28B16E" d="M28.7 5.3H3.3A3.3 3.3 0 0 0 0 8.6v14.8c0 1.8 1.4 3.3 3.3 3.3h25.4c1.8 0 3.3-1.4 3.3-3.3V8.7c0-1.9-1.4-3.3-3.3-3.4zm-17 12l-8 6.6c-.3.1-.6.1-1-.2-.2-.3 0-.7.2-1l8-6.6c.3-.3.7-.1 1 .1.2.4.1.8-.2 1zm17.5 6.4c-.3.2-.6.3-1 0l-8-6.6c-.2-.1-.2-.5 0-.8 0-.3.6-.3.8 0l8 6.6c.4.1.4.5.2.8zm0-14.5l-11 7.5c-.6.4-1.4.6-2 .7-.9 0-1.6-.3-2.2-.7L3 9.2c-.4-.2-.4-.6-.2-.9.2-.3.6-.4 1-.2l10.8 7.5c.8.5 1.9.5 2.7 0l11-7.5c.2-.3.6-.1.8 0 .3.4.3.8 0 1z"></path></svg>
+                      </button>
+                      <button class="whatsappbutton" aria-label="Whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" data-name="Group 5" viewBox="0 0 20 20" class="whatsappsvg"><path fill="none" d="M0 0h20v20H0z"></path><path fill="#4caf50" d="M10 3.6a6.4 6.4 0 0 0-5.18 10.15l-.8 2.38 2.46-.79A6.4 6.4 0 1 0 10 3.6z"></path><path fill="#fafafa" d="M13.83 12.72a1.86 1.86 0 0 1-1.3.93c-.34.08-.79.13-2.3-.5a8.26 8.26 0 0 1-3.27-2.9 3.79 3.79 0 0 1-.78-2 2.12 2.12 0 0 1 .67-1.61.95.95 0 0 1 .67-.24h.22c.2.02.3.03.42.34l.6 1.43a.4.4 0 0 1 .02.35 1.14 1.14 0 0 1-.21.3c-.1.12-.2.2-.29.32-.09.1-.19.22-.08.42a5.87 5.87 0 0 0 1.07 1.33 4.83 4.83 0 0 0 1.54.96.41.41 0 0 0 .47-.08 8 8 0 0 0 .51-.68.37.37 0 0 1 .47-.15c.18.07 1.12.53 1.32.63s.32.14.36.23a1.66 1.66 0 0 1-.11.92z"></path></svg>
+                      </button>
+                      <button class="callbutton" type="button" aria-label="Call">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="#fff" class="callsvg"><path d="M13.3 10.3A7.6 7.6 0 0 1 11 10a.7.7 0 0 0-.7.1l-1 1.4a10.1 10.1 0 0 1-4.6-4.6L6 5.7A.7.7 0 0 0 6 5a7.4 7.4 0 0 1-.3-2.3A.7.7 0 0 0 5 2H2.8c-.4 0-.8.2-.8.7A11.4 11.4 0 0 0 13.3 14a.7.7 0 0 0 .7-.8V11a.7.7 0 0 0-.7-.6z"></path></svg>
+                        <div class="calldiv"></div>
+                        <span class="call">CALL</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="firsthousepic">
+                  <div class="firstimage4">
+                    <div class="image-content">
+                      <div class="superhot">
+                        <span class="super">
+                          Super Hot
+                        </span>
+                      </div>
+                      <div class="titanium">
+                        <span class="_titanium">Titanium</span>
+                        <span class="plus">+</span>
+                      </div>
+                    </div>
+                    <div class="imagebottomcontent">
+                      <div class="_picture">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="_picture-svg"><path fill="none" d="M0 0h16v16H0z"></path><g fill="#fff" data-name="Icon ionic-ios-camera"><path d="M9.8 8.24a2.08 2.08 0 1 1-2.08-2.09 2.08 2.08 0 0 1 2.08 2.1z"></path><path d="M13.57 4.06H11.6a.59.59 0 0 1-.44-.2c-1.03-1.15-1.4-1.54-1.83-1.54h-3.1c-.43 0-.84.4-1.88 1.55a.58.58 0 0 1-.43.2h-.14v-.3a.3.3 0 0 0-.29-.29h-.94c-.16 0-.3.13-.3.58H2A1.18 1.18 0 0 0 .77 5.18v6.37a1.25 1.25 0 0 0 1.21 1.2h11.6a1.16 1.16 0 0 0 1.1-1.2V5.17a1.08 1.08 0 0 0-1.1-1.1zm-5.7 7.26a3.1 3.1 0 1 1 2.95-2.95 3.1 3.1 0 0 1-2.95 2.95zm3.33-5.16a.47.47 0 1 1 .47-.47.47.47 0 0 1-.47.47z"></path></g></svg>
+                        <span class="twenty">33</span>
+                      </div>
+                      <div class="tags">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag1" viewBox="0 0 9 13"><path fill="#FFF" d="M4.5 0C2 0 0 2 0 4.4 0 7.8 4.5 13 4.5 13S9 7.8 9 4.4C9 2 7 0 4.5 0zm0 6.3c-1.1 0-1.9-.9-1.9-1.9a2 2 0 0 1 1.9-1.9c1.1 0 1.9.8 1.9 1.9 0 1-.8 1.9-1.9 1.9z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag2" viewBox="0 0 13 12"><path fill="#FFF" d="M9.7 2V0L13 3.3 9.7 6.6V4.3c-3.9.5-5.8 4.8-5.8 4.8 0-3.6 2.5-6.7 5.8-7.1zm1.2 9.2H.8V2.5H7a12 12 0 0 1 2-.8H.4c-.2 0-.4.2-.4.4v9.5c0 .3.2.4.4.4h10.9c.2 0 .4-.2.4-.4V5.2l-.8.8v5.2z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 20 18.4" width="12" height="11" class="tag3"><path d="M10 18.4L8.6 17C3.4 12.4 0 9.3 0 5.5A5.5 5.5 0 0 1 5.5 0 6 6 0 0 1 10 2a6 6 0 0 1 4.5-2A5.5 5.5 0 0 1 20 5.5c0 3.8-3.4 6.9-8.6 11.5z"></path></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="added">
+                    <span class="_added">Added: 18 hours ago</span>
+                    <div class="added-images">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="firstaddedsvg" viewBox="0 0 32 32"><g fill="#C32C2B"><path d="M6.4 27.4h-.2l-.1-.3c-3-3.8-3.5-8.4-1.6-13.6-.6-1-1-2-1.1-3.2l-.2-.3-.3.1c-2.6 4.3-4.8 10.6-.5 16 1.8 1.8 4.3 3 6.9 3.3a8 8 0 0 1-2.9-2z"></path><path d="M15.6 29.6c-3.1.1-6.1-1-8.3-3.3-4.3-5.4-2.1-11.7.5-16h.4c.1 0 .2 0 .2.2.1 1.7.8 3.2 2 4.4.4-1.4 1.1-2.8 2-4 1.8-2.3 2.5-5.2 2-8l.2-.4h.1l.2.1.5.6c1.2 1.4 2.3 3 3.2 4.5.9 2 1.5 3.8 1.8 6 .7-.6 1.3-1.3 1.7-2 .3-1 .3-2-.1-3l.1-.4h.4a16 16 0 0 1 4.9 11.8 10 10 0 0 1-6.8 9c-1.7.3-3.3.5-5 .5zm-.9-13.8c-.8.8-1.5 1.8-2.1 2.8a9.1 9.1 0 0 0-1.4 4.2c0 3.6 2 6.2 4.6 6.2 1.4 0 2.8-.6 3.7-1.7 1-1 1.4-2.7 1.2-4.2-.4-1.6-1.1-3.2-2.2-4.5-.2.6-.5 1.1-.9 1.5l-.6.5h-.1c-.5 0-.9-.3-1.3-.7a5.8 5.8 0 0 1-.9-4z"></path><path d="M31.9 18a15 15 0 0 0-4.8-9.8h-.4c-.1.1-.2.2-.1.3.3 1 .4 2 .1 3l-.1.1c1 2 1.7 4.1 1.9 6.3.6 4.7-1.8 9.4-6 11.6.9 0 1.8-.3 2.7-.6C29 27.5 31.7 24 32 20l-.1-2z"></path></g></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-label="Trusted badge" class="addedsvg2"><g fill="#34A048"><path d="M25.3 16.8V6.5l-5-1.3-4.1-1h-.3l-4 1c-1.8.3-3.5.8-5.3 1.2V17c-.1 2.1.7 4.2 2 5.8 2 2.3 4.5 4.1 7.2 5.2 2.5-1 4.7-2.5 6.6-4.4 2-1.7 3-4.2 2.9-6.7zm-3.2-4.4l-2.5 3.2-4 5.2c-.8 1-1.3 1-2.1 0L9.9 16a1 1 0 0 1 0-1.5c.4-.4 1.1-.3 1.5.1l2.6 2.3.6.5.3-.5 5.6-5.5.7-.5c.4 0 .9.1 1.1.5.1.2.1.7-.2 1.1z"></path><path d="M29.1 16.8V5a2 2 0 0 0-1.7-2.2l-6-1.5L16.8.1h-1.7l-4.5 1.1-6.1 1.5C3.5 3 2.7 4 2.8 5v11.9c-.1 3 1 6 2.9 8.2a25 25 0 0 0 9.3 6.7l.9.2c.3 0 .7 0 1-.2a24 24 0 0 0 8.4-5.7c2.6-2.3 4-5.7 3.8-9.2zm-4.8 8.5c-2.3 2.3-5 4.1-7.9 5.3-.2.1-.5.1-.8 0a22 22 0 0 1-8.8-6.3c-1.8-2-2.7-4.7-2.6-7.4V5c0-.5.1-.8.6-.9l10.6-2.6h1C20 2.4 23.5 3.2 27 4c.5.1.6.4.6.8v11.8c.3 3.4-1 6.5-3.3 8.7z"></path></g></svg>
+                    </div>
+                  </div>
+                  <div class="_price">
+                    <span class="pkr">PKR</span>
+                    <span class="crore">8.8 Crore</span>
+                  </div>
+                  <div class="b17">
+                    <span class="b-17">B-17, Islamabad</span>
+                  </div>
+                  <div class="housespecialities">
+                    <div class="_housespecialities">
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="beds-svg"><g fill="none"><path d="M0 0h24v24H0z"></path><g data-name="Icon awesome-bed"><path d="M8.4 11.8a2 2 0 1 0-2-2 2 2 0 0 0 2 2zm8.8-3.2h-5.6a.4.4 0 0 0-.4.4v3.6H5.6V7.4a.4.4 0 0 0-.4-.4h-.8a.4.4 0 0 0-.4.4v8.8a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4V15h12.8v1.2a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4v-4.8a2.8 2.8 0 0 0-2.8-2.8z"></path><path fill="#000" d="M13.2 10.6V13H18v-1.6a.8.8 0 0 0-.8-.8h-4M4.4 7h.8c.22 0 .4.18.4.4v5.2h5.6V9c0-.22.18-.4.4-.4h5.6a2.8 2.8 0 0 1 2.8 2.8v4.8a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V15H5.6v1.2a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V7.4c0-.22.18-.4.4-.4zm4 .8a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"></path></g></g></svg>
+                        <span class="bedspan" aria-label="Beds">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="baths-svg"><g fill="none"><g data-name="Icon awesome-bath"><path d="M19.25 12H6.5V7.5a1 1 0 0 1 1.84-.54 2.12 2.12 0 0 0 .22 2.6.38.38 0 0 0 0 .5l.37.37a.38.38 0 0 0 .53 0l2.97-2.98a.38.38 0 0 0 0-.52l-.36-.36a.38.38 0 0 0-.5-.01 2.12 2.12 0 0 0-2.02-.48A2.5 2.5 0 0 0 5 7.5V12h-.25a.75.75 0 0 0-.75.75v.5a.75.75 0 0 0 .75.75H5v1a3 3 0 0 0 1 2.24v1a.75.75 0 0 0 .75.76h.5a.75.75 0 0 0 .75-.75V18h8v.25a.75.75 0 0 0 .75.75h.5a.75.75 0 0 0 .75-.75v-1.01A3 3 0 0 0 19 15v-1h.25a.75.75 0 0 0 .75-.75v-.5a.75.75 0 0 0-.75-.75z"></path><path fill="#000" d="M7 14v1c0 .4.2.63.33.75l.29.25h8.76l.3-.25A1 1 0 0 0 17 15v-1H7m.5-9c.85 0 1.6.43 2.05 1.08a2.12 2.12 0 0 1 2 .48.37.37 0 0 1 .52 0l.36.37c.14.14.14.38 0 .53l-2.97 2.97a.38.38 0 0 1-.53 0l-.36-.36a.37.37 0 0 1 0-.5 2.12 2.12 0 0 1-.23-2.6 1 1 0 0 0-1.84.54v4.5h12.75c.4 0 .75.34.75.75v.5c0 .41-.34.75-.75.75H19v1a3 3 0 0 1-1 2.24v1c0 .42-.34.76-.75.76h-.5a.75.75 0 0 1-.75-.75v-.25H8v.25c0 .41-.34.75-.75.75h-.5a.75.75 0 0 1-.75-.76v-1.01A3 3 0 0 1 5 15v-1h-.25a.75.75 0 0 1-.75-.75v-.5c0-.4.34-.75.75-.75H5V7.5A2.5 2.5 0 0 1 7.5 5z"></path></g><path d="M0 0h24v24H0z"></path></g></svg>
+                        <span class="bathspan" aria-label="Baths">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="showers-svg"><path d="M10.4 16.83L9.53 16 8.1 17.4 8 6.57l1.5 1.56.9-.95L7.23 4l-3.2 3.17.9.95 1.5-1.56.12 10.85-1.6-1.51-.92.93L7.22 20zm8.8 2.37a.8.8 0 0 0 .8-.8V5.6a.8.8 0 0 0-.8-.8h-4.8a.8.8 0 0 0-.8.8v12.8a.8.8 0 0 0 .8.8zm-.8-1.6h-3.2V16h1.6v-1.6h-1.6v-1.6h1.6v-1.6h-1.6V9.6h1.6V8h-1.6V6.4h3.2z"></path></svg>
+                        <span class="areaspan">14 Marla</span>
+                      </span>                    
+                    </div>
+                  </div>
+                  <div class="whatsapp">
+                    <div class="sms">
+                      <button class="smsbutton" aria-label="Send email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="smssvg"><path fill="#28B16E" d="M28.7 5.3H3.3A3.3 3.3 0 0 0 0 8.6v14.8c0 1.8 1.4 3.3 3.3 3.3h25.4c1.8 0 3.3-1.4 3.3-3.3V8.7c0-1.9-1.4-3.3-3.3-3.4zm-17 12l-8 6.6c-.3.1-.6.1-1-.2-.2-.3 0-.7.2-1l8-6.6c.3-.3.7-.1 1 .1.2.4.1.8-.2 1zm17.5 6.4c-.3.2-.6.3-1 0l-8-6.6c-.2-.1-.2-.5 0-.8 0-.3.6-.3.8 0l8 6.6c.4.1.4.5.2.8zm0-14.5l-11 7.5c-.6.4-1.4.6-2 .7-.9 0-1.6-.3-2.2-.7L3 9.2c-.4-.2-.4-.6-.2-.9.2-.3.6-.4 1-.2l10.8 7.5c.8.5 1.9.5 2.7 0l11-7.5c.2-.3.6-.1.8 0 .3.4.3.8 0 1z"></path></svg>
+                      </button>
+                      <button class="whatsappbutton" aria-label="Whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" data-name="Group 5" viewBox="0 0 20 20" class="whatsappsvg"><path fill="none" d="M0 0h20v20H0z"></path><path fill="#4caf50" d="M10 3.6a6.4 6.4 0 0 0-5.18 10.15l-.8 2.38 2.46-.79A6.4 6.4 0 1 0 10 3.6z"></path><path fill="#fafafa" d="M13.83 12.72a1.86 1.86 0 0 1-1.3.93c-.34.08-.79.13-2.3-.5a8.26 8.26 0 0 1-3.27-2.9 3.79 3.79 0 0 1-.78-2 2.12 2.12 0 0 1 .67-1.61.95.95 0 0 1 .67-.24h.22c.2.02.3.03.42.34l.6 1.43a.4.4 0 0 1 .02.35 1.14 1.14 0 0 1-.21.3c-.1.12-.2.2-.29.32-.09.1-.19.22-.08.42a5.87 5.87 0 0 0 1.07 1.33 4.83 4.83 0 0 0 1.54.96.41.41 0 0 0 .47-.08 8 8 0 0 0 .51-.68.37.37 0 0 1 .47-.15c.18.07 1.12.53 1.32.63s.32.14.36.23a1.66 1.66 0 0 1-.11.92z"></path></svg>
+                      </button>
+                      <button class="callbutton" type="button" aria-label="Call">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="#fff" class="callsvg"><path d="M13.3 10.3A7.6 7.6 0 0 1 11 10a.7.7 0 0 0-.7.1l-1 1.4a10.1 10.1 0 0 1-4.6-4.6L6 5.7A.7.7 0 0 0 6 5a7.4 7.4 0 0 1-.3-2.3A.7.7 0 0 0 5 2H2.8c-.4 0-.8.2-.8.7A11.4 11.4 0 0 0 13.3 14a.7.7 0 0 0 .7-.8V11a.7.7 0 0 0-.7-.6z"></path></svg>
+                        <div class="calldiv"></div><span class="call">CALL</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="firsthousepic">
+                  <div class="firstimage5">
+                    <div class="image-content">
+                      <div class="superhot">
+                        <span class="super">
+                          Super Hot
+                        </span>
+                      </div>
+                      <div class="titanium">
+                        <span class="_titanium">Titanium</span>
+                        <span class="plus">+</span>
+                      </div>
+                    </div>
+                    <div class="imagebottomcontent">
+                      <div class="_picture">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="_picture-svg"><path fill="none" d="M0 0h16v16H0z"></path><g fill="#fff" data-name="Icon ionic-ios-camera"><path d="M9.8 8.24a2.08 2.08 0 1 1-2.08-2.09 2.08 2.08 0 0 1 2.08 2.1z"></path><path d="M13.57 4.06H11.6a.59.59 0 0 1-.44-.2c-1.03-1.15-1.4-1.54-1.83-1.54h-3.1c-.43 0-.84.4-1.88 1.55a.58.58 0 0 1-.43.2h-.14v-.3a.3.3 0 0 0-.29-.29h-.94c-.16 0-.3.13-.3.58H2A1.18 1.18 0 0 0 .77 5.18v6.37a1.25 1.25 0 0 0 1.21 1.2h11.6a1.16 1.16 0 0 0 1.1-1.2V5.17a1.08 1.08 0 0 0-1.1-1.1zm-5.7 7.26a3.1 3.1 0 1 1 2.95-2.95 3.1 3.1 0 0 1-2.95 2.95zm3.33-5.16a.47.47 0 1 1 .47-.47.47.47 0 0 1-.47.47z"></path></g></svg>
+                        <span class="twenty">33</span>
+                      </div>
+                      <div class="tags">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag1" viewBox="0 0 9 13"><path fill="#FFF" d="M4.5 0C2 0 0 2 0 4.4 0 7.8 4.5 13 4.5 13S9 7.8 9 4.4C9 2 7 0 4.5 0zm0 6.3c-1.1 0-1.9-.9-1.9-1.9a2 2 0 0 1 1.9-1.9c1.1 0 1.9.8 1.9 1.9 0 1-.8 1.9-1.9 1.9z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag2" viewBox="0 0 13 12"><path fill="#FFF" d="M9.7 2V0L13 3.3 9.7 6.6V4.3c-3.9.5-5.8 4.8-5.8 4.8 0-3.6 2.5-6.7 5.8-7.1zm1.2 9.2H.8V2.5H7a12 12 0 0 1 2-.8H.4c-.2 0-.4.2-.4.4v9.5c0 .3.2.4.4.4h10.9c.2 0 .4-.2.4-.4V5.2l-.8.8v5.2z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 20 18.4" width="12" height="11" class="tag3"><path d="M10 18.4L8.6 17C3.4 12.4 0 9.3 0 5.5A5.5 5.5 0 0 1 5.5 0 6 6 0 0 1 10 2a6 6 0 0 1 4.5-2A5.5 5.5 0 0 1 20 5.5c0 3.8-3.4 6.9-8.6 11.5z"></path></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="added">
+                    <span class="_added">Added: 18 hours ago</span>
+                    <div class="added-images">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="firstaddedsvg" viewBox="0 0 32 32"><g fill="#C32C2B"><path d="M6.4 27.4h-.2l-.1-.3c-3-3.8-3.5-8.4-1.6-13.6-.6-1-1-2-1.1-3.2l-.2-.3-.3.1c-2.6 4.3-4.8 10.6-.5 16 1.8 1.8 4.3 3 6.9 3.3a8 8 0 0 1-2.9-2z"></path><path d="M15.6 29.6c-3.1.1-6.1-1-8.3-3.3-4.3-5.4-2.1-11.7.5-16h.4c.1 0 .2 0 .2.2.1 1.7.8 3.2 2 4.4.4-1.4 1.1-2.8 2-4 1.8-2.3 2.5-5.2 2-8l.2-.4h.1l.2.1.5.6c1.2 1.4 2.3 3 3.2 4.5.9 2 1.5 3.8 1.8 6 .7-.6 1.3-1.3 1.7-2 .3-1 .3-2-.1-3l.1-.4h.4a16 16 0 0 1 4.9 11.8 10 10 0 0 1-6.8 9c-1.7.3-3.3.5-5 .5zm-.9-13.8c-.8.8-1.5 1.8-2.1 2.8a9.1 9.1 0 0 0-1.4 4.2c0 3.6 2 6.2 4.6 6.2 1.4 0 2.8-.6 3.7-1.7 1-1 1.4-2.7 1.2-4.2-.4-1.6-1.1-3.2-2.2-4.5-.2.6-.5 1.1-.9 1.5l-.6.5h-.1c-.5 0-.9-.3-1.3-.7a5.8 5.8 0 0 1-.9-4z"></path><path d="M31.9 18a15 15 0 0 0-4.8-9.8h-.4c-.1.1-.2.2-.1.3.3 1 .4 2 .1 3l-.1.1c1 2 1.7 4.1 1.9 6.3.6 4.7-1.8 9.4-6 11.6.9 0 1.8-.3 2.7-.6C29 27.5 31.7 24 32 20l-.1-2z"></path></g></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-label="Trusted badge" class="addedsvg2"><g fill="#34A048"><path d="M25.3 16.8V6.5l-5-1.3-4.1-1h-.3l-4 1c-1.8.3-3.5.8-5.3 1.2V17c-.1 2.1.7 4.2 2 5.8 2 2.3 4.5 4.1 7.2 5.2 2.5-1 4.7-2.5 6.6-4.4 2-1.7 3-4.2 2.9-6.7zm-3.2-4.4l-2.5 3.2-4 5.2c-.8 1-1.3 1-2.1 0L9.9 16a1 1 0 0 1 0-1.5c.4-.4 1.1-.3 1.5.1l2.6 2.3.6.5.3-.5 5.6-5.5.7-.5c.4 0 .9.1 1.1.5.1.2.1.7-.2 1.1z"></path><path d="M29.1 16.8V5a2 2 0 0 0-1.7-2.2l-6-1.5L16.8.1h-1.7l-4.5 1.1-6.1 1.5C3.5 3 2.7 4 2.8 5v11.9c-.1 3 1 6 2.9 8.2a25 25 0 0 0 9.3 6.7l.9.2c.3 0 .7 0 1-.2a24 24 0 0 0 8.4-5.7c2.6-2.3 4-5.7 3.8-9.2zm-4.8 8.5c-2.3 2.3-5 4.1-7.9 5.3-.2.1-.5.1-.8 0a22 22 0 0 1-8.8-6.3c-1.8-2-2.7-4.7-2.6-7.4V5c0-.5.1-.8.6-.9l10.6-2.6h1C20 2.4 23.5 3.2 27 4c.5.1.6.4.6.8v11.8c.3 3.4-1 6.5-3.3 8.7z"></path></g></svg>
+                    </div>
+                  </div>
+                  <div class="_price">
+                    <span class="pkr">PKR</span>
+                    <span class="crore">8.8 Crore</span>
+                  </div>
+                  <div class="b17">
+                    <span class="b-17">B-17, Islamabad</span>
+                  </div>
+                  <div class="housespecialities">
+                    <div class="_housespecialities">
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="beds-svg"><g fill="none"><path d="M0 0h24v24H0z"></path><g data-name="Icon awesome-bed"><path d="M8.4 11.8a2 2 0 1 0-2-2 2 2 0 0 0 2 2zm8.8-3.2h-5.6a.4.4 0 0 0-.4.4v3.6H5.6V7.4a.4.4 0 0 0-.4-.4h-.8a.4.4 0 0 0-.4.4v8.8a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4V15h12.8v1.2a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4v-4.8a2.8 2.8 0 0 0-2.8-2.8z"></path><path fill="#000" d="M13.2 10.6V13H18v-1.6a.8.8 0 0 0-.8-.8h-4M4.4 7h.8c.22 0 .4.18.4.4v5.2h5.6V9c0-.22.18-.4.4-.4h5.6a2.8 2.8 0 0 1 2.8 2.8v4.8a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V15H5.6v1.2a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V7.4c0-.22.18-.4.4-.4zm4 .8a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"></path></g></g></svg>
+                        <span class="bedspan" aria-label="Beds">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="baths-svg"><g fill="none"><g data-name="Icon awesome-bath"><path d="M19.25 12H6.5V7.5a1 1 0 0 1 1.84-.54 2.12 2.12 0 0 0 .22 2.6.38.38 0 0 0 0 .5l.37.37a.38.38 0 0 0 .53 0l2.97-2.98a.38.38 0 0 0 0-.52l-.36-.36a.38.38 0 0 0-.5-.01 2.12 2.12 0 0 0-2.02-.48A2.5 2.5 0 0 0 5 7.5V12h-.25a.75.75 0 0 0-.75.75v.5a.75.75 0 0 0 .75.75H5v1a3 3 0 0 0 1 2.24v1a.75.75 0 0 0 .75.76h.5a.75.75 0 0 0 .75-.75V18h8v.25a.75.75 0 0 0 .75.75h.5a.75.75 0 0 0 .75-.75v-1.01A3 3 0 0 0 19 15v-1h.25a.75.75 0 0 0 .75-.75v-.5a.75.75 0 0 0-.75-.75z"></path><path fill="#000" d="M7 14v1c0 .4.2.63.33.75l.29.25h8.76l.3-.25A1 1 0 0 0 17 15v-1H7m.5-9c.85 0 1.6.43 2.05 1.08a2.12 2.12 0 0 1 2 .48.37.37 0 0 1 .52 0l.36.37c.14.14.14.38 0 .53l-2.97 2.97a.38.38 0 0 1-.53 0l-.36-.36a.37.37 0 0 1 0-.5 2.12 2.12 0 0 1-.23-2.6 1 1 0 0 0-1.84.54v4.5h12.75c.4 0 .75.34.75.75v.5c0 .41-.34.75-.75.75H19v1a3 3 0 0 1-1 2.24v1c0 .42-.34.76-.75.76h-.5a.75.75 0 0 1-.75-.75v-.25H8v.25c0 .41-.34.75-.75.75h-.5a.75.75 0 0 1-.75-.76v-1.01A3 3 0 0 1 5 15v-1h-.25a.75.75 0 0 1-.75-.75v-.5c0-.4.34-.75.75-.75H5V7.5A2.5 2.5 0 0 1 7.5 5z"></path></g><path d="M0 0h24v24H0z"></path></g></svg>
+                        <span class="bathspan" aria-label="Baths">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="showers-svg"><path d="M10.4 16.83L9.53 16 8.1 17.4 8 6.57l1.5 1.56.9-.95L7.23 4l-3.2 3.17.9.95 1.5-1.56.12 10.85-1.6-1.51-.92.93L7.22 20zm8.8 2.37a.8.8 0 0 0 .8-.8V5.6a.8.8 0 0 0-.8-.8h-4.8a.8.8 0 0 0-.8.8v12.8a.8.8 0 0 0 .8.8zm-.8-1.6h-3.2V16h1.6v-1.6h-1.6v-1.6h1.6v-1.6h-1.6V9.6h1.6V8h-1.6V6.4h3.2z"></path></svg>
+                        <span class="areaspan">14 Marla</span>
+                      </span>                    
+                    </div>
+                  </div>
+                  <div class="whatsapp">
+                    <div class="sms">
+                      <button class="smsbutton" aria-label="Send email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="smssvg"><path fill="#28B16E" d="M28.7 5.3H3.3A3.3 3.3 0 0 0 0 8.6v14.8c0 1.8 1.4 3.3 3.3 3.3h25.4c1.8 0 3.3-1.4 3.3-3.3V8.7c0-1.9-1.4-3.3-3.3-3.4zm-17 12l-8 6.6c-.3.1-.6.1-1-.2-.2-.3 0-.7.2-1l8-6.6c.3-.3.7-.1 1 .1.2.4.1.8-.2 1zm17.5 6.4c-.3.2-.6.3-1 0l-8-6.6c-.2-.1-.2-.5 0-.8 0-.3.6-.3.8 0l8 6.6c.4.1.4.5.2.8zm0-14.5l-11 7.5c-.6.4-1.4.6-2 .7-.9 0-1.6-.3-2.2-.7L3 9.2c-.4-.2-.4-.6-.2-.9.2-.3.6-.4 1-.2l10.8 7.5c.8.5 1.9.5 2.7 0l11-7.5c.2-.3.6-.1.8 0 .3.4.3.8 0 1z"></path></svg>
+                      </button>
+                      <button class="whatsappbutton" aria-label="Whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" data-name="Group 5" viewBox="0 0 20 20" class="whatsappsvg"><path fill="none" d="M0 0h20v20H0z"></path><path fill="#4caf50" d="M10 3.6a6.4 6.4 0 0 0-5.18 10.15l-.8 2.38 2.46-.79A6.4 6.4 0 1 0 10 3.6z"></path><path fill="#fafafa" d="M13.83 12.72a1.86 1.86 0 0 1-1.3.93c-.34.08-.79.13-2.3-.5a8.26 8.26 0 0 1-3.27-2.9 3.79 3.79 0 0 1-.78-2 2.12 2.12 0 0 1 .67-1.61.95.95 0 0 1 .67-.24h.22c.2.02.3.03.42.34l.6 1.43a.4.4 0 0 1 .02.35 1.14 1.14 0 0 1-.21.3c-.1.12-.2.2-.29.32-.09.1-.19.22-.08.42a5.87 5.87 0 0 0 1.07 1.33 4.83 4.83 0 0 0 1.54.96.41.41 0 0 0 .47-.08 8 8 0 0 0 .51-.68.37.37 0 0 1 .47-.15c.18.07 1.12.53 1.32.63s.32.14.36.23a1.66 1.66 0 0 1-.11.92z"></path></svg>
+                      </button>
+                      <button class="callbutton" type="button" aria-label="Call">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="#fff" class="callsvg"><path d="M13.3 10.3A7.6 7.6 0 0 1 11 10a.7.7 0 0 0-.7.1l-1 1.4a10.1 10.1 0 0 1-4.6-4.6L6 5.7A.7.7 0 0 0 6 5a7.4 7.4 0 0 1-.3-2.3A.7.7 0 0 0 5 2H2.8c-.4 0-.8.2-.8.7A11.4 11.4 0 0 0 13.3 14a.7.7 0 0 0 .7-.8V11a.7.7 0 0 0-.7-.6z"></path></svg>
+                        <div class="calldiv"></div><span class="call">CALL</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="Housepicsfirstrow">
+                
+                <div class="firsthousepic">
+                  <div class="firstimage6">
+                    <div class="image-content">
+                      <div class="superhot">
+                        <span class="super">
+                          Super Hot
+                        </span>
+                      </div>
+                      <div class="titanium">
+                        <span class="_titanium">Titanium</span>
+                        <span class="plus">+</span>
+                      </div>
+                    </div>
+                    <div class="imagebottomcontent">
+                      <div class="_picture">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="_picture-svg"><path fill="none" d="M0 0h16v16H0z"></path><g fill="#fff" data-name="Icon ionic-ios-camera"><path d="M9.8 8.24a2.08 2.08 0 1 1-2.08-2.09 2.08 2.08 0 0 1 2.08 2.1z"></path><path d="M13.57 4.06H11.6a.59.59 0 0 1-.44-.2c-1.03-1.15-1.4-1.54-1.83-1.54h-3.1c-.43 0-.84.4-1.88 1.55a.58.58 0 0 1-.43.2h-.14v-.3a.3.3 0 0 0-.29-.29h-.94c-.16 0-.3.13-.3.58H2A1.18 1.18 0 0 0 .77 5.18v6.37a1.25 1.25 0 0 0 1.21 1.2h11.6a1.16 1.16 0 0 0 1.1-1.2V5.17a1.08 1.08 0 0 0-1.1-1.1zm-5.7 7.26a3.1 3.1 0 1 1 2.95-2.95 3.1 3.1 0 0 1-2.95 2.95zm3.33-5.16a.47.47 0 1 1 .47-.47.47.47 0 0 1-.47.47z"></path></g></svg>
+                        <span class="twenty">33</span>
+                      </div>
+                      <div class="tags">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag1" viewBox="0 0 9 13"><path fill="#FFF" d="M4.5 0C2 0 0 2 0 4.4 0 7.8 4.5 13 4.5 13S9 7.8 9 4.4C9 2 7 0 4.5 0zm0 6.3c-1.1 0-1.9-.9-1.9-1.9a2 2 0 0 1 1.9-1.9c1.1 0 1.9.8 1.9 1.9 0 1-.8 1.9-1.9 1.9z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag2" viewBox="0 0 13 12"><path fill="#FFF" d="M9.7 2V0L13 3.3 9.7 6.6V4.3c-3.9.5-5.8 4.8-5.8 4.8 0-3.6 2.5-6.7 5.8-7.1zm1.2 9.2H.8V2.5H7a12 12 0 0 1 2-.8H.4c-.2 0-.4.2-.4.4v9.5c0 .3.2.4.4.4h10.9c.2 0 .4-.2.4-.4V5.2l-.8.8v5.2z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 20 18.4" width="12" height="11" class="tag3"><path d="M10 18.4L8.6 17C3.4 12.4 0 9.3 0 5.5A5.5 5.5 0 0 1 5.5 0 6 6 0 0 1 10 2a6 6 0 0 1 4.5-2A5.5 5.5 0 0 1 20 5.5c0 3.8-3.4 6.9-8.6 11.5z"></path></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="added">
+                    <span class="_added">Added: 18 hours ago</span>
+                    <div class="added-images">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="firstaddedsvg" viewBox="0 0 32 32"><g fill="#C32C2B"><path d="M6.4 27.4h-.2l-.1-.3c-3-3.8-3.5-8.4-1.6-13.6-.6-1-1-2-1.1-3.2l-.2-.3-.3.1c-2.6 4.3-4.8 10.6-.5 16 1.8 1.8 4.3 3 6.9 3.3a8 8 0 0 1-2.9-2z"></path><path d="M15.6 29.6c-3.1.1-6.1-1-8.3-3.3-4.3-5.4-2.1-11.7.5-16h.4c.1 0 .2 0 .2.2.1 1.7.8 3.2 2 4.4.4-1.4 1.1-2.8 2-4 1.8-2.3 2.5-5.2 2-8l.2-.4h.1l.2.1.5.6c1.2 1.4 2.3 3 3.2 4.5.9 2 1.5 3.8 1.8 6 .7-.6 1.3-1.3 1.7-2 .3-1 .3-2-.1-3l.1-.4h.4a16 16 0 0 1 4.9 11.8 10 10 0 0 1-6.8 9c-1.7.3-3.3.5-5 .5zm-.9-13.8c-.8.8-1.5 1.8-2.1 2.8a9.1 9.1 0 0 0-1.4 4.2c0 3.6 2 6.2 4.6 6.2 1.4 0 2.8-.6 3.7-1.7 1-1 1.4-2.7 1.2-4.2-.4-1.6-1.1-3.2-2.2-4.5-.2.6-.5 1.1-.9 1.5l-.6.5h-.1c-.5 0-.9-.3-1.3-.7a5.8 5.8 0 0 1-.9-4z"></path><path d="M31.9 18a15 15 0 0 0-4.8-9.8h-.4c-.1.1-.2.2-.1.3.3 1 .4 2 .1 3l-.1.1c1 2 1.7 4.1 1.9 6.3.6 4.7-1.8 9.4-6 11.6.9 0 1.8-.3 2.7-.6C29 27.5 31.7 24 32 20l-.1-2z"></path></g></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-label="Trusted badge" class="addedsvg2"><g fill="#34A048"><path d="M25.3 16.8V6.5l-5-1.3-4.1-1h-.3l-4 1c-1.8.3-3.5.8-5.3 1.2V17c-.1 2.1.7 4.2 2 5.8 2 2.3 4.5 4.1 7.2 5.2 2.5-1 4.7-2.5 6.6-4.4 2-1.7 3-4.2 2.9-6.7zm-3.2-4.4l-2.5 3.2-4 5.2c-.8 1-1.3 1-2.1 0L9.9 16a1 1 0 0 1 0-1.5c.4-.4 1.1-.3 1.5.1l2.6 2.3.6.5.3-.5 5.6-5.5.7-.5c.4 0 .9.1 1.1.5.1.2.1.7-.2 1.1z"></path><path d="M29.1 16.8V5a2 2 0 0 0-1.7-2.2l-6-1.5L16.8.1h-1.7l-4.5 1.1-6.1 1.5C3.5 3 2.7 4 2.8 5v11.9c-.1 3 1 6 2.9 8.2a25 25 0 0 0 9.3 6.7l.9.2c.3 0 .7 0 1-.2a24 24 0 0 0 8.4-5.7c2.6-2.3 4-5.7 3.8-9.2zm-4.8 8.5c-2.3 2.3-5 4.1-7.9 5.3-.2.1-.5.1-.8 0a22 22 0 0 1-8.8-6.3c-1.8-2-2.7-4.7-2.6-7.4V5c0-.5.1-.8.6-.9l10.6-2.6h1C20 2.4 23.5 3.2 27 4c.5.1.6.4.6.8v11.8c.3 3.4-1 6.5-3.3 8.7z"></path></g></svg>
+                    </div>
+                  </div>
+                  <div class="_price">
+                    <span class="pkr">PKR</span>
+                    <span class="crore">8.8 Crore</span>
+                  </div>
+                  <div class="b17">
+                    <span class="b-17">B-17, Islamabad</span>
+                  </div>
+                  <div class="housespecialities">
+                    <div class="_housespecialities">
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="beds-svg"><g fill="none"><path d="M0 0h24v24H0z"></path><g data-name="Icon awesome-bed"><path d="M8.4 11.8a2 2 0 1 0-2-2 2 2 0 0 0 2 2zm8.8-3.2h-5.6a.4.4 0 0 0-.4.4v3.6H5.6V7.4a.4.4 0 0 0-.4-.4h-.8a.4.4 0 0 0-.4.4v8.8a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4V15h12.8v1.2a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4v-4.8a2.8 2.8 0 0 0-2.8-2.8z"></path><path fill="#000" d="M13.2 10.6V13H18v-1.6a.8.8 0 0 0-.8-.8h-4M4.4 7h.8c.22 0 .4.18.4.4v5.2h5.6V9c0-.22.18-.4.4-.4h5.6a2.8 2.8 0 0 1 2.8 2.8v4.8a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V15H5.6v1.2a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V7.4c0-.22.18-.4.4-.4zm4 .8a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"></path></g></g></svg>
+                        <span class="bedspan" aria-label="Beds">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="baths-svg"><g fill="none"><g data-name="Icon awesome-bath"><path d="M19.25 12H6.5V7.5a1 1 0 0 1 1.84-.54 2.12 2.12 0 0 0 .22 2.6.38.38 0 0 0 0 .5l.37.37a.38.38 0 0 0 .53 0l2.97-2.98a.38.38 0 0 0 0-.52l-.36-.36a.38.38 0 0 0-.5-.01 2.12 2.12 0 0 0-2.02-.48A2.5 2.5 0 0 0 5 7.5V12h-.25a.75.75 0 0 0-.75.75v.5a.75.75 0 0 0 .75.75H5v1a3 3 0 0 0 1 2.24v1a.75.75 0 0 0 .75.76h.5a.75.75 0 0 0 .75-.75V18h8v.25a.75.75 0 0 0 .75.75h.5a.75.75 0 0 0 .75-.75v-1.01A3 3 0 0 0 19 15v-1h.25a.75.75 0 0 0 .75-.75v-.5a.75.75 0 0 0-.75-.75z"></path><path fill="#000" d="M7 14v1c0 .4.2.63.33.75l.29.25h8.76l.3-.25A1 1 0 0 0 17 15v-1H7m.5-9c.85 0 1.6.43 2.05 1.08a2.12 2.12 0 0 1 2 .48.37.37 0 0 1 .52 0l.36.37c.14.14.14.38 0 .53l-2.97 2.97a.38.38 0 0 1-.53 0l-.36-.36a.37.37 0 0 1 0-.5 2.12 2.12 0 0 1-.23-2.6 1 1 0 0 0-1.84.54v4.5h12.75c.4 0 .75.34.75.75v.5c0 .41-.34.75-.75.75H19v1a3 3 0 0 1-1 2.24v1c0 .42-.34.76-.75.76h-.5a.75.75 0 0 1-.75-.75v-.25H8v.25c0 .41-.34.75-.75.75h-.5a.75.75 0 0 1-.75-.76v-1.01A3 3 0 0 1 5 15v-1h-.25a.75.75 0 0 1-.75-.75v-.5c0-.4.34-.75.75-.75H5V7.5A2.5 2.5 0 0 1 7.5 5z"></path></g><path d="M0 0h24v24H0z"></path></g></svg>
+                        <span class="bathspan" aria-label="Baths">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="showers-svg"><path d="M10.4 16.83L9.53 16 8.1 17.4 8 6.57l1.5 1.56.9-.95L7.23 4l-3.2 3.17.9.95 1.5-1.56.12 10.85-1.6-1.51-.92.93L7.22 20zm8.8 2.37a.8.8 0 0 0 .8-.8V5.6a.8.8 0 0 0-.8-.8h-4.8a.8.8 0 0 0-.8.8v12.8a.8.8 0 0 0 .8.8zm-.8-1.6h-3.2V16h1.6v-1.6h-1.6v-1.6h1.6v-1.6h-1.6V9.6h1.6V8h-1.6V6.4h3.2z"></path></svg>
+                        <span class="areaspan">14 Marla</span>
+                      </span>                    
+                    </div>
+                  </div>
+                  <div class="whatsapp">
+                    <div class="sms">
+                      <button class="smsbutton" aria-label="Send email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="smssvg"><path fill="#28B16E" d="M28.7 5.3H3.3A3.3 3.3 0 0 0 0 8.6v14.8c0 1.8 1.4 3.3 3.3 3.3h25.4c1.8 0 3.3-1.4 3.3-3.3V8.7c0-1.9-1.4-3.3-3.3-3.4zm-17 12l-8 6.6c-.3.1-.6.1-1-.2-.2-.3 0-.7.2-1l8-6.6c.3-.3.7-.1 1 .1.2.4.1.8-.2 1zm17.5 6.4c-.3.2-.6.3-1 0l-8-6.6c-.2-.1-.2-.5 0-.8 0-.3.6-.3.8 0l8 6.6c.4.1.4.5.2.8zm0-14.5l-11 7.5c-.6.4-1.4.6-2 .7-.9 0-1.6-.3-2.2-.7L3 9.2c-.4-.2-.4-.6-.2-.9.2-.3.6-.4 1-.2l10.8 7.5c.8.5 1.9.5 2.7 0l11-7.5c.2-.3.6-.1.8 0 .3.4.3.8 0 1z"></path></svg>
+                      </button>
+                      <button class="whatsappbutton" aria-label="Whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" data-name="Group 5" viewBox="0 0 20 20" class="whatsappsvg"><path fill="none" d="M0 0h20v20H0z"></path><path fill="#4caf50" d="M10 3.6a6.4 6.4 0 0 0-5.18 10.15l-.8 2.38 2.46-.79A6.4 6.4 0 1 0 10 3.6z"></path><path fill="#fafafa" d="M13.83 12.72a1.86 1.86 0 0 1-1.3.93c-.34.08-.79.13-2.3-.5a8.26 8.26 0 0 1-3.27-2.9 3.79 3.79 0 0 1-.78-2 2.12 2.12 0 0 1 .67-1.61.95.95 0 0 1 .67-.24h.22c.2.02.3.03.42.34l.6 1.43a.4.4 0 0 1 .02.35 1.14 1.14 0 0 1-.21.3c-.1.12-.2.2-.29.32-.09.1-.19.22-.08.42a5.87 5.87 0 0 0 1.07 1.33 4.83 4.83 0 0 0 1.54.96.41.41 0 0 0 .47-.08 8 8 0 0 0 .51-.68.37.37 0 0 1 .47-.15c.18.07 1.12.53 1.32.63s.32.14.36.23a1.66 1.66 0 0 1-.11.92z"></path></svg>
+                      </button>
+                      <button class="callbutton" type="button" aria-label="Call">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="#fff" class="callsvg"><path d="M13.3 10.3A7.6 7.6 0 0 1 11 10a.7.7 0 0 0-.7.1l-1 1.4a10.1 10.1 0 0 1-4.6-4.6L6 5.7A.7.7 0 0 0 6 5a7.4 7.4 0 0 1-.3-2.3A.7.7 0 0 0 5 2H2.8c-.4 0-.8.2-.8.7A11.4 11.4 0 0 0 13.3 14a.7.7 0 0 0 .7-.8V11a.7.7 0 0 0-.7-.6z"></path></svg>
+                        <div class="calldiv"></div>
+                        <span class="call">CALL</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="firsthousepic">
+                  <div class="firstimage7">
+                    <div class="image-content">
+                      <div class="superhot">
+                        <span class="super">
+                          Super Hot
+                        </span>
+                      </div>
+                      <div class="titanium">
+                        <span class="_titanium">Titanium</span>
+                        <span class="plus">+</span>
+                      </div>
+                    </div>
+                    <div class="imagebottomcontent">
+                      <div class="_picture">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="_picture-svg"><path fill="none" d="M0 0h16v16H0z"></path><g fill="#fff" data-name="Icon ionic-ios-camera"><path d="M9.8 8.24a2.08 2.08 0 1 1-2.08-2.09 2.08 2.08 0 0 1 2.08 2.1z"></path><path d="M13.57 4.06H11.6a.59.59 0 0 1-.44-.2c-1.03-1.15-1.4-1.54-1.83-1.54h-3.1c-.43 0-.84.4-1.88 1.55a.58.58 0 0 1-.43.2h-.14v-.3a.3.3 0 0 0-.29-.29h-.94c-.16 0-.3.13-.3.58H2A1.18 1.18 0 0 0 .77 5.18v6.37a1.25 1.25 0 0 0 1.21 1.2h11.6a1.16 1.16 0 0 0 1.1-1.2V5.17a1.08 1.08 0 0 0-1.1-1.1zm-5.7 7.26a3.1 3.1 0 1 1 2.95-2.95 3.1 3.1 0 0 1-2.95 2.95zm3.33-5.16a.47.47 0 1 1 .47-.47.47.47 0 0 1-.47.47z"></path></g></svg>
+                        <span class="twenty">33</span>
+                      </div>
+                      <div class="tags">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag1" viewBox="0 0 9 13"><path fill="#FFF" d="M4.5 0C2 0 0 2 0 4.4 0 7.8 4.5 13 4.5 13S9 7.8 9 4.4C9 2 7 0 4.5 0zm0 6.3c-1.1 0-1.9-.9-1.9-1.9a2 2 0 0 1 1.9-1.9c1.1 0 1.9.8 1.9 1.9 0 1-.8 1.9-1.9 1.9z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag2" viewBox="0 0 13 12"><path fill="#FFF" d="M9.7 2V0L13 3.3 9.7 6.6V4.3c-3.9.5-5.8 4.8-5.8 4.8 0-3.6 2.5-6.7 5.8-7.1zm1.2 9.2H.8V2.5H7a12 12 0 0 1 2-.8H.4c-.2 0-.4.2-.4.4v9.5c0 .3.2.4.4.4h10.9c.2 0 .4-.2.4-.4V5.2l-.8.8v5.2z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 20 18.4" width="12" height="11" class="tag3"><path d="M10 18.4L8.6 17C3.4 12.4 0 9.3 0 5.5A5.5 5.5 0 0 1 5.5 0 6 6 0 0 1 10 2a6 6 0 0 1 4.5-2A5.5 5.5 0 0 1 20 5.5c0 3.8-3.4 6.9-8.6 11.5z"></path></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="added">
+                    <span class="_added">Added: 18 hours ago</span>
+                    <div class="added-images">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="firstaddedsvg" viewBox="0 0 32 32"><g fill="#C32C2B"><path d="M6.4 27.4h-.2l-.1-.3c-3-3.8-3.5-8.4-1.6-13.6-.6-1-1-2-1.1-3.2l-.2-.3-.3.1c-2.6 4.3-4.8 10.6-.5 16 1.8 1.8 4.3 3 6.9 3.3a8 8 0 0 1-2.9-2z"></path><path d="M15.6 29.6c-3.1.1-6.1-1-8.3-3.3-4.3-5.4-2.1-11.7.5-16h.4c.1 0 .2 0 .2.2.1 1.7.8 3.2 2 4.4.4-1.4 1.1-2.8 2-4 1.8-2.3 2.5-5.2 2-8l.2-.4h.1l.2.1.5.6c1.2 1.4 2.3 3 3.2 4.5.9 2 1.5 3.8 1.8 6 .7-.6 1.3-1.3 1.7-2 .3-1 .3-2-.1-3l.1-.4h.4a16 16 0 0 1 4.9 11.8 10 10 0 0 1-6.8 9c-1.7.3-3.3.5-5 .5zm-.9-13.8c-.8.8-1.5 1.8-2.1 2.8a9.1 9.1 0 0 0-1.4 4.2c0 3.6 2 6.2 4.6 6.2 1.4 0 2.8-.6 3.7-1.7 1-1 1.4-2.7 1.2-4.2-.4-1.6-1.1-3.2-2.2-4.5-.2.6-.5 1.1-.9 1.5l-.6.5h-.1c-.5 0-.9-.3-1.3-.7a5.8 5.8 0 0 1-.9-4z"></path><path d="M31.9 18a15 15 0 0 0-4.8-9.8h-.4c-.1.1-.2.2-.1.3.3 1 .4 2 .1 3l-.1.1c1 2 1.7 4.1 1.9 6.3.6 4.7-1.8 9.4-6 11.6.9 0 1.8-.3 2.7-.6C29 27.5 31.7 24 32 20l-.1-2z"></path></g></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-label="Trusted badge" class="addedsvg2"><g fill="#34A048"><path d="M25.3 16.8V6.5l-5-1.3-4.1-1h-.3l-4 1c-1.8.3-3.5.8-5.3 1.2V17c-.1 2.1.7 4.2 2 5.8 2 2.3 4.5 4.1 7.2 5.2 2.5-1 4.7-2.5 6.6-4.4 2-1.7 3-4.2 2.9-6.7zm-3.2-4.4l-2.5 3.2-4 5.2c-.8 1-1.3 1-2.1 0L9.9 16a1 1 0 0 1 0-1.5c.4-.4 1.1-.3 1.5.1l2.6 2.3.6.5.3-.5 5.6-5.5.7-.5c.4 0 .9.1 1.1.5.1.2.1.7-.2 1.1z"></path><path d="M29.1 16.8V5a2 2 0 0 0-1.7-2.2l-6-1.5L16.8.1h-1.7l-4.5 1.1-6.1 1.5C3.5 3 2.7 4 2.8 5v11.9c-.1 3 1 6 2.9 8.2a25 25 0 0 0 9.3 6.7l.9.2c.3 0 .7 0 1-.2a24 24 0 0 0 8.4-5.7c2.6-2.3 4-5.7 3.8-9.2zm-4.8 8.5c-2.3 2.3-5 4.1-7.9 5.3-.2.1-.5.1-.8 0a22 22 0 0 1-8.8-6.3c-1.8-2-2.7-4.7-2.6-7.4V5c0-.5.1-.8.6-.9l10.6-2.6h1C20 2.4 23.5 3.2 27 4c.5.1.6.4.6.8v11.8c.3 3.4-1 6.5-3.3 8.7z"></path></g></svg>
+                    </div>
+                  </div>
+                  <div class="_price">
+                    <span class="pkr">PKR</span>
+                    <span class="crore">8.8 Crore</span>
+                  </div>
+                  <div class="b17">
+                    <span class="b-17">B-17, Islamabad</span>
+                  </div>
+                  <div class="housespecialities">
+                    <div class="_housespecialities">
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="beds-svg"><g fill="none"><path d="M0 0h24v24H0z"></path><g data-name="Icon awesome-bed"><path d="M8.4 11.8a2 2 0 1 0-2-2 2 2 0 0 0 2 2zm8.8-3.2h-5.6a.4.4 0 0 0-.4.4v3.6H5.6V7.4a.4.4 0 0 0-.4-.4h-.8a.4.4 0 0 0-.4.4v8.8a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4V15h12.8v1.2a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4v-4.8a2.8 2.8 0 0 0-2.8-2.8z"></path><path fill="#000" d="M13.2 10.6V13H18v-1.6a.8.8 0 0 0-.8-.8h-4M4.4 7h.8c.22 0 .4.18.4.4v5.2h5.6V9c0-.22.18-.4.4-.4h5.6a2.8 2.8 0 0 1 2.8 2.8v4.8a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V15H5.6v1.2a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V7.4c0-.22.18-.4.4-.4zm4 .8a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"></path></g></g></svg>
+                        <span class="bedspan" aria-label="Beds">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="baths-svg"><g fill="none"><g data-name="Icon awesome-bath"><path d="M19.25 12H6.5V7.5a1 1 0 0 1 1.84-.54 2.12 2.12 0 0 0 .22 2.6.38.38 0 0 0 0 .5l.37.37a.38.38 0 0 0 .53 0l2.97-2.98a.38.38 0 0 0 0-.52l-.36-.36a.38.38 0 0 0-.5-.01 2.12 2.12 0 0 0-2.02-.48A2.5 2.5 0 0 0 5 7.5V12h-.25a.75.75 0 0 0-.75.75v.5a.75.75 0 0 0 .75.75H5v1a3 3 0 0 0 1 2.24v1a.75.75 0 0 0 .75.76h.5a.75.75 0 0 0 .75-.75V18h8v.25a.75.75 0 0 0 .75.75h.5a.75.75 0 0 0 .75-.75v-1.01A3 3 0 0 0 19 15v-1h.25a.75.75 0 0 0 .75-.75v-.5a.75.75 0 0 0-.75-.75z"></path><path fill="#000" d="M7 14v1c0 .4.2.63.33.75l.29.25h8.76l.3-.25A1 1 0 0 0 17 15v-1H7m.5-9c.85 0 1.6.43 2.05 1.08a2.12 2.12 0 0 1 2 .48.37.37 0 0 1 .52 0l.36.37c.14.14.14.38 0 .53l-2.97 2.97a.38.38 0 0 1-.53 0l-.36-.36a.37.37 0 0 1 0-.5 2.12 2.12 0 0 1-.23-2.6 1 1 0 0 0-1.84.54v4.5h12.75c.4 0 .75.34.75.75v.5c0 .41-.34.75-.75.75H19v1a3 3 0 0 1-1 2.24v1c0 .42-.34.76-.75.76h-.5a.75.75 0 0 1-.75-.75v-.25H8v.25c0 .41-.34.75-.75.75h-.5a.75.75 0 0 1-.75-.76v-1.01A3 3 0 0 1 5 15v-1h-.25a.75.75 0 0 1-.75-.75v-.5c0-.4.34-.75.75-.75H5V7.5A2.5 2.5 0 0 1 7.5 5z"></path></g><path d="M0 0h24v24H0z"></path></g></svg>
+                        <span class="bathspan" aria-label="Baths">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="showers-svg"><path d="M10.4 16.83L9.53 16 8.1 17.4 8 6.57l1.5 1.56.9-.95L7.23 4l-3.2 3.17.9.95 1.5-1.56.12 10.85-1.6-1.51-.92.93L7.22 20zm8.8 2.37a.8.8 0 0 0 .8-.8V5.6a.8.8 0 0 0-.8-.8h-4.8a.8.8 0 0 0-.8.8v12.8a.8.8 0 0 0 .8.8zm-.8-1.6h-3.2V16h1.6v-1.6h-1.6v-1.6h1.6v-1.6h-1.6V9.6h1.6V8h-1.6V6.4h3.2z"></path></svg>
+                        <span class="areaspan">14 Marla</span>
+                      </span>                    
+                    </div>
+                  </div>
+                  <div class="whatsapp">
+                    <div class="sms">
+                      <button class="smsbutton" aria-label="Send email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="smssvg"><path fill="#28B16E" d="M28.7 5.3H3.3A3.3 3.3 0 0 0 0 8.6v14.8c0 1.8 1.4 3.3 3.3 3.3h25.4c1.8 0 3.3-1.4 3.3-3.3V8.7c0-1.9-1.4-3.3-3.3-3.4zm-17 12l-8 6.6c-.3.1-.6.1-1-.2-.2-.3 0-.7.2-1l8-6.6c.3-.3.7-.1 1 .1.2.4.1.8-.2 1zm17.5 6.4c-.3.2-.6.3-1 0l-8-6.6c-.2-.1-.2-.5 0-.8 0-.3.6-.3.8 0l8 6.6c.4.1.4.5.2.8zm0-14.5l-11 7.5c-.6.4-1.4.6-2 .7-.9 0-1.6-.3-2.2-.7L3 9.2c-.4-.2-.4-.6-.2-.9.2-.3.6-.4 1-.2l10.8 7.5c.8.5 1.9.5 2.7 0l11-7.5c.2-.3.6-.1.8 0 .3.4.3.8 0 1z"></path></svg>
+                      </button>
+                      <button class="whatsappbutton" aria-label="Whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" data-name="Group 5" viewBox="0 0 20 20" class="whatsappsvg"><path fill="none" d="M0 0h20v20H0z"></path><path fill="#4caf50" d="M10 3.6a6.4 6.4 0 0 0-5.18 10.15l-.8 2.38 2.46-.79A6.4 6.4 0 1 0 10 3.6z"></path><path fill="#fafafa" d="M13.83 12.72a1.86 1.86 0 0 1-1.3.93c-.34.08-.79.13-2.3-.5a8.26 8.26 0 0 1-3.27-2.9 3.79 3.79 0 0 1-.78-2 2.12 2.12 0 0 1 .67-1.61.95.95 0 0 1 .67-.24h.22c.2.02.3.03.42.34l.6 1.43a.4.4 0 0 1 .02.35 1.14 1.14 0 0 1-.21.3c-.1.12-.2.2-.29.32-.09.1-.19.22-.08.42a5.87 5.87 0 0 0 1.07 1.33 4.83 4.83 0 0 0 1.54.96.41.41 0 0 0 .47-.08 8 8 0 0 0 .51-.68.37.37 0 0 1 .47-.15c.18.07 1.12.53 1.32.63s.32.14.36.23a1.66 1.66 0 0 1-.11.92z"></path></svg>
+                      </button>
+                      <button class="callbutton" type="button" aria-label="Call">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="#fff" class="callsvg"><path d="M13.3 10.3A7.6 7.6 0 0 1 11 10a.7.7 0 0 0-.7.1l-1 1.4a10.1 10.1 0 0 1-4.6-4.6L6 5.7A.7.7 0 0 0 6 5a7.4 7.4 0 0 1-.3-2.3A.7.7 0 0 0 5 2H2.8c-.4 0-.8.2-.8.7A11.4 11.4 0 0 0 13.3 14a.7.7 0 0 0 .7-.8V11a.7.7 0 0 0-.7-.6z"></path></svg>
+                        <div class="calldiv"></div><span class="call">CALL</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <a id="first_house_pic">
+                  <div class="firstimage8">
+                    <div class="image-content">
+                      <div class="superhot">
+                        <span class="super">
+                          Super Hot
+                        </span>
+                      </div>
+                      <div class="titanium">
+                        <span class="_titanium">Titanium</span>
+                        <span class="plus">+</span>
+                      </div>
+                    </div>
+                    <div class="imagebottomcontent">
+                      <div class="_picture">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="_picture-svg"><path fill="none" d="M0 0h16v16H0z"></path><g fill="#fff" data-name="Icon ionic-ios-camera"><path d="M9.8 8.24a2.08 2.08 0 1 1-2.08-2.09 2.08 2.08 0 0 1 2.08 2.1z"></path><path d="M13.57 4.06H11.6a.59.59 0 0 1-.44-.2c-1.03-1.15-1.4-1.54-1.83-1.54h-3.1c-.43 0-.84.4-1.88 1.55a.58.58 0 0 1-.43.2h-.14v-.3a.3.3 0 0 0-.29-.29h-.94c-.16 0-.3.13-.3.58H2A1.18 1.18 0 0 0 .77 5.18v6.37a1.25 1.25 0 0 0 1.21 1.2h11.6a1.16 1.16 0 0 0 1.1-1.2V5.17a1.08 1.08 0 0 0-1.1-1.1zm-5.7 7.26a3.1 3.1 0 1 1 2.95-2.95 3.1 3.1 0 0 1-2.95 2.95zm3.33-5.16a.47.47 0 1 1 .47-.47.47.47 0 0 1-.47.47z"></path></g></svg>
+                        <span class="twenty">33</span>
+                      </div>
+                      <div class="tags">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag1" viewBox="0 0 9 13"><path fill="#FFF" d="M4.5 0C2 0 0 2 0 4.4 0 7.8 4.5 13 4.5 13S9 7.8 9 4.4C9 2 7 0 4.5 0zm0 6.3c-1.1 0-1.9-.9-1.9-1.9a2 2 0 0 1 1.9-1.9c1.1 0 1.9.8 1.9 1.9 0 1-.8 1.9-1.9 1.9z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="tag2" viewBox="0 0 13 12"><path fill="#FFF" d="M9.7 2V0L13 3.3 9.7 6.6V4.3c-3.9.5-5.8 4.8-5.8 4.8 0-3.6 2.5-6.7 5.8-7.1zm1.2 9.2H.8V2.5H7a12 12 0 0 1 2-.8H.4c-.2 0-.4.2-.4.4v9.5c0 .3.2.4.4.4h10.9c.2 0 .4-.2.4-.4V5.2l-.8.8v5.2z"></path></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 20 18.4" width="12" height="11" class="tag3"><path d="M10 18.4L8.6 17C3.4 12.4 0 9.3 0 5.5A5.5 5.5 0 0 1 5.5 0 6 6 0 0 1 10 2a6 6 0 0 1 4.5-2A5.5 5.5 0 0 1 20 5.5c0 3.8-3.4 6.9-8.6 11.5z"></path></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="added">
+                    <span class="_added">Added: 18 hours ago</span>
+                    <div class="added-images">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="firstaddedsvg" viewBox="0 0 32 32"><g fill="#C32C2B"><path d="M6.4 27.4h-.2l-.1-.3c-3-3.8-3.5-8.4-1.6-13.6-.6-1-1-2-1.1-3.2l-.2-.3-.3.1c-2.6 4.3-4.8 10.6-.5 16 1.8 1.8 4.3 3 6.9 3.3a8 8 0 0 1-2.9-2z"></path><path d="M15.6 29.6c-3.1.1-6.1-1-8.3-3.3-4.3-5.4-2.1-11.7.5-16h.4c.1 0 .2 0 .2.2.1 1.7.8 3.2 2 4.4.4-1.4 1.1-2.8 2-4 1.8-2.3 2.5-5.2 2-8l.2-.4h.1l.2.1.5.6c1.2 1.4 2.3 3 3.2 4.5.9 2 1.5 3.8 1.8 6 .7-.6 1.3-1.3 1.7-2 .3-1 .3-2-.1-3l.1-.4h.4a16 16 0 0 1 4.9 11.8 10 10 0 0 1-6.8 9c-1.7.3-3.3.5-5 .5zm-.9-13.8c-.8.8-1.5 1.8-2.1 2.8a9.1 9.1 0 0 0-1.4 4.2c0 3.6 2 6.2 4.6 6.2 1.4 0 2.8-.6 3.7-1.7 1-1 1.4-2.7 1.2-4.2-.4-1.6-1.1-3.2-2.2-4.5-.2.6-.5 1.1-.9 1.5l-.6.5h-.1c-.5 0-.9-.3-1.3-.7a5.8 5.8 0 0 1-.9-4z"></path><path d="M31.9 18a15 15 0 0 0-4.8-9.8h-.4c-.1.1-.2.2-.1.3.3 1 .4 2 .1 3l-.1.1c1 2 1.7 4.1 1.9 6.3.6 4.7-1.8 9.4-6 11.6.9 0 1.8-.3 2.7-.6C29 27.5 31.7 24 32 20l-.1-2z"></path></g></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-label="Trusted badge" class="addedsvg2"><g fill="#34A048"><path d="M25.3 16.8V6.5l-5-1.3-4.1-1h-.3l-4 1c-1.8.3-3.5.8-5.3 1.2V17c-.1 2.1.7 4.2 2 5.8 2 2.3 4.5 4.1 7.2 5.2 2.5-1 4.7-2.5 6.6-4.4 2-1.7 3-4.2 2.9-6.7zm-3.2-4.4l-2.5 3.2-4 5.2c-.8 1-1.3 1-2.1 0L9.9 16a1 1 0 0 1 0-1.5c.4-.4 1.1-.3 1.5.1l2.6 2.3.6.5.3-.5 5.6-5.5.7-.5c.4 0 .9.1 1.1.5.1.2.1.7-.2 1.1z"></path><path d="M29.1 16.8V5a2 2 0 0 0-1.7-2.2l-6-1.5L16.8.1h-1.7l-4.5 1.1-6.1 1.5C3.5 3 2.7 4 2.8 5v11.9c-.1 3 1 6 2.9 8.2a25 25 0 0 0 9.3 6.7l.9.2c.3 0 .7 0 1-.2a24 24 0 0 0 8.4-5.7c2.6-2.3 4-5.7 3.8-9.2zm-4.8 8.5c-2.3 2.3-5 4.1-7.9 5.3-.2.1-.5.1-.8 0a22 22 0 0 1-8.8-6.3c-1.8-2-2.7-4.7-2.6-7.4V5c0-.5.1-.8.6-.9l10.6-2.6h1C20 2.4 23.5 3.2 27 4c.5.1.6.4.6.8v11.8c.3 3.4-1 6.5-3.3 8.7z"></path></g></svg>
+                    </div>
+                  </div>
+                  <div class="_price">
+                    <span class="pkr">PKR</span>
+                    <span class="crore">8.8 Crore</span>
+                  </div>
+                  <div class="b17">
+                    <span class="b-17">B-17, Islamabad</span>
+                  </div>
+                  <div class="housespecialities">
+                    <div class="_housespecialities">
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="beds-svg"><g fill="none"><path d="M0 0h24v24H0z"></path><g data-name="Icon awesome-bed"><path d="M8.4 11.8a2 2 0 1 0-2-2 2 2 0 0 0 2 2zm8.8-3.2h-5.6a.4.4 0 0 0-.4.4v3.6H5.6V7.4a.4.4 0 0 0-.4-.4h-.8a.4.4 0 0 0-.4.4v8.8a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4V15h12.8v1.2a.4.4 0 0 0 .4.4h.8a.4.4 0 0 0 .4-.4v-4.8a2.8 2.8 0 0 0-2.8-2.8z"></path><path fill="#000" d="M13.2 10.6V13H18v-1.6a.8.8 0 0 0-.8-.8h-4M4.4 7h.8c.22 0 .4.18.4.4v5.2h5.6V9c0-.22.18-.4.4-.4h5.6a2.8 2.8 0 0 1 2.8 2.8v4.8a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V15H5.6v1.2a.4.4 0 0 1-.4.4h-.8a.4.4 0 0 1-.4-.4V7.4c0-.22.18-.4.4-.4zm4 .8a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"></path></g></g></svg>
+                        <span class="bedspan" aria-label="Beds">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="baths-svg"><g fill="none"><g data-name="Icon awesome-bath"><path d="M19.25 12H6.5V7.5a1 1 0 0 1 1.84-.54 2.12 2.12 0 0 0 .22 2.6.38.38 0 0 0 0 .5l.37.37a.38.38 0 0 0 .53 0l2.97-2.98a.38.38 0 0 0 0-.52l-.36-.36a.38.38 0 0 0-.5-.01 2.12 2.12 0 0 0-2.02-.48A2.5 2.5 0 0 0 5 7.5V12h-.25a.75.75 0 0 0-.75.75v.5a.75.75 0 0 0 .75.75H5v1a3 3 0 0 0 1 2.24v1a.75.75 0 0 0 .75.76h.5a.75.75 0 0 0 .75-.75V18h8v.25a.75.75 0 0 0 .75.75h.5a.75.75 0 0 0 .75-.75v-1.01A3 3 0 0 0 19 15v-1h.25a.75.75 0 0 0 .75-.75v-.5a.75.75 0 0 0-.75-.75z"></path><path fill="#000" d="M7 14v1c0 .4.2.63.33.75l.29.25h8.76l.3-.25A1 1 0 0 0 17 15v-1H7m.5-9c.85 0 1.6.43 2.05 1.08a2.12 2.12 0 0 1 2 .48.37.37 0 0 1 .52 0l.36.37c.14.14.14.38 0 .53l-2.97 2.97a.38.38 0 0 1-.53 0l-.36-.36a.37.37 0 0 1 0-.5 2.12 2.12 0 0 1-.23-2.6 1 1 0 0 0-1.84.54v4.5h12.75c.4 0 .75.34.75.75v.5c0 .41-.34.75-.75.75H19v1a3 3 0 0 1-1 2.24v1c0 .42-.34.76-.75.76h-.5a.75.75 0 0 1-.75-.75v-.25H8v.25c0 .41-.34.75-.75.75h-.5a.75.75 0 0 1-.75-.76v-1.01A3 3 0 0 1 5 15v-1h-.25a.75.75 0 0 1-.75-.75v-.5c0-.4.34-.75.75-.75H5V7.5A2.5 2.5 0 0 1 7.5 5z"></path></g><path d="M0 0h24v24H0z"></path></g></svg>
+                        <span class="bathspan" aria-label="Baths">6</span>
+                      </span>
+                      <span class="beds_">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="showers-svg"><path d="M10.4 16.83L9.53 16 8.1 17.4 8 6.57l1.5 1.56.9-.95L7.23 4l-3.2 3.17.9.95 1.5-1.56.12 10.85-1.6-1.51-.92.93L7.22 20zm8.8 2.37a.8.8 0 0 0 .8-.8V5.6a.8.8 0 0 0-.8-.8h-4.8a.8.8 0 0 0-.8.8v12.8a.8.8 0 0 0 .8.8zm-.8-1.6h-3.2V16h1.6v-1.6h-1.6v-1.6h1.6v-1.6h-1.6V9.6h1.6V8h-1.6V6.4h3.2z"></path></svg>
+                        <span class="areaspan">14 Marla</span>
+                      </span>                    
+                    </div>
+                  </div>
+                  <div class="whatsapp">
+                    <div class="sms">
+                      <button class="smsbutton" aria-label="Send email">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="smssvg"><path fill="#28B16E" d="M28.7 5.3H3.3A3.3 3.3 0 0 0 0 8.6v14.8c0 1.8 1.4 3.3 3.3 3.3h25.4c1.8 0 3.3-1.4 3.3-3.3V8.7c0-1.9-1.4-3.3-3.3-3.4zm-17 12l-8 6.6c-.3.1-.6.1-1-.2-.2-.3 0-.7.2-1l8-6.6c.3-.3.7-.1 1 .1.2.4.1.8-.2 1zm17.5 6.4c-.3.2-.6.3-1 0l-8-6.6c-.2-.1-.2-.5 0-.8 0-.3.6-.3.8 0l8 6.6c.4.1.4.5.2.8zm0-14.5l-11 7.5c-.6.4-1.4.6-2 .7-.9 0-1.6-.3-2.2-.7L3 9.2c-.4-.2-.4-.6-.2-.9.2-.3.6-.4 1-.2l10.8 7.5c.8.5 1.9.5 2.7 0l11-7.5c.2-.3.6-.1.8 0 .3.4.3.8 0 1z"></path></svg>
+                      </button>
+                      <button class="whatsappbutton" aria-label="Whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" data-name="Group 5" viewBox="0 0 20 20" class="whatsappsvg"><path fill="none" d="M0 0h20v20H0z"></path><path fill="#4caf50" d="M10 3.6a6.4 6.4 0 0 0-5.18 10.15l-.8 2.38 2.46-.79A6.4 6.4 0 1 0 10 3.6z"></path><path fill="#fafafa" d="M13.83 12.72a1.86 1.86 0 0 1-1.3.93c-.34.08-.79.13-2.3-.5a8.26 8.26 0 0 1-3.27-2.9 3.79 3.79 0 0 1-.78-2 2.12 2.12 0 0 1 .67-1.61.95.95 0 0 1 .67-.24h.22c.2.02.3.03.42.34l.6 1.43a.4.4 0 0 1 .02.35 1.14 1.14 0 0 1-.21.3c-.1.12-.2.2-.29.32-.09.1-.19.22-.08.42a5.87 5.87 0 0 0 1.07 1.33 4.83 4.83 0 0 0 1.54.96.41.41 0 0 0 .47-.08 8 8 0 0 0 .51-.68.37.37 0 0 1 .47-.15c.18.07 1.12.53 1.32.63s.32.14.36.23a1.66 1.66 0 0 1-.11.92z"></path></svg>
+                      </button>
+                      <button class="callbutton" type="button" aria-label="Call">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="#fff" class="callsvg"><path d="M13.3 10.3A7.6 7.6 0 0 1 11 10a.7.7 0 0 0-.7.1l-1 1.4a10.1 10.1 0 0 1-4.6-4.6L6 5.7A.7.7 0 0 0 6 5a7.4 7.4 0 0 1-.3-2.3A.7.7 0 0 0 5 2H2.8c-.4 0-.8.2-.8.7A11.4 11.4 0 0 0 13.3 14a.7.7 0 0 0 .7-.8V11a.7.7 0 0 0-.7-.6z"></path></svg>
+                        <div class="calldiv"></div><span class="call">CALL</span>
+                      </button>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </main>
+      <script src="index1.js"></script>
+  </body>
+
+</html>

@@ -1,0 +1,911 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,sans-serif;
+  background-color: #fff;
+}
+
+.navbar {
+  height: 60px;
+  background-color: #23a844;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 170px;
+  width: 100%;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.home-icon {
+  display: flex;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.home-icon svg {
+  width: 25px;
+  height: 25px;
+  color: #fff;
+}
+
+.nav-items {
+  display: flex;
+  align-items: center;
+}
+
+.nav-item {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: normal;
+  padding: 0 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  margin-top: 10px;
+  margin-right: 10px;
+  right: 0;
+  position: absolute;
+  width: 169px;
+}
+
+.dropdown-content ul {
+  border: 1px solid #ededed;
+  box-shadow: 3px 3px 6px 0 rgba(0, 0, 0, .1);
+  padding-bottom: 12px;
+  padding-top: 12px;
+  background-color: #fff;
+  border-radius: 5px;
+  font-size: 14px;
+  position: relative;
+  list-style-type: none;
+}
+
+
+.dropdown-content a {
+  color: #222;
+  cursor: pointer;
+  display: flex;
+  line-height: inherit;
+  padding: 5px 10px;
+  text-decoration: none;
+  width: 100%;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-toggle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dropdown-arrow {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid white;
+}
+
+.dropdown-arrow1{
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid white;
+}
+
+.dropdown-contentmore{
+  display: none;
+  margin-top: 10px;
+  margin-right: 10px;
+  right: 0;
+  position: absolute;
+  width: 169px;
+}
+
+.dropdown-contentmore ul {
+  border: 1px solid #ededed;
+  box-shadow: 3px 3px 6px 0 rgba(0, 0, 0, .1);
+  padding-bottom: 12px;
+  padding-top: 12px;
+  background-color: #fff;
+  border-radius: 5px;
+  font-size: 14px;
+  position: relative;
+  list-style-type: none;
+}
+
+.dropdown-contentmore a {
+  color: #222;
+  cursor: pointer;
+  display: flex;
+  line-height: inherit;
+  padding: 5px 10px;
+  text-decoration: none;
+  width: 100%;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-box {
+  width: 130px;
+  height: 30px;
+  padding: 0 10px 0 10px;
+  border: 1px solid white;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 13px;
+  outline: none;
+}
+
+.search-box::placeholder {
+  color: white;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  width: 16px;
+  height: 16px;
+  color: #222222;
+  pointer-events: none;
+}
+
+.add-property-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  color: #23a844;
+  padding: 0 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 400;
+  border: 2px solid white;
+  height: 30px;
+  text-transform: capitalize;
+}
+
+.add-property-btn span {
+  color: #222222;
+}
+
+.add-property-btn svg {
+  width: 20px;
+  height: 20px;
+  color: #222222;
+}
+
+.urdu {
+  gap: 10px;
+  align-items: center;
+  display: flex;
+}
+
+._urdu {
+  height: 25px;
+  width: 30px;
+}
+
+.Pakistan {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.pakistan {
+  display: inline-block;
+  align-items: center;
+  height: 20px;
+  width: 30px;
+  gap: 10px;
+  object-fit: cover;
+}
+
+.sitesettings {
+  align-items: center;
+  gap: 10px;
+  display: flex;
+  cursor: pointer;
+}
+
+.site {
+  display: flex;
+}
+
+.d5dc16b4 {
+  height: 23px;
+  width: 23px;
+}
+
+.dropdown1 {
+  display: none;
+}
+
+.c216ac58 {
+  gap: 10px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-right: 30px;
+}
+
+._7759399c {
+  height: 23px;
+  width: 23px;
+  fill: #fff;
+}
+
+._8c58c8d1 {
+  height: 42px;
+  width: 100%;
+  padding: 4px 4px 4px 160px;
+  background-color: #f7f7f7;
+}
+
+._6c61d {
+  align-items: center;
+  display: flex;
+  height: 100%;
+  margin: 0 28px;
+}
+
+._59828126 {
+  display: inline-flex;
+}
+
+._89fb456e {
+  display: inline-block;
+  height: 27px;
+  width: 135px;
+}
+
+._buybutton {
+  display: flex;
+  align-items: center;
+  margin-left: 25px;
+  text-decoration: none;
+}
+
+._buybutton a {
+  text-decoration: none;
+}
+
+._buy-button{
+  display: inline-flex;
+}
+
+._buttonbuy {
+  display: inline-block;
+}
+
+._button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+}
+
+._span-buy {
+  align-items: center;
+  display: flex;
+  padding: 0 2.5rem;
+  position: relative;
+  text-transform: uppercase;
+  color: #848484;
+  font-weight: 400;
+}
+
+._9ea01491 {
+  display: inline-block;
+  height: 10px;
+  position: absolute;
+  left: 80px;
+  width: 8px;
+  fill: #848484;
+  bottom: 4px;
+}
+
+._homeinbuybutton {
+  display: flex;
+  align-items: center;
+}
+
+.homeinbuy {
+  display: inline-flex;
+}
+
+._span-homes {
+  color: #33a137;
+  font-weight: 700;
+  padding: 0 25px;
+}
+
+.span-plots {
+  font-size: 13.5px;
+  padding: 0 18px;
+  text-transform: uppercase;
+  color: #848484;
+}
+
+#_span {
+  border-left: 1px solid #ccc;
+}
+
+#span {
+  border-left: 1px solid #ccc;
+}
+
+#spa {
+  border-left: 1px solid #ccc;
+}
+
+#houseref{
+    border-bottom: 1px solid #ededed;
+    width: 100%;
+    padding-left:160px;
+    padding-right: 160px;
+    margin-top: 0;
+}
+
+#houselinks{
+    margin: 5px;
+    padding-left: 25px;
+    width: 100%;
+    display: flex;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.houselink1{
+    color: #0793ea;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+.Zameen1{
+    font-size: 10px;
+    unicode-bidi: embed;
+}
+
+.Zameen{
+    font-size: 10px;
+    unicode-bidi: embed;
+}
+
+.Zameen2{
+    font-size: 10px;
+    unicode-bidi: embed;
+}
+
+.Zameen3{
+    font-size: 10px;
+    unicode-bidi: embed;
+}
+
+.arrow{
+    background: url("images1/download.svg") 50% / contain no-repeat;
+    display: inline-block;
+    height: 8px;
+    margin: 4px 5px 0;
+    transform: rotate(90deg);
+    width: 8px;
+}
+
+.backtosearch{
+    background-color: #4e4e4e;
+    border: 1px solid #424242;
+    border-radius: .5rem;
+    box-sizing: border-box;
+    color: #fff;
+    font-size: 9.94px;
+    height: 18px;
+    line-height: 17px;
+    line-height: 15px;
+    margin-left: 20px;
+    padding-left: 5px;
+    white-space: nowrap;
+    margin-top: 3px;
+}
+
+.back{
+    color: #fff;
+    padding-right: 5px;
+    text-decoration: none;
+}
+
+.back-to-search{
+    background: url("images1/download\ \(1\).svg") 50% / contain no-repeat;
+    display: inline-block;
+    height: 10px;
+    margin-right: 7px;
+    position: relative;
+    top: 1px;
+    width: 10px;
+}
+
+.houselocation{
+    border-bottom: 1px solid #ededed;
+    width: 100%;
+    padding-left:160px;
+    padding-right: 160px;
+    margin-top: 0;
+    display: flex;
+    flex-direction: row;
+}
+
+._house{
+    margin: 5px;
+    padding-left: 25px;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.house-location{
+    padding: 1px;
+    width: 100%;
+}
+
+.house-properties{
+    padding:1px;
+    display: flex;
+    justify-content: space-between;
+    width: 97%;
+    margin-bottom: 10px;
+}
+
+.block{
+    font-size: 20.02px;
+    font-weight: 600;
+    letter-spacing: 0;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.top{
+    font-size: 13px;
+    text-align: center;
+}
+
+.printer{
+    /* align-items: center; */
+    display: inline-flex;
+    margin-right: 20px;
+    /* margin-top: 12px; */
+}
+
+.homeloan{
+    align-items: center;
+    background: #fff;
+    border: 1px solid #ededed;
+    border-radius: 4px;
+    color: #33a137;
+    cursor: pointer;
+    display: flex;
+    font-size: 11px;
+    font-weight: 600;
+    height: 28px;
+    justify-content: space-around;
+    margin: 0 20px 0 0;
+    outline: none;
+    width: 96px;
+}
+
+.homeloansvg{
+    fill: #33a137;
+    display: inline-flex;
+    height: 12px;
+}
+
+.print{
+    border: none;
+    cursor: pointer;
+    height: 20px;
+    margin-bottom: auto;
+    margin-top: auto;
+    outline: none;
+    width: 20px;
+    background: url("images1/download\ \(2\).svg") 50% / contain no-repeat;
+}
+
+.share{
+    display: inline-flex;
+    position: relative;
+    margin-left: 15px;
+}
+
+.sharesvg{
+    cursor: pointer;
+    height: 20px;
+    margin-left: 6px;
+    width: 20px;
+}
+
+.housepicture{
+    margin-left: 190px;
+    margin-right: 190px;
+}
+
+.housedetails{
+    width: 66%;
+    border-bottom: 1px solid #ededed;
+    /* display: flex; */
+    flex-direction: row;
+    margin-right: 10px;
+    padding: 0;
+}
+
+.housepic{
+  background-image: url("images1/First1.jpg");
+  background-size: 100% 100%;
+  height: 500px;
+  width: 100%;
+  /* background-size: cover; */
+  background-repeat: no-repeat;
+  /* background-position: center; */
+  background-position: top left;
+  /* image-rendering: pixelated; */
+}
+
+.housefacilities{
+    display: inline-flex;
+    padding: 10px 0 10px 20px;
+    width: 100%;
+}
+
+.facilities{
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+}
+
+.firstfacility{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 120px;
+}
+
+.svg{
+    background: url("images1/download\ \(3\).svg") 50% / contain no-repeat;
+    display: block;
+    height: 26px;
+    min-width: 24px;
+    width: 26px;
+}
+
+.beds{
+    margin-top: 1px;
+    color: #444;
+    font-size: 14;
+}
+
+.beds1{
+    margin-top: 1px;
+    color: #444;
+    font-size: 14;
+}
+
+.beds2{
+    margin-top: 1px;
+    color: #444;
+    font-size: 14;
+}
+
+
+.svg1{
+    background: url("images1/download\ \(4\).svg") 50% / contain no-repeat;
+    display: block;
+    height: 26px;
+    min-width: 24px;
+    width: 26px;
+}
+
+.svg2{
+    background: url("images1/download\ \(5\).svg") 50% / contain no-repeat;
+    display: block;
+    height: 26px;
+    min-width: 24px;
+    width: 26px;
+}
+
+.overview{
+    height: 50px;
+    width: 100%;
+    background-color: black;
+    align-content: center;
+    padding: 8px;
+}
+
+.overview-btn{
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: #fff;
+    border-radius: 22px;
+    color: #444;
+    fill: #444;
+    font-weight: 400;
+    height: 37px;
+    line-height: 12px;
+    position: relative;
+    width: 80px;
+}
+
+.nearby{
+    background: none;
+    border: none;
+    color: #c9c9c9;
+    cursor: pointer;
+    font-size: 16px;
+    height: 37px;
+    line-height: 12px;
+    padding-left: 20px;
+    position: relative;
+    white-space: nowrap;
+    fill: #c9c9c9;
+}
+
+._overview{
+    height: 50px;
+    width: 100%;
+    padding:0 0 0 20px;
+    align-items: center;
+    background-color: #fafafa;
+    border-top: 1px solid #e9e9e9;
+    color: #444;
+    display: flex;
+    flex-direction: row;
+    font-size: 21.98px;
+    font-weight: 630;
+}
+
+.over{
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+.detail{
+    font-size: 14px;
+    padding: 20px;
+}
+
+._detail{
+    font-size: 15.96px;
+    font-weight: 600;
+    letter-spacing: normal;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+.unorderedlist{
+    margin-bottom: 0;
+    column-gap: 40px;
+    list-style: none;
+}
+
+.list1{
+    align-items: center;
+    border-bottom: none;
+    /* break-inside: avoid-column; */
+    color: #222;
+    display: flex;
+    font-size: 14px;
+    line-height: 34px;
+    margin-bottom: 0;
+    padding: 0 0 0 10px;
+    background-color: #fafafa;
+}
+
+.typespan{
+    font-weight: 400;
+    max-width: 100px;
+    color: #222;
+}
+
+.spanhouse{
+    color: #222;
+    font-weight: 400;
+    margin-left: 150px;
+}
+
+.spanhousearea{
+    color: #222;
+    font-weight: 400;
+    margin-left: 150px;
+}
+
+.spanhouseprice{
+    color: #222;
+    font-weight: 400;
+    margin-left: 150px;
+}
+
+.list2{
+    align-items: center;
+    border-bottom: none;
+    /* break-inside: avoid-column; */
+    color: #222;
+    display: flex;
+    font-size: 14px;
+    line-height: 34px;
+    margin-bottom: 0;
+    padding: 0 0 0 10px;
+}
+
+.spanhouse1{
+    color: #222;
+    font-weight: 400;
+    margin-left: 125px;
+}
+
+.spanhouse3{
+    color: #222;
+    font-weight: 400;
+    margin-left: 140px;
+}
+
+.spanhouse2{
+    color: #222;
+    font-weight: 400;
+    margin-left: 130px;
+}
+
+.spanhouse4{
+    color: #222;
+    font-weight: 400;
+    margin-left: 110px;
+}
+
+.spanhouse5{
+    color: #222;
+    font-weight: 400;
+    margin-left: 140px;
+}
+
+.detail1{
+    font-size: 14px;
+    padding: 20px;
+    border-top: 1px solid #e9e9e9;
+}
+
+
+.detail10{
+    font-size: 14px;
+    padding: 20px;
+    border-top: 1px solid #e9e9e9;
+}
+
+.description{
+    max-height: 110px;
+    font-size: 14px;
+    color: #444;
+}
+
+.amenities{
+    max-height: 220px;
+}
+
+.unorderedlist1{
+    margin: 0;
+    list-style: none;
+}
+
+.list_1{
+    display: inline-flex;
+    margin: 0;
+    padding: 10px 0;
+    width: 100%;
+    background-color: #fafafa;
+}
+
+.main{
+    align-items: center;
+    border-right: 1px solid #e5e5e5;
+    display: flex;
+    float: left;
+}
+
+.features{
+    font-size: 12.04px;
+    font-weight: 600;
+    text-align: center;
+    width: 110px;
+}
+
+
+.amenitiesunorderedlist{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: stretch;
+    margin: 0;
+    width: 100%;
+}
+
+.built_in{
+    height: 40px;
+    margin: 0;
+    display: flex;
+    width: 33.3%
+}
+
+.builtsvg{
+    display: inline-block;
+    height: 24px;
+    margin-bottom: auto;
+    margin-right: 10px;
+    margin-top: auto;
+    min-width: 24px;
+    vertical-align: middle;
+    width: 24px;
+    margin-left: 10px;
+}
+
+.builtspan{
+    margin-bottom: auto;
+    margin-top: auto;
+    padding: 0 2px;
+    vertical-align: middle;
+}
+
+.builtspanbedroom{
+    margin-bottom: auto;
+    margin-top: auto;
+    padding: 0 2px;
+    vertical-align: middle;
+}
+
+.builtspanbathroom{
+    margin-bottom: auto;
+    margin-top: auto;
+    padding: 0 2px;
+    vertical-align: middle;
+}
+
+.list_2{
+    display: inline-flex;
+    margin: 0;
+    padding: 10px 0;
+    width: 100%;
+}
+
+
+
+
