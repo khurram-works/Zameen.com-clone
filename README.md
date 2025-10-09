@@ -15,8 +15,8 @@ It focuses on interactive property browsing, adding listings, and viewing detail
 It works perfectly on my screen but may appear misaligned or partially broken on other desktops or screen sizes, as responsiveness has not yet been implemented.
 Building this project, however, gave me the understanding and confidence to handle responsiveness and cross-device design in future versions.
 
-🧩 Features
-🏡 Homepage
+**🧩 Features
+🏡 Homepage**
 
 Designed to closely resemble the real Zameen.com layout.
 
